@@ -176,15 +176,13 @@ def index(papers):
 <p>{escape(p['summary'])}</p>
 <div class="reading"><a href="{path}">Read preprint <span aria-hidden="true">→</span></a>
 <a href="{path}paper.pdf" aria-label="PDF of {title}">PDF {ARROW}</a></div></div>
-<a class="plate" href="{path}" tabindex="-1" aria-hidden="true"><img src="./assets/{p['slug']}.svg" alt="" width="142" height="110"></a>
 </article>""")
         items.append({'@type':'ListItem','position':i,'name':p['title'],'url':p['url']})
     statuses = ''.join(f"""<li><a href="./{p['slug']}/#verification">{name}</a>
 <span>{p['status']}</span></li>""" for p,name in zip(papers, ['Effective Bogomolov','Punctured del Pezzo surface','Period-nine quotient']))
     body = f"""<section class="hero" aria-labelledby="heading">
-<div><h1 id="heading">Mathematical<br>papers <em>and proofs</em></h1>
-<p>Preprints in arithmetic geometry and dynamics, with Lean formalizations and computational evidence.</p></div>
-<img class="heroart" src="./assets/torus.svg" width="520" height="370" alt="A closed curve winding around a torus">
+<h1 id="heading">Mathematical papers <em>and proofs</em></h1>
+<p>Preprints in arithmetic geometry and dynamics, with Lean formalizations and computational evidence.</p>
 </section>
 <section id="preprints" aria-labelledby="papers">
 <div class="sectionhead"><h2 id="papers">Preprints</h2>

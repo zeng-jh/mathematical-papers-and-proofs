@@ -24,6 +24,6 @@ Keep the earlier version available through Git. Explain a mathematical correctio
 
 GitHub Pages serves the [preprint website](https://zeng-jh.github.io/mathematical-papers-and-proofs/) from the [docs directory](docs/) on the main branch. Keep each article's short URL stable when revising a title or moving source files.
 
-1. For a new preprint, add a record to [build_site.py](build_site.py), include a matching SVG in [assets](docs/assets/) and update the verification list. Check the theorem summary, page count, links and scope against the paper.
+1. For a new preprint, add a record to [build_site.py](build_site.py) and update the verification list. Check the theorem summary, page count, links and scope against the paper.
 2. Run `python -B build_site.py` from the repository root. This refreshes the abstracts, PDF copies, citations, article pages and sitemap. It leaves the Google ownership file in place.
 3. Run `python -B build_site.py --check` and `python -B check.py`. Preview the site, inspect the changes and publish the source and generated files together.
