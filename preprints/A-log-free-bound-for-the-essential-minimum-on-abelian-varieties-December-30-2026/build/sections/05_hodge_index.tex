@@ -1,0 +1,100 @@
+\section{The arithmetic inequality}
+
+We work over a common number field and use the normalization of Section 1. Let $j_i:Y\to A$ denote the maps through the two projections and set
+
+\[
+D_\pm=(j_1\pm j_2)^*N,\qquad
+ R=\tfrac12(D_+-D_-).
+\]
+
+The parallelogram identity gives $\bar D_\pm=\bar U\pm\bar R$. This holds with the canonical metrics by rigidified cubical identities on $A^2$ and uniqueness for doubling, followed by pullback. The classes $\bar D_\pm$ and $\bar U$ are nef adelic classes \cite[Section 6.1]{YZ2}. At infinity the canonical curvature is invariant. Indeed a metric with invariant curvature has constant discrepancy under rigidified doubling, and normalization at zero removes that constant.
+
+\subsection{Pointwise primitivity and its correction}
+
+Temporarily use letters for curvature forms. At a pair of immersed points take orthonormal frames for the two tangent planes in the metric of $N$. The matrix for $U+zR$ has identity diagonal blocks and off-diagonal blocks $zC_{xy},zC_{xy}^*$, where $C_{xy}$ is the mixed Gram matrix. Its determinant relative to $U$ is $\det(I-z^2 C_{xy}^*C_{xy})$. The coefficient of $z^2$ is $-\operatorname{tr}(P_xP_y)$. Comparing powers gives
+
+\[
+RU^{m-1}=0,\qquad R^2 U^{m-2}=-\frac{k}{a_m} U^m .
+ \tag{6.1}
+\]
+
+The identities extend as identities of smooth forms on the resolution. For geometric intersections put $c=-R^2U^{m-2}/Z$. It is rational and lies in $[0,1]$ since $0\le k\le n\le a_m$.
+
+For rational $0<u<1$ and $\delta\in\{1,-1\}$ define
+
+\[
+W_\delta=U+\delta u R,\qquad M_\delta=\delta R+ucU ,
+\]
+
+and use the corresponding linear combinations of metrized classes. The weight $\bar W_\delta=(1-u)\bar U+u\bar D_\delta$ is nef, and its geometric class is big because $U$ is big. The $m-2$ other weights are $\bar U$. By (6.1) one has the geometric intersection $M_\delta W_\delta U^{m-2}=0$, while the curvature product has density $u(c-k/a_m)$ relative to $U^m$. Its integral is zero but its pairing with $f$ need not vanish.
+
+\subsection{The vertical test}
+
+Let $\bar F$ be the trivial line bundle with $-\log\|1\|_\sigma=f_\sigma$ at every infinite embedding and with the trivial metric at finite places. It is integrable. Indeed, take a projective model and a relatively very ample line bundle with smooth positive curvature at infinity. A high tensor power dominates the curvature of $f_\sigma$ at each embedding. A common constant change of metric makes a generating family of sections small for both choices of metric. Their difference realizes $\bar F$. No estimate on this auxiliary power enters the argument.
+
+Write $\operatorname{av}_\sigma$ for the normalized average over embeddings. In the arithmetic induction formula one factor $\bar F$ integrates $f_\sigma$ against the remaining curvature forms. A second factor inserts $dd^cf_\sigma$, so integration by parts gives minus the Dirichlet integral \cite[Sections 2.1 and 4.2]{Yuan}. Both conjugate embeddings occur with their usual weights. Apply the inequality in \cite[Theorem 3.2]{YZ1} on the smooth geometrically integral projective variety $Y$. The underlying bundle of $\bar F$ is trivial, so geometric primitivity holds for every rational $x$. We obtain
+
+\[
+(\bar M_\delta+x\bar F)^2\,\bar W_\delta\,\bar U^{m-2}\le0 .
+ \tag{6.2}
+\]
+
+Average over both signs, divide by $Z$, then pass to $u=1$ by polynomial continuity. The limit is a quadratic
+
+\[
+-A_0+2xJ_0-x^2 E_0\le0
+ \qquad (x\in\mathbf R).
+\]
+
+In the linear coefficient the constant $c$ pairs with a mean-zero function. In the quadratic coefficient the two $R$ terms cancel. Thus (5.1) gives
+
+\[
+\begin{aligned}
+ J_0&=-\operatorname{av}_\sigma\mathbf E_\sigma(fk)/a_m,
+ &|J_0|&\ge\eta^2/(g^2a_m),\\
+ E_0&=\frac1Z\operatorname{av}_\sigma\int_{Y_\sigma}
+ df_\sigma\wedge d^c f_\sigma\wedge c_1(\bar U)^{m-1},
+ &0\le E_0&\le 2g\ell K_0Db.
+ \end{aligned}
+ \tag{6.3}
+\]
+
+\subsection{Controlling the constant term}
+
+In the sign average, before taking the limit, the constant term times $Z$ is $(1+2u^2c)\bar R^2\bar U^{m-1}+u^2 c^2\bar U^{m+1}$. In particular
+
+\[
+0\le A_0=
+ \frac{-(1+2c)\bar R^2\bar U^{m-1}-c^2\bar U^{m+1}}{Z}.
+\]
+
+The sign of the estimate on $\bar R^2$ is important. Use both same-sign squares and mixed nef positivity \cite[Appendix]{YZ1} to obtain
+
+\[
+(\bar U^2+\bar R^2)\bar U^{m-1}
+ =\tfrac12(\bar D_+^2+\bar D_-^2)\bar U^{m-1}\ge0 .
+\]
+
+This bounds $-\bar R^2\bar U^{m-1}$ above by $\bar U^{m+1}$. Since $\bar U^{m+1}\ge0$ and $0\le c\le1$, we have $A_0\le3\bar U^{m+1}/Z$.
+
+Apply the fundamental inequality \cite[Theorem 5.3.3]{YZ2} to the restriction of the external polarization on $V\times V$, whose pullback is $\bar U$. The projection formula preserves its top intersections. For every $s>\mu_N(V)$ a dense set of points of height at most $s$ remains dense after restriction to the open set where the resolution is an isomorphism. Its Cartesian square is dense and has height at most $2s$. Letting $s$ decrease to the infimum gives
+
+\[
+A_0\le 3\bar U^{m+1}/Z\le 6(m+1)\mu_N(V).
+ \tag{6.4}
+\]
+
+\subsection{End of the argument}
+
+A quadratic of the displayed sign has $J_0^2\le A_0 E_0$, including the case $E_0=0$ by testing both signs of $x$. From (4.1), (6.3) and (6.4),
+
+\[
+\begin{aligned}
+ \frac{\eta^4}{g^4a_m^2}
+ &\le J_0^2\le A_0E_0\\
+ &\le 6(m+1)\frac{2\mu_L(V)}{b}\,2g\ell K_0Db\\
+ &\le 24(m+1)g^2 K_0D\mu_L(V).
+ \end{aligned}
+\]
+
+Rearranging gives (1.1). The small eigenvalue scale $b$ cancels before any uniform estimate is taken. \hfill$\square$

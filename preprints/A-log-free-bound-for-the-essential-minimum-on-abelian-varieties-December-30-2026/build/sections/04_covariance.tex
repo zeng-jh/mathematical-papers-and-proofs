@@ -1,0 +1,43 @@
+\section{A test function on the square}
+
+On $Y=X\times X$ put $U=N_1+N_2$, where subscripts denote pullbacks via the two factors, and set $Z=U^m=\binom{2n}{n}v^2$. The probability measure $c_1(\bar U)^m/Z$ is the product measure from Lemma 4.1. In this section we work at a fixed embedding. Define
+
+\[
+\begin{aligned}
+ f(x,y)&=\operatorname{tr}\big((Q_x-A_N)(Q_y-A_N)\big),\\
+ k(x,y)&=\operatorname{tr}(P_xP_y).
+ \end{aligned}
+\]
+
+The functions are real and smooth on $Y$. Conjugate embeddings give conjugate data and the same real values after conjugation. Centering gives $\mathbf E f=0$.
+
+\begin{lemma}[covariance and energy]
+One has
+
+\[
+\mathbf E(fk)\ge\frac{\eta^2}{g^2},
+ \qquad
+ \frac1Z\int_Y df\wedge d^c f\wedge c_1(\bar U)^{m-1}
+ \le 2g\ell K_0Db .
+ \tag{5.1}
+\]
+\end{lemma}
+
+\begin{proof} View the Hermitian matrices as a real Euclidean space of dimension $g^2$ with inner product $\operatorname{tr}(H_1H_2)$. Regard the tensor
+
+\[
+\mathcal C=\mathbf E\big[(Q-A_N)\otimes(P-B_N)\big]
+\]
+
+as an operator on this space. Expanding in an orthonormal basis and using independence of $x$ and $y$ gives $\mathbf E(fk)=\|\mathcal C\|_{\mathrm{HS}}^2$. At each point $P_xQ_x=0$, so $\operatorname{tr}\mathcal C=-\operatorname{tr}(A_NB_N)$. Cauchy--Schwarz against the identity and (4.2) give the first assertion.
+
+For the energy estimate let $\gamma$ be the pullback of the Fubini--Study form by the Plücker morphism defining $G$, normalized to have mass one on a line. With $y$ fixed we claim
+
+\[
+(i/\pi)\partial_x f\wedge\bar\partial_x f\le 2g\gamma_x.
+\]
+
+Take a unitary Grassmannian chart given by graphs of matrices $z$ with the given point at $z=0$. The Plücker form is $(i/2\pi)\partial\bar\partial\log\det(I+z^*z)$. At zero the differential of the orthogonal projection has off-diagonal blocks $dz,dz^*$. Hence the squared norm of the holomorphic differential of its pairing with $Q_y-A_N$ is bounded by the squared Frobenius norm of one block of that matrix. This is at most $g$, since $-I\le Q_y-A_N\le I$. Metric duality exchanges the blocks and gives the same estimate for the conormal plane. Pulling back proves the claim.
+
+The estimate also holds in the other variable. Cross terms integrate to zero by bidegree on each factor. Each pure term contributes the combinatorial factor $\binom{2n-1}{n-1}/\binom{2n}{n}=1/2$. Consequently the normalized energy is at most $2g(G\cdot N^{n-1})/v$. Apply (4.1).
+\end{proof}

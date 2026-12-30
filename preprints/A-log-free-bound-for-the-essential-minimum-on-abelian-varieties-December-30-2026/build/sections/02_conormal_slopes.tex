@@ -1,0 +1,74 @@
+\section{A product bound for conormal slopes}
+
+Fix an ample class $A_X$ and choose a small rational $\epsilon>0$ such that $J=T+\epsilon A_X$ on $X$ satisfies
+
+\[
+a=T\cdot J^{n-1}\le 2d_T,\qquad d'=J^n\ge d_T .
+\]
+
+Write the Harder--Narasimhan slopes of $E$ for $J^{n-1}$, repeated with their ranks, as $-e_1\ge\cdots\ge-e_r$. Every $e_i$ is positive. Indeed, the first saturated step is generically a subbundle of a trivial bundle, so its degree is nonpositive. If its degree were zero, a nonzero Plücker coordinate would give a section of the dual determinant with effective divisor of degree zero. Ampleness forces that divisor to vanish. All the coordinate ratios would be regular functions on projective $X$ and hence constant. This gives a constant nonzero conormal subspace, contradicting Lemma 2.1. Here determinants are reflexive determinants on smooth $X$, and the coordinates extend across the codimension two exceptional set of a saturated inclusion.
+
+\begin{proposition}
+With these choices,
+
+\[
+T^g\prod_{i=1}^{r}e_i\le \frac{a^g}{(d')^{n-1}} .
+ \tag{3.1}
+\]
+\end{proposition}
+
+\begin{proof}
+\textit{Step 1. Symbols along the subvariety.} For large divisible $k$, filter $H^0(A,kT)$ by vanishing order at the generic point of $V$. Krull intersection and finite dimensionality give a finite separated filtration. Its order $h$ quotient injects into
+
+\[
+H^0\bigl(X,j^*(kT)\otimes\operatorname{Sym}^h E\bigr).
+ \tag{3.2}
+\]
+
+To see regularity at the exceptional points, express a section locally as $p$ times a frame. Evaluate its order $h$ term on an invariant tangent vector $w$ by pulling back $D_w^h p/h!$ times that frame. Lower derivatives vanish on a dense smooth locus and hence everywhere after pullback. This removes the lower terms from a change of frame. In regular local coordinates on the smooth locus the symbol is a polynomial on normal vectors, with kernel given by the next vanishing order. The extended ambient symbol lies in the symmetric conormal subbundle everywhere by closedness. This proves (3.2) without a smoothness hypothesis on $V$.
+
+\noindent\textbf{Step 2. Restriction to one curve.} Cut $X$ by general members of $|m_i J|$, $1\le i<n$, with the $m_i$ sufficiently large and divisible. Choose a smooth complete intersection curve $Z$ avoiding the loci of failure of local freeness of the filtration and its quotients. The Mehta--Ramanathan restriction theorem, in the form of \cite[Theorem 1.1]{Graf} with empty prescribed set, allows the finitely many semistable quotients to remain semistable on this same curve. One may take equal sufficiently divisible degrees. The choices are independent of $h$ and $k$. Passing to $\mathbf C$ preserves the dimensions of sections and the semistability conditions. Indeed a destabilizing quotient with a fixed Hilbert polynomial would give a point of the corresponding Quot scheme over the original algebraically closed field.
+
+Put $M=\prod_i m_i$. The restricted quotient slopes are $-M e_i$. For $n=1$ take $Z=X$ and $M=1$. Otherwise filter the sections in (3.2) by powers of the ideal of $Z$. This filtration again terminates by Krull intersection. The order $q$ term injects into sections of the restricted bundle tensored with
+
+\[
+\operatorname{Sym}^{q}\!\left(\bigoplus_{i=1}^{n-1}
+                      \mathcal O_Z(-m_iJ)\right).
+\]
+
+This follows from the associated graded description of a regular immersion. Thus a monomial indexed by $u\in\mathbf Z_{\ge0}^{n-1}$ contributes a twist by $-\sum_i m_i u_i J$. For $n=1$ there is just one empty index.
+
+\noindent\textbf{Step 3. Counting sections.} On $Z$ the induced filtration of a symmetric power has graded pieces that are tensor products of symmetric powers of the quotient bundles. These are semistable in characteristic zero \cite[Corollary 6.4.14]{Lazarsfeld}. A rank $w$ block of slope $z$ contributes rank $\binom{p+w-1}{w-1}$ and slope $pz$ in degree $p$. Tensor slopes add. For a semistable bundle of rank $w$ and slope $z$ we have $h^0\le w(1+z)_+$, where $s_+=\max(0,s)$. For negative slope there are no sections. Otherwise evaluation at $\lfloor z\rfloor+1$ distinct points is injective, since the twisted slope becomes negative.
+
+The ranks just computed count monomials in the $r$ individual slots, including distinct slots of equal slope. Summing over the two orders and these slots gives
+
+\[
+h^0(A,kT)\le
+ \sum_{\alpha\in\mathbf Z_{\ge0}^{r},\,u\in\mathbf Z_{\ge0}^{n-1}}
+ \left[1+M\left(ka-e\cdot\alpha-d'\sum_i m_i u_i\right)\right]_+ .
+ \tag{3.3}
+\]
+
+There are $g-1$ indices. Divide by $k^g$ and rescale each index by $k$. Positivity of every cost places the support in a fixed compact simplex. The additive $1$ makes a contribution tending to zero. Changing variables in the limiting integral by the costs gives
+
+\[
+\frac{M}{(\prod_i e_i)(d')^{n-1}\prod_i m_i}
+ \int_{\mathbf R_{\ge0}^{g-1}}\left(a-\sum_i z_i\right)_+\,dz
+ =\frac{a^g}{g!(d')^{n-1}\prod_i e_i}.
+\]
+
+The leading term on the left of (3.3) is $T^g/g!$ after division, by Riemann--Roch. This proves (3.1).
+\end{proof}
+
+Combining (2.2) and (3.1), and retaining the ambient volume, gives
+
+\[
+\begin{aligned}
+ \prod_i e_i
+ &\le \frac{2^g d_T^{r+1}\det B}{\lambda}\\
+ &\le (K_0 D d)^r\prod_{i=1}^r b_{g-i+1}.
+ \end{aligned}
+ \tag{3.4}
+\]
+
+The second line uses $b_i\le1$. In particular (3.4) retains the contribution of the smallest eigenvalues.

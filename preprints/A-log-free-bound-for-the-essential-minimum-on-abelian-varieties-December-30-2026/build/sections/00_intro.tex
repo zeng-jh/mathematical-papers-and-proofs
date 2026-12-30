@@ -1,0 +1,41 @@
+\section{Statement and strategy}
+
+Fix an abelian variety $A$ over a number field $K$ and a symmetric ample line bundle $L$ on $A$. Use the absolute Néron--Tate height $\widehat h_L$. For an integral closed subvariety $V$ of $A_{\overline K}$ write
+
+\[
+\mu_L(V)=\inf\{s\in\mathbf R:\{x\in V(\overline K):\widehat h_L(x)\le s\}
+                 \text{ is Zariski dense in }V\}.
+\]
+
+We call $V$ transverse if it lies in no translate of a proper abelian subvariety, allowing every geometric translating point. Write $g=\dim A$, $n=\dim V$, $r=g-n$, $d=L^n\cdot V$ and $\lambda=L^g$. Our intersection degrees include no factorials.
+
+\begin{theorem}[proposed bound]
+Suppose $1\le n<g$ and $V$ is transverse. Put
+
+\[
+C=(g/n)^n,\qquad K_0=(2^g C^{r+1})^{1/r},\qquad
+ \eta=\frac1{3C},\qquad a_m=\binom m2,\quad m=2n.
+\]
+
+Then the proposed inequality is
+
+\[
+\boxed{\displaystyle \mu_L(V)\ \ge\
+ c_{g,n}\left(\frac{\lambda}{d}\right)^{1/r}},
+ \qquad
+ c_{g,n}=\frac{\eta^4}{24(m+1)g^6 a_m^2 K_0}.
+ \tag{1.1}
+\]
+\end{theorem}
+
+In particular, for fixed $(A,L)$ one can take the minimum of $c_{g,n}\lambda^{1/(g-n)}$ over the finitely many eligible $n$. The formula is homogeneous in the polarization. Replacing $L$ by $qL$ for a positive integer $q$ multiplies both sides by $q$. There is no smoothness assumption on $V$ and no restriction on the size of its stabilizer.
+
+\noindent\textbf{Context.} The qualitative question asks for positivity of the essential minimum. A uniform estimate must also account for the degree. Checcoli, Veneziano and Viada \cite{CVV} discuss degree bounds with an exponent loss and their behavior inside translates. A recent preprint of Goel \cite{Goel} reports a bound in terms of an obstruction index, with a logarithmic loss in the resulting degree estimate. Here we address the degree estimate on transverse subvarieties. We use neither of these bounds in the deduction.
+
+\noindent\textbf{Strategy.} Write $D=(d/\lambda)^{1/r}$. A direction in the ambient tangent space can be nearly orthogonal to most tangent planes of $V$. Fixing one conormal direction in advance can therefore give a poor estimate. We first measure this effect by the eigenvalues of an average projection. A count of sections bounds the product of the conormal slopes. Matching these two lists gives a rank $\ell$, a scale $b$ and a polarization $N$ for which the cost of the new height is at most $2/b$ while the energy of the test function is at most $2g\ell K_0Db$. Their product has no dependence on $b$.
+
+\subsection{Conventions}
+
+After a finite extension we may assume that all algebraic data in use are defined over the same number field. We use additive notation for rational line bundles. A rational numerical divisor class on an abelian variety has a unique symmetric lift in $\operatorname{Pic}(A)_{\mathbf Q}$, obtained by averaging with inversion, which acts by $-1$ on $\operatorname{Pic}^0$. A bar denotes a canonical adelic metric or the indicated induced metric. We normalize arithmetic intersections by the field degree. Infinite-place averages count every embedding with weight $1/[K:\mathbf Q]$. We take $d^c=(i/2\pi)(\bar\partial-\partial)$.
+
+Resolve the closure of the graph of the tangent Gauss map in characteristic zero. We get a smooth projective $X$ and a birational map to $V$, with composite $j:X\to A$. Over the immersed locus, translation to the origin identifies the tangent planes with subspaces of $\operatorname{Lie}(A)$. The graph supplies a rank $n$ plane bundle everywhere on $X$. Its annihilator $E$ is a rank $r$ subbundle of the trivial cotangent bundle with fiber $\operatorname{Lie}(A)^\vee$. These extensions will also be used after further resolutions. For any polarization $H$, its pullback to $X$ is big and nef. Write $d_H=H^n\cdot V$.

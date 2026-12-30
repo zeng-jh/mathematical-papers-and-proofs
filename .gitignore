@@ -1,0 +1,26 @@
+# Editor and OS state
+.obsidian/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+
+# Local builds. The typeset PDF is a versioned result.
+.lake/
+*.olean
+*.ilean
+*.aux
+*.out
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+/build/
+preprints/*/build/main.pdf
+*.synctex

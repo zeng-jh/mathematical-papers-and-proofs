@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "A log-free bound for the essential minimum on abelian varieties",
+  "field": "Arithmetic geometry",
+  "formal": {
+    "checked": false,
+    "status": "In progress. No final Lean receipt for any of the claims in this preprint."
+  },
+  "problem": "Problem.md",
+  "review": "REVIEW.md",
+  "checksums": "SHA256SUMS.txt",
+  "id": "A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026",
+  "author": "Jinhong Zeng",
+  "manuscript": "AI-generated preprint",
+  "url": "https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf",
+  "status": "Proposed proof. Full Lean verification in progress.",
+  "paper": {
+    "pdf": "paper.pdf",
+    "tex": "build/main.tex",
+    "markdown": "paper.md"
+  }
+}

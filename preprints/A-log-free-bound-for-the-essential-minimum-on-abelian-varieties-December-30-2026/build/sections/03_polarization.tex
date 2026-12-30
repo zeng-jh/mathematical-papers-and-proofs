@@ -1,0 +1,44 @@
+\section{Choosing a rank and a polarization together}
+
+\begin{lemma}
+There is a rank $\ell$ conormal subbundle $S$ on a further resolution, with $1\le\ell\le r$, a rational polarization $N$ on $A$ and a number $b>0$ with the following properties. Put $G=\det S^\vee$ and $v=d_N$. Then
+
+\[
+d\le v\le Cd,\qquad \mu_N(V)\le\frac{2}{b}\mu_L(V),\qquad
+ \frac{G\cdot N^{n-1}}v\le \ell K_0 D b .
+ \tag{4.1}
+\]
+
+In the metric of $N$ let $P_x$ denote the tangent projection and $Q_x$ the orthogonal projection onto the metric dual of $S_x$. At each embedding, with expectation for the probability measure $\omega_N^n/v$, put $B_N=\mathbf E P$ and $A_N=\mathbf E Q$. Then
+
+\[
+\operatorname{tr}(B_N A_N)\ge\eta .
+ \tag{4.2}
+\]
+\end{lemma}
+
+\begin{proof} By (3.4) at least one $i$ satisfies $e_i\le K_0 Dd\,b_{g-i+1}$. Move to the end $\ell$ of its block of equal slopes. The eigenvalue on the right can only increase. Set $b=b_{g-\ell+1}$. Resolve the rational Grassmannian map given by this step of the filtration and pull back the universal subbundle to obtain $S\subset E$. Its Plücker bundle $G$ is nef. Saturation gives a subbundle outside codimension at least two on the original $X$, so its determinant pushes forward to the original determinant class. By the projection formula with $J$ pulled back,
+
+\[
+G\cdot J^{n-1}=\sum_{i\le\ell}e_i\le\ell K_0 Dd\,b .
+\]
+
+Choose a rational $t$ with $b\le t\le 2b$ and take $N$ with matrix $H=(1+t)(B+tI)^{-1}$. It is a rational class by Lemma 2.1. The eigenvalue inequalities give
+
+\[
+I\le H\le B^{-1},\qquad H\le (1+1/t)I\le (2/b)I .
+\]
+
+Hence $L\le N\le T$ in nef order. Monotonicity of mixed nef intersections proves the degree and Plücker bounds in (4.1). The last matrix inequality gives the pointwise height comparison by nonnegativity of the canonical heights for nef symmetric classes. For real coefficients this follows by continuity from rational ample approximations. Passing to dense height thresholds gives the bound on $\mu_N$.
+
+Use $H^{1/2}$ to pass from $L$-unitary to $N$-unitary coordinates. At each embedding,
+
+\[
+B_N\succeq\frac d v H^{1/2} B H^{1/2}.
+ \tag{4.3}
+\]
+
+Indeed the quadratic form on $w$ on the left is $n/v$ times the integral of the invariant form with $N$-matrix $ww^*$ against $\omega_N^{n-1}$. Replacing that power by $\omega_L^{n-1}$ decreases the integral weakly. The same test form has $L$-matrix $H^{1/2}ww^*H^{1/2}$, giving the right side. This calculation works for every complex vector $w$.
+
+On the first $g-\ell+1$ eigenvectors of $B$ the right side of (4.3) has eigenvalues at least $(1/C)b/(b+t)\ge\eta$. The complementary space has dimension $\ell-1$. Since $0\le A_N\le I$ and $\operatorname{tr}A_N=\ell$, at least one unit of its trace lies on the first space. This proves (4.2). The choices of $N$ and $S$ are common to all embeddings.
+\end{proof}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
+# Preserve the byte identity of files copied from a checked workspace.
+**/formal/*.lean -text
+**/formal/lean-toolchain -text
+**/formal/lakefile.toml -text
+**/formal/*.json -text
+**/Problem.md -text
