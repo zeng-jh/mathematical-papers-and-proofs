@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "date": "2026-12-30",
-  "title": "A log-free bound for the essential minimum on abelian varieties",
+  "title": "The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties",
   "field": "Arithmetic geometry",
   "formal": {
     "checked": false,
@@ -19,5 +19,6 @@
     "pdf": "paper.pdf",
     "tex": "build/main.tex",
     "markdown": "paper.md"
-  }
+  },
+  "previous": "https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/3e2c00f68c057230c4bc9caf3aa2fc9b8ddf5785/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf"
 }

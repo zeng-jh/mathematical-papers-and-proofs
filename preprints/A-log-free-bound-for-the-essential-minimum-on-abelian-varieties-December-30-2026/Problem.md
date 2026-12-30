@@ -1,4 +1,4 @@
-# The sharp effective Bogomolov question
+# The sharp effective Bogomolov conjecture
 
 Fix a number field $K$, an abelian variety $A/K$ of dimension $g\ge 2$ and a symmetric ample line bundle $L$ on $A$. Use the absolute Néron–Tate height and the geometric intersection degree. For each integral $V\subset A_{\overline K}$ of dimension $n$ with $0<n<g$, put $r=g-n$ and
 
@@ -8,7 +8,7 @@ $$
 
 Call $V$ transverse if it lies in no translate of a proper abelian subvariety by any geometric point.
 
-**Question.** Does there exist $c(A,L)>0$ such that
+**Degree formulation.** Does there exist $c(A,L)>0$ such that
 
 $$
 \mu_L(V)(\deg_L V)^{1/r}\ge c(A,L)

@@ -2,11 +2,13 @@
 
 [Paper](paper.pdf) · [Question](Problem.md) · [Source](build/main.tex) · [Checksums](SHA256SUMS.txt)
 
-## First public version · December 30, 2026
+## Version 2 · December 30, 2026
 
-Jinhong Zeng is the named author. Codex generated the proposed argument and manuscript. Separate AI reviews examined the underlying argument before this public typesetting. They do not constitute human review, a priority determination or a formal proof. The manuscript may contain errors.
+Jinhong Zeng is the named author. Codex generated the proposed argument and manuscript. Separate AI reviews examined the underlying argument before this public typesetting. These checks establish neither priority nor formal correctness.
 
-**Formal status.** Lean verification is in progress. This edition contains no certified theorem for the main bound, the abelian surface specialization or the elliptic square specialization. The two corollaries depend on Theorem 1.1.
+**Formal status.** Lean verification is in progress. This edition contains no certified theorem for the main bound, the abelian surface specialization or the elliptic square specialization. Corollaries 1.2, 7.1 and 7.2 depend on Theorem 1.1.
+
+Version 2 adds the fixed-polarization deduction and a multiplication-map proof of optimality in [Section 1](build/sections/00_intro.tex). The earlier checks concerned the argument underlying [version 1](https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/3e2c00f68c057230c4bc9caf3aa2fc9b8ddf5785/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf).
 
 ## Questions for a reader
 

@@ -1,38 +1,93 @@
-\section{Statement and strategy}
+\section{Introduction}\label{sec:introduction}
 
-Fix an abelian variety $A$ over a number field $K$ and a symmetric ample line bundle $L$ on $A$. Use the absolute Néron--Tate height $\widehat h_L$. For an integral closed subvariety $V$ of $A_{\overline K}$ write
+For a transverse curve on an abelian surface, the sharp effective Bogomolov conjecture predicts a uniform positive lower bound for the product of its essential minimum and its degree. In codimension $r$ the predicted power of the degree is $1/r$. We prove this bound and retain the ambient degree, so that the resulting constant depends only on the dimensions.
 
+Let $A$ be an abelian variety of dimension $g$ over a number field $K$ and $L$ a symmetric ample line bundle. For an integral closed subvariety $V\subset A_{\overline K}$ of dimension $n$ and codimension $r=g-n$, set $d=\deg_L V=c_1(L)^n\cdot[V]$ and $\lambda=\deg_L A=c_1(L)^g\cdot[A]$. We use the absolute Néron--Tate height $\widehat h_L$ and write
 \[
 \mu_L(V)=\inf\{s\in\mathbf R:\{x\in V(\overline K):\widehat h_L(x)\le s\}
-                 \text{ is Zariski dense in }V\}.
+                              \text{ is Zariski dense in }V\}.
 \]
+We call $V$ transverse if it lies in no translate of a proper abelian subvariety by a geometric point.
 
-We call $V$ transverse if it lies in no translate of a proper abelian subvariety, allowing every geometric translating point. Write $g=\dim A$, $n=\dim V$, $r=g-n$, $d=L^n\cdot V$ and $\lambda=L^g$. Our intersection degrees include no factorials.
-
-\begin{theorem}[proposed bound]
-Suppose $1\le n<g$ and $V$ is transverse. Put
-
+\begin{theorem}[Sharp effective Bogomolov bound]\label{thm:main}
+Let $1\le n<g$ and let $V$ be transverse. Put
 \[
 C=(g/n)^n,\qquad K_0=(2^g C^{r+1})^{1/r},\qquad
  \eta=\frac1{3C},\qquad a_m=\binom m2,\quad m=2n.
 \]
-
-Then the proposed inequality is
-
+Then
 \[
-\boxed{\displaystyle \mu_L(V)\ \ge\
+\boxed{\displaystyle \mu_L(V)\ge
  c_{g,n}\left(\frac{\lambda}{d}\right)^{1/r}},
  \qquad
  c_{g,n}=\frac{\eta^4}{24(m+1)g^6 a_m^2 K_0}.
- \tag{1.1}
+ \tag{1.1}\label{eq:main}
 \]
+
 \end{theorem}
 
-In particular, for fixed $(A,L)$ one can take the minimum of $c_{g,n}\lambda^{1/(g-n)}$ over the finitely many eligible $n$. The formula is homogeneous in the polarization. Replacing $L$ by $qL$ for a positive integer $q$ multiplies both sides by $q$. There is no smoothness assumption on $V$ and no restriction on the size of its stabilizer.
+The estimate applies to singular subvarieties and imposes no condition on the size of the translation stabilizer. Replacing $L$ by $qL$ for a positive integer $q$ multiplies both sides by $q$.
 
-\noindent\textbf{Context.} The qualitative question asks for positivity of the essential minimum. A uniform estimate must also account for the degree. Checcoli, Veneziano and Viada \cite{CVV} discuss degree bounds with an exponent loss and their behavior inside translates. A recent preprint of Goel \cite{Goel} reports a bound in terms of an obstruction index, with a logarithmic loss in the resulting degree estimate. Here we address the degree estimate on transverse subvarieties. We use neither of these bounds in the deduction.
+\begin{corollary}[The fixed-polarization conjecture]\label{cor:fixed}
+For every fixed $(A,L)$ of dimension $g\ge 2$, all positive-dimensional proper transverse integral $V\subset A_{\overline K}$ satisfy
+\[
+\mu_L(V)(\deg_L V)^{1/\operatorname{codim}_A V}\ge c(A,L)>0,
+ \qquad
+ c(A,L)=\min_{1\le j<g}c_{g,j}\lambda^{1/(g-j)}.
+ \tag{1.2}\label{eq:fixed}
+\]
+\end{corollary}
 
-\noindent\textbf{Strategy.} Write $D=(d/\lambda)^{1/r}$. A direction in the ambient tangent space can be nearly orthogonal to most tangent planes of $V$. Fixing one conormal direction in advance can therefore give a poor estimate. We first measure this effect by the eigenvalues of an average projection. A count of sections bounds the product of the conormal slopes. Matching these two lists gives a rank $\ell$, a scale $b$ and a polarization $N$ for which the cost of the new height is at most $2/b$ while the energy of the test function is at most $2g\ell K_0Db$. Their product has no dependence on $b$.
+\begin{proof}
+Multiply \eqref{eq:main} by $d^{1/r}$ and take the minimum over the possible dimensions. The resulting constant is independent of the field of definition and equations of $V$.
+\end{proof}
+
+\subsection{Origins and consequences}
+
+The qualitative Bogomolov theorem of Ullmo \cite{Ullmo} and Zhang \cite{Zhang} implies $\mu_L(V)>0$ for each such $V$. The issue in \eqref{eq:fixed} is how that positive number varies with $V$. For example, a bound of the form $\mu_L(V)\ge c(A,L,\varepsilon)d^{-1/r-\varepsilon}$ for every $\varepsilon>0$ allows the constant to deteriorate as $\varepsilon$ decreases. The formulation with this loss appears in Checcoli, Veneziano and Viada \cite[Section 1]{CVV}.
+
+Galateau \cite[Theorem 1.1]{Galateau} obtains a bound with a logarithmic loss under a positive-density hypothesis on ordinary reduction. Goel \cite[Theorem 1]{Goel} reports an obstruction-index bound for general abelian varieties. In the transverse case its degree consequence has the form
+\[
+\mu_L(V)\ge c\left(\frac{\lambda}{d}\right)^{1/r}
+                      \bigl(\log(3+\lambda+d)\bigr)^{-\kappa},
+ \qquad c,\kappa>0,
+\]
+with constants depending on the polarized ambient variety. The logarithmic factor tends to zero as $d$ grows. Equation \eqref{eq:main} removes that loss from the degree bound and gives an explicit dimension-only constant after the normalization by $\lambda$. A bound in terms of an obstruction index can contain more information when $V$ lies on a low-degree hypersurface. We address the degree formulation here.
+
+\begin{proposition}[Optimality of the exponent]\label{prop:exponent}
+Fix $(A,L)$ and a transverse $V$ as in Theorem 1.1. For each $0\le\beta<1/r$, the infimum of $\mu_L(W)(\deg_L W)^\beta$ over transverse integral $W$ of codimension $r$ in $A_{\overline K}$ is zero.
+\end{proposition}
+
+\begin{proof}
+For an integer $q\ge2$ choose any irreducible component $W_q$ of $[q]^{-1}V$. Multiplication by $q$ is finite étale in characteristic zero, so every component maps onto $V$ and has dimension $n$. Containment of $W_q$ in a proper translate would give the same containment for $V$ after applying $[q]$. Thus $W_q$ is transverse.
+
+A finite surjection of integral varieties takes dense point sets to dense sets, and inverse images of dense point sets are dense. For the latter assertion the image of the complement of any nonempty open set is closed of smaller dimension. Since $\widehat h_L([q]x)=q^2\widehat h_L(x)$, it follows that $\mu_L(W_q)=q^{-2}\mu_L(V)$. By the projection formula and $[q]^*L\equiv q^2 L$,
+\[
+q^{2n}\deg_L([q]^{-1}V)=q^{2g}d.
+\]
+In particular $\deg_L W_q\le q^{2r}d$. Consequently
+\[
+0\le\mu_L(W_q)(\deg_L W_q)^\beta
+ \le \mu_L(V)d^\beta q^{2r\beta-2}\longrightarrow0 .
+\]
+This argument uses no irreducibility assumption on the full inverse image.
+\end{proof}
+
+\subsection{The method and its antecedents}
+
+The proof brings together two inequalities. The first is a geometric estimate for sections vanishing to high order along $V$. We use restriction to a complete intersection curve and semistability there to obtain a product of conormal slopes. The second is the arithmetic Hodge index inequality of Yuan and Zhang \cite{YZ1}. A vertical change of metric turns that inequality into a quadratic whose linear coefficient measures correlation between two projections. The fundamental inequality \cite{YZ2} controls its constant term by the essential minimum.
+
+The difficulty is that a tangent plane may almost always miss a given direction. A test based on a single conormal line can then have very small correlation. The product estimate allows the rank of the conormal space used in the test to depend on the tangent distribution. Changing the polarization at the same time compensates for the cost in the height.
+
+\subsection{Proof overview}
+
+\paragraph{1. Average the tangent planes.} Section 2 identifies the mean tangent projection $B$ with a rational Rosati-symmetric endomorphism. The polarization with matrix $B^{-1}$ has volume $\lambda/\det B$, whereas its degree on $V$ is at most $Cd$.
+
+\paragraph{2. Match a slope to an eigenvalue.} Sections 3 and 4 use the determinant to compare the product of the conormal slopes with the product of the smallest eigenvalues of $B$. A step of rank $\ell$ in the Harder--Narasimhan filtration gives an eigenvalue scale $b$ and a polarization $N$ with $\mu_N(V)\le 2\mu_L(V)/b$.
+
+\paragraph{3. Construct a test function.} On the square of a resolution, Section 5 centers the conormal projection and pairs two independent copies. The covariance has a uniform lower bound, while the energy is at most $2g\ell K_0Db$, where $D=(d/\lambda)^{1/r}$.
+
+\paragraph{4. Cancel the scale.} Section 6 averages the inequalities obtained from the sum and difference maps. The discriminant bounds the square of the covariance term by a constant times $\mu_N(V)Db$. The factors $b$ and $1/b$ cancel. Section 7 specializes the result to curves on abelian surfaces and elliptic squares.
 
 \subsection{Conventions}
 

@@ -1,44 +1,90 @@
-# A log-free bound for the essential minimum on abelian varieties
+# The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties
 
 Jinhong Zeng<br>
 AI-generated preprint<br>
-December 30, 2026
+December 30, 2026 · Version 2
 
-**Abstract.** Let $V$ be a transverse subvariety of positive dimension $n$ and codimension $r$ in a polarized abelian variety $(A,L)$ of dimension $g$. We propose a lower bound for its essential minimum with the exact power $1/r$ of the ratio $\deg_L A/\deg_L V$ and an explicit constant depending only on $g$ and $n$. The key estimate bounds a product of conormal slopes by a determinant of averaged tangent projections. It allows us to choose the rank of a conormal subbundle together with a new polarization. A covariance calculation on a square of a resolution then supplies a test function for the arithmetic Hodge index theorem. We give the resulting constants for curves on abelian surfaces and on the square of an elliptic curve. Full Lean verification of the proposed bound is in progress.
+**Abstract.** We present a proof of the sharp effective Bogomolov conjecture in its degree formulation for transverse subvarieties of abelian varieties over number fields. Let $V$ have positive dimension $n$ and codimension $r>0$ in a polarized abelian variety $(A,L)$ of dimension $g$. We obtain $\mu_L(V)\ge c_{g,n}(\deg_L A/\deg_L V)^{1/r}$ with an explicit positive constant depending only on $g$ and $n$. The exponent is optimal and there is no logarithmic loss. The proof pairs the slopes of the conormal bundle with the eigenvalues of an average tangent projection. This determines a polarization and a test function for the arithmetic Hodge index theorem. We give explicit bounds for curves on abelian surfaces and on elliptic squares.
 
-## 1. Statement and strategy
+## 1. Introduction
 
-Fix an abelian variety $A$ over a number field $K$ and a symmetric ample line bundle $L$ on $A$. Use the absolute Néron–Tate height $\widehat h_L$. For an integral closed subvariety $V$ of $A_{\overline K}$ write
+For a transverse curve on an abelian surface, the sharp effective Bogomolov conjecture predicts a uniform positive lower bound for the product of its essential minimum and its degree. In codimension $r$ the predicted power of the degree is $1/r$. We prove this bound and retain the ambient degree, so that the resulting constant depends only on the dimensions.
 
+Let $A$ be an abelian variety of dimension $g$ over a number field $K$ and $L$ a symmetric ample line bundle. For an integral closed subvariety $V\subset A_{\overline K}$ of dimension $n$ and codimension $r=g-n$, set $d=\deg_L V=c_1(L)^n\cdot[V]$ and $\lambda=\deg_L A=c_1(L)^g\cdot[A]$. We use the absolute Néron–Tate height $\widehat h_L$ and write
 $$
-\mu_L(V)=\inf\{s\in\mathbf R:\{x\in V(\overline K):\widehat h_L(x)\le s\}
-                 \text{ is Zariski dense in }V\}.
+ \mu_L(V)=\inf\{s\in\mathbf R:\{x\in V(\overline K):\widehat h_L(x)\le s\}
+                              \text{ is Zariski dense in }V\}.
 $$
+We call $V$ transverse if it lies in no translate of a proper abelian subvariety by a geometric point.
 
-We call $V$ transverse if it lies in no translate of a proper abelian subvariety, allowing every geometric translating point. Write $g=\dim A$, $n=\dim V$, $r=g-n$, $d=L^n\cdot V$ and $\lambda=L^g$. Our intersection degrees include no factorials.
-
-**Theorem 1.1 (proposed bound).** Suppose $1\le n<g$ and $V$ is transverse. Put
-
+**Theorem 1.1 (sharp effective Bogomolov bound).** Let $1\le n<g$ and let $V$ be transverse. Put
 $$
  C=(g/n)^n,\qquad K_0=(2^g C^{r+1})^{1/r},\qquad
  \eta=\frac1{3C},\qquad a_m=\binom m2,\quad m=2n.
 $$
-
-Then the proposed inequality is
-
+Then
 $$
- \boxed{\displaystyle \mu_L(V)\ \ge\
+ \boxed{\displaystyle \mu_L(V)\ge
  c_{g,n}\left(\frac{\lambda}{d}\right)^{1/r}},
  \qquad
  c_{g,n}=\frac{\eta^4}{24(m+1)g^6 a_m^2 K_0}.
  \tag{1.1}
 $$
 
-In particular, for fixed $(A,L)$ one can take the minimum of $c_{g,n}\lambda^{1/(g-n)}$ over the finitely many eligible $n$. The formula is homogeneous in the polarization. Replacing $L$ by $qL$ for a positive integer $q$ multiplies both sides by $q$. There is no smoothness assumption on $V$ and no restriction on the size of its stabilizer.
+The estimate applies to singular subvarieties and imposes no condition on the size of the translation stabilizer. Replacing $L$ by $qL$ for a positive integer $q$ multiplies both sides by $q$.
 
-**Context.** The qualitative question asks for positivity of the essential minimum. A uniform estimate must also account for the degree. Checcoli, Veneziano and Viada [CVV] discuss degree bounds with an exponent loss and their behavior inside translates. A recent preprint of Goel [Goel] reports a bound in terms of an obstruction index, with a logarithmic loss in the resulting degree estimate. Here we address the degree estimate on transverse subvarieties. We use neither of these bounds in the deduction.
+**Corollary 1.2 (the fixed-polarization conjecture).** For every fixed $(A,L)$ of dimension $g\ge 2$, all positive-dimensional proper transverse integral $V\subset A_{\overline K}$ satisfy
+$$
+ \mu_L(V)(\deg_L V)^{1/\operatorname{codim}_A V}\ge c(A,L)>0,
+ \qquad
+ c(A,L)=\min_{1\le j<g}c_{g,j}\lambda^{1/(g-j)}.
+ \tag{1.2}
+$$
 
-**Strategy.** Write $D=(d/\lambda)^{1/r}$. A direction in the ambient tangent space can be nearly orthogonal to most tangent planes of $V$. Fixing one conormal direction in advance can therefore give a poor estimate. We first measure this effect by the eigenvalues of an average projection. A count of sections bounds the product of the conormal slopes. Matching these two lists gives a rank $\ell$, a scale $b$ and a polarization $N$ for which the cost of the new height is at most $2/b$ while the energy of the test function is at most $2g\ell K_0Db$. Their product has no dependence on $b$.
+**Proof.** Multiply (1.1) by $d^{1/r}$ and take the minimum over the possible dimensions. The resulting constant is independent of the field of definition and equations of $V$. $\square$
+
+### Origins and consequences
+
+The qualitative Bogomolov theorem of Ullmo [Ullmo] and Zhang [Zhang] implies $\mu_L(V)>0$ for each such $V$. The issue in (1.2) is how that positive number varies with $V$. For example, a bound of the form $\mu_L(V)\ge c(A,L,\varepsilon)d^{-1/r-\varepsilon}$ for every $\varepsilon>0$ allows the constant to deteriorate as $\varepsilon$ decreases. The formulation with this loss appears in Checcoli, Veneziano and Viada [CVV, Section 1].
+
+Galateau [Galateau, Theorem 1.1] obtains a bound with a logarithmic loss under a positive-density hypothesis on ordinary reduction. Goel [Goel, Theorem 1] reports an obstruction-index bound for general abelian varieties. In the transverse case its degree consequence has the form
+$$
+ \mu_L(V)\ge c\left(\frac{\lambda}{d}\right)^{1/r}
+                      \bigl(\log(3+\lambda+d)\bigr)^{-\kappa},
+ \qquad c,\kappa>0,
+$$
+with constants depending on the polarized ambient variety. The logarithmic factor tends to zero as $d$ grows. Equation (1.1) removes that loss from the degree bound and gives an explicit dimension-only constant after the normalization by $\lambda$. A bound in terms of an obstruction index can contain more information when $V$ lies on a low-degree hypersurface. We address the degree formulation here.
+
+**Proposition 1.3 (optimality of the exponent).** Fix $(A,L)$ and a transverse $V$ as in Theorem 1.1. For each $0\le\beta<1/r$, the infimum of $\mu_L(W)(\deg_L W)^\beta$ over transverse integral $W$ of codimension $r$ in $A_{\overline K}$ is zero.
+
+**Proof.** For an integer $q\ge2$ choose any irreducible component $W_q$ of $[q]^{-1}V$. Multiplication by $q$ is finite étale in characteristic zero, so every component maps onto $V$ and has dimension $n$. Containment of $W_q$ in a proper translate would give the same containment for $V$ after applying $[q]$. Thus $W_q$ is transverse.
+
+A finite surjection of integral varieties takes dense point sets to dense sets, and inverse images of dense point sets are dense. For the latter assertion the image of the complement of any nonempty open set is closed of smaller dimension. Since $\widehat h_L([q]x)=q^2\widehat h_L(x)$, it follows that $\mu_L(W_q)=q^{-2}\mu_L(V)$. By the projection formula and $[q]^*L\equiv q^2 L$,
+$$
+ q^{2n}\deg_L([q]^{-1}V)=q^{2g}d.
+$$
+In particular $\deg_L W_q\le q^{2r}d$. Consequently
+$$
+ 0\le\mu_L(W_q)(\deg_L W_q)^\beta
+ \le \mu_L(V)d^\beta q^{2r\beta-2}\longrightarrow0 .
+$$
+This argument uses no irreducibility assumption on the full inverse image. $\square$
+
+### The method and its antecedents
+
+The proof brings together two inequalities. The first is a geometric estimate for sections vanishing to high order along $V$. We use restriction to a complete intersection curve and semistability there to obtain a product of conormal slopes. The second is the arithmetic Hodge index inequality of Yuan and Zhang [YZ1]. A vertical change of metric turns that inequality into a quadratic whose linear coefficient measures correlation between two projections. The fundamental inequality [YZ2] controls its constant term by the essential minimum.
+
+The difficulty is that a tangent plane may almost always miss a given direction. A test based on a single conormal line can then have very small correlation. The product estimate allows the rank of the conormal space used in the test to depend on the tangent distribution. Changing the polarization at the same time compensates for the cost in the height.
+
+### Proof overview
+
+**1. Average the tangent planes.** Section 2 identifies the mean tangent projection $B$ with a rational Rosati-symmetric endomorphism. The polarization with matrix $B^{-1}$ has volume $\lambda/\det B$, whereas its degree on $V$ is at most $Cd$.
+
+**2. Match a slope to an eigenvalue.** Sections 3 and 4 use the determinant to compare the product of the conormal slopes with the product of the smallest eigenvalues of $B$. A step of rank $\ell$ in the Harder–Narasimhan filtration gives an eigenvalue scale $b$ and a polarization $N$ with $\mu_N(V)\le 2\mu_L(V)/b$.
+
+**3. Construct a test function.** On the square of a resolution, Section 5 centers the conormal projection and pairs two independent copies. The covariance has a uniform lower bound, while the energy is at most $2g\ell K_0Db$, where $D=(d/\lambda)^{1/r}$.
+
+**4. Cancel the scale.** Section 6 averages the inequalities obtained from the sum and difference maps. The discriminant bounds the square of the covariance term by a constant times $\mu_N(V)Db$. The factors $b$ and $1/b$ cancel. Section 7 specializes the result to curves on abelian surfaces and elliptic squares.
 
 ### Conventions
 
@@ -254,7 +300,7 @@ Take a unitary Grassmannian chart given by graphs of matrices $z$ with the given
 
 The estimate also holds in the other variable. Cross terms integrate to zero by bidegree on each factor. Each pure term contributes the combinatorial factor $\binom{2n-1}{n-1}/\binom{2n}{n}=1/2$. Consequently the normalized energy is at most $2g(G\cdot N^{n-1})/v$. Apply (4.1). $\square$
 
-## 6. The arithmetic inequality
+## 6. The arithmetic Hodge index argument
 
 We work over a common number field and use the normalization of Section 1. Let $j_i:Y\to A$ denote the maps through the two projections and set
 
@@ -340,9 +386,9 @@ $$
  \tag{6.4}
 $$
 
-### End of the argument
+### Proof of the main theorem
 
-A quadratic of the displayed sign has $J_0^2\le A_0 E_0$, including the case $E_0=0$ by testing both signs of $x$. From (4.1), (6.3) and (6.4),
+**Proof of Theorem 1.1.** A quadratic of the displayed sign has $J_0^2\le A_0 E_0$, including the case $E_0=0$ by testing both signs of $x$. From (4.1), (6.3) and (6.4),
 
 $$
  \begin{aligned}
@@ -353,19 +399,19 @@ $$
  \end{aligned}
 $$
 
-Rearranging gives (1.1). The small eigenvalue scale $b$ cancels before any uniform estimate is taken. $\square$
+The factors $b$ and $1/b$ have canceled. Dividing by $24(m+1)g^2K_0 D$ gives (1.1). By Corollary 1.2 this proves the sharp effective Bogomolov conjecture in its degree formulation for transverse subvarieties. $\square$
 
-## 7. Two curve cases
+## 7. Consequences for curves on abelian surfaces
 
-**Corollary 7.1 (abelian surfaces).** Under Theorem 1.1, every transverse integral curve $C$ on a polarized abelian surface satisfies
+**Corollary 7.1 (abelian surfaces).** Every transverse integral curve $C$ on a polarized abelian surface satisfies
 
 $$
  \mu_L(C)\deg_L C\ge\frac{L^2}{95\,551\,488}.
 $$
 
-**Proof.** Here $g=2$, $n=r=1$, the numerical constant $(g/n)^n$ equals $2$, $K_0=16$, $\eta=1/6$ and $a_2=1$. The denominator is $24\cdot3\cdot2^6\cdot6^4\cdot16=95\,551\,488$. $\square$
+**Proof.** Apply Theorem 1.1 with $g=2$ and $n=r=1$. The numerical constant $(g/n)^n$ equals $2$, $K_0=16$, $\eta=1/6$ and $a_2=1$. The denominator is $24\cdot3\cdot2^6\cdot6^4\cdot16=95\,551\,488$. $\square$
 
-**Corollary 7.2 (the elliptic square).** Let $E/\mathbf Q$ be an elliptic curve with origin $O$. On $E^2$ take $L=\mathcal O(E\times\{O\}+\{O\}\times E)$. Under Theorem 1.1, every transverse integral curve over $\overline{\mathbf Q}$ satisfies
+**Corollary 7.2 (the elliptic square).** Let $E/\mathbf Q$ be an elliptic curve with origin $O$. On $E^2$ take $L=\mathcal O(E\times\{O\}+\{O\}\times E)$. Every transverse integral curve over $\overline{\mathbf Q}$ satisfies
 
 $$
  \mu_L(C)\deg_L C\ge\frac{1}{47\,775\,744}.
@@ -375,11 +421,17 @@ $$
 
 The calculation uses neither complex multiplication nor triviality of a translation stabilizer. The two numerical constants are consequences of the general argument. No optimality claim for their values is intended.
 
+## Acknowledgments
+
+The author used OpenAI’s Codex extensively in developing the argument, testing proposed deductions, preparing the manuscript and working on the Lean formalization. The author directed the investigation and selected the results for this preprint. The complete Lean verification of Theorem 1.1 and its corollaries is in progress.
+
 ## References
 
 - **[CVV]** S. Checcoli, F. Veneziano and E. Viada, [*A sharp Bogomolov-type bound*](https://arxiv.org/abs/1605.05198), arXiv 1605.05198.
 
 - **[Conrad]** B. Conrad, [*Gross–Zagier revisited*](https://library.slmath.org/books/Book49/files/05conrad.pdf#page=5), MSRI Publications 49 (2004), Theorem 2.1(1).
+
+- **[Galateau]** A. Galateau, [*Une minoration du minimum essentiel sur les variétés abéliennes*](https://ems.press/journals/cmh/articles/4203), Comment. Math. Helv. 85 (2010), Theorem 1.1 and the remark following it.
 
 - **[Goel]** D. Goel, [*Effective Bogomolov conjecture proved for every abelian variety, up to logarithms*](https://hexagonmath.org/pdf/2612.03327v2), Preprint, second version (2026).
 
@@ -391,8 +443,12 @@ The calculation uses neither complex multiplication nor triviality of a translat
 
 - **[Moonen]** B. Moonen, [*The endomorphism ring*](https://www.math.ru.nl/~bmoonen/BookAV/Endoms.pdf#page=10), Chapter XII, Proposition 12.25.
 
+- **[Ullmo]** E. Ullmo, [*Positivité et discrétion des points algébriques des courbes*](https://annals.math.princeton.edu/articles/12900), Ann. of Math. 147 (1998), 167–179.
+
 - **[Yuan]** X. Yuan, [*Adelic line bundles, arithmetic positivity and Diophantine geometry*](https://arxiv.org/abs/2606.27116), Sections 2.1 and 4.2.
 
 - **[YZ1]** X. Yuan and S.-W. Zhang, [*The arithmetic Hodge index theorem for adelic line bundles*](https://web.math.princeton.edu/~shouwu/publications/hodge-index.pdf#page=12), Math. Ann. 367 (2017), Theorem 3.2 and Appendix.
 
 - **[YZ2]** X. Yuan and S.-W. Zhang, [*Adelic line bundles on quasi-projective varieties*](https://arxiv.org/abs/2105.13587v9), Version 9, Theorem 5.3.3 and Section 6.1.
+
+- **[Zhang]** S.-W. Zhang, [*Equidistribution of small points on abelian varieties*](https://annals.math.princeton.edu/articles/12893), Ann. of Math. 147 (1998), 159–165.

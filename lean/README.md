@@ -16,7 +16,7 @@ The theorem checks smoothness of the special fibers of the affine quotient at th
 
 The theorem uses a coordinate model. The [identifications with the intrinsic problem](../preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/formal/Model.md) remain outside Lean.
 
-## A log-free bound for the essential minimum on abelian varieties
+## The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties
 
 [Proposed theorem](../preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf) · [Proof status](../preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/REVIEW.md)
 

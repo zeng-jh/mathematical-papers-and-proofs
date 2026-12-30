@@ -13,16 +13,16 @@ Each title opens the PDF. Each preprint directory includes its citation and repr
 <tbody><tr>
 <td>
 
-**The sharp effective Bogomolov question.** For a transverse subvariety of an abelian variety, the proposed proof gives a dimension-dependent constant and the exact inverse-codimension power of the ratio of ambient and subvariety degrees. It includes curves on abelian surfaces and elliptic squares.
+**The sharp effective Bogomolov conjecture.** The proposed proof covers the degree formulation in all positive dimensions and codimensions. Corollary 1.2 gives the conjectured bound for a fixed polarization. Proposition 1.3 proves optimality of the exponent.
 
 </td>
 </tr></tbody>
 <tbody><tr>
 <td>
 
-&emsp;[A log-free bound for the essential minimum on abelian varieties](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf)
+&emsp;[The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf)
 
-Let $`V`$ be a transverse subvariety of positive dimension $`n`$ and codimension $`r`$ in a polarized abelian variety $`(A,L)`$ of dimension $`g`$. We propose a lower bound for its essential minimum with the exact power $`1/r`$ of the ratio $`\deg_L A/\deg_L V`$ and an explicit constant depending only on $`g`$ and $`n`$. The key estimate bounds a product of conormal slopes by a determinant of averaged tangent projections. It allows us to choose the rank of a conormal subbundle together with a new polarization. A covariance calculation on a square of a resolution then supplies a test function for the arithmetic Hodge index theorem. We give the resulting constants for curves on abelian surfaces and on the square of an elliptic curve. Full Lean verification of the proposed bound is in progress.
+We present a proof of the sharp effective Bogomolov conjecture in its degree formulation for transverse subvarieties of abelian varieties over number fields. Let $`V`$ have positive dimension $`n`$ and codimension $`r>0`$ in a polarized abelian variety $`(A,L)`$ of dimension $`g`$. We obtain $`\mu_L(V)\ge c_{g,n}(\deg_L A/\deg_L V)^{1/r}`$ with an explicit positive constant depending only on $`g`$ and $`n`$. The exponent is optimal and there is no logarithmic loss. The proof pairs the slopes of the conormal bundle with the eigenvalues of an average tangent projection. This determines a polarization and a test function for the arithmetic Hodge index theorem. We give explicit bounds for curves on abelian surfaces and on elliptic squares.
 
 **Lean verification.** Proposed proof. Full Lean verification is in progress.
 

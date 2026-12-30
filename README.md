@@ -12,8 +12,8 @@ A collection of mathematical preprints by **Jinhong Zeng**, with LaTeX sources, 
 
 ## Manuscripts
 
-**[A log-free bound for the essential minimum on abelian varieties](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf)**<br>
-Proposed proof. Full Lean verification is in progress. [Files and citation](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/README.md)
+**[The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf)**<br>
+Version 2 gives a proposed proof with no logarithmic loss and explains why the exponent is optimal. Full Lean verification is in progress. [Files and citation](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/README.md)
 
 **[Strong approximation on a punctured del Pezzo surface of degree one](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/paper.pdf)**<br>
 Coordinate theorem checked in Lean. The geometric and adelic identifications require separate review. [Files and citation](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/README.md)
