@@ -1,0 +1,69 @@
+\section{Local checks and formal verification}
+\smallskip\noindent\textbf{Six specializations.}
+The two-chart cover also explains how to interpret checks at individual
+parameters. For a chosen coordinate write, modulo $(c-a)^2$,
+\[
+ P_L(c,T)\equiv g_a(T)+(c-a)h_a(T),\qquad
+ g_a=P_L(a,T),\quad h_a=(P_L)_c(a,T).
+\]
+Specializing~\eqref{eq:jac} gives a linear combination of
+$g_a,g_a',h_a$ equal to $E(a)$. If $E(a)\ne0$, Lemma~\ref{lem:det}
+also gives $\delta_L(a)\ne0$. Thus the first-order calculation tests
+the actual quotient on a neighbourhood of the fibre. The entries of
+the last row below are in the corresponding prime fields.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{lrrrrrr}
+\toprule
+$p$ & $3$ & $7$ & $7$ & $19$ & $73$ & $73$\\
+$a$ & $-2$ & $0$ & $-2$ & $-2$ & $0$ & $-2$\\
+$L$ & $L_0$ & $L_0$ & $L_{1,1}$ & $L_{2,1}$ & $L_0$ & $L_{1,1}$\\
+\midrule
+$E(a)$ & $2$ & $6$ & $3$ & $13$ & $42$ & $70$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At $(p,a)=(7,-2)$ the chosen $L_{1,1}$ is an additional chart. Its
+certificate passes the same tests as the other eight. The values above
+can be checked by substituting $a$ into the corresponding arrays
+\code{E}. For example, the trace chart in characteristic three gives
+$E(-2)=2$, so the three specialized polynomials generate the unit ideal
+even though the characteristic divides the order of the group.
+Checking only these six parameters would leave the rest of the line
+untested. The proof of Theorem~\ref{thm:main} uses the global covers.
+
+\medskip\noindent\textbf{Scope and reproduction.}
+The formal statement uses the image in $R$ of those polynomials $u$
+for which $u$ and $\sigma u$ have equal residue. Every class has a
+polynomial representative, so this is precisely $B$. The checked target
+includes $F\ne0$, $G=FH$, $H\mid\sigma H$ and smoothness of the
+four tensor products as algebras over the respective prime fields.
+The interpretation as a statement about affine schemes uses the usual
+affine smoothness criterion.
+
+The accompanying source is split between \code{formal/Statement.lean}
+and \code{formal/Proof.lean}. Read them as a single module in that order.
+The table gives the short names of the declarations in that module.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Argument & Lean declaration\\
+\midrule
+Integral model and action & \code{model}, \code{mem\_invariants}, \code{sigma\_nine}\\
+Lifting and basis & \code{invariant\_lift}, \code{invariantBasis}, \code{fiberPolyBasis\_rank}\\
+Determinant and cover & \code{JacobianAt.divides}, \code{smoothAt\_of\_jacobians}\\
+Series comparison & \code{Expansion.fiberP\_of\_certificates}\\
+Gap-two comparison & \code{Expansion.extraP\_of\_certificates}\\
+Specializations & \code{six\_local\_checks}, \code{six\_neighbourhoods}\\
+Global calculation & \code{characteristic\_identities}, \code{affine\_smooth}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The proof uses Lean 4.37.1 and the supplied mathlib lockfile.
+The top-level theorem depends only on \code{propext}, \code{Classical.choice}
+and \code{Quot.sound}. The formal check covers the algebraic claim.
+The supplementary arithmetic checker can be run separately from the Lean proof.

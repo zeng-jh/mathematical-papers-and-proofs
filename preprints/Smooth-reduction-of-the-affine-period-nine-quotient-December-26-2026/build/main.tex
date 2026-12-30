@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype,booktabs,enumitem,needspace}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue,breaklinks=true]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Smooth reduction of the affine period-nine quotient},pdfsubject={Arithmetic dynamics},pdfauthor={Jinhong Zeng}}
+\setlength{\emergencystretch}{2em}
+\setlist[enumerate]{itemsep=3pt,topsep=5pt}
+\setlist[itemize]{itemsep=3pt,topsep=5pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Fp}{\mathbf F_p}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\title{Smooth reduction of the affine\protect\\ period-nine quotient}
+\author{Jinhong Zeng\\[2pt]\small AI-generated preprint}
+\date{December 26, 2026}
+\begin{document}
+\maketitle
+\vspace{-1em}
+\begin{abstract}
+For the family $x\mapsto x^2+c$, we prove that the affine quotient of the
+period-nine dynatomic curve over $\mathbf Z$ has smooth reduction at
+$3,7,19$ and $73$. We construct an integral basis of the invariant algebra
+and cover each reduction by two plane curves on suitable open sets.
+A single identity in the plane Jacobian ideal both certifies smoothness
+and forces the chosen coordinate to generate the algebra locally.
+Expansions at infinity identify the plane equations to finite precision.
+A Lean formalization verifies the algebraic theorem, including the polynomial identities.
+\end{abstract}
+\input{sections/00_intro}
+\input{sections/01_orbit_basis}
+\input{sections/02_jacobian}
+\input{sections/03_expansions}
+\input{sections/04_certificates}
+\input{sections/05_verification}
+\input{references}
+\end{document}

@@ -1,0 +1,73 @@
+\section{A quartic coordinate for the conic fibration}
+
+We construct a move when $d\pi_P=0$. Geometric arguments in this section may be read over $\bar k$. All choices used to define the final family will be over $k$.
+
+\lead{The anticanonical pencil.} Put $A=-K_X$. The degree-one anticanonical ring theorem \cite[Proposition 2.3]{VZ} gives a sextic in weights $1,1,2,3$ over $k$. We use the short form
+\[
+w^2=z^3+A_4(x,y)z+B_6(x,y).
+\]
+Here $A_4,B_6$ are binary forms of the indicated degrees. To explain the normalization, the two weight-one generators have a common zero scheme of length one. Indeed every geometric member of $|A|$ is integral by ampleness and $A^2=1$, and two distinct members intersect in length one. Write $O$ for this rational base point. The generators $z,w$ are both nonzero there. For $n=2,3$ the Koszul sequence for $x,y$ and Kodaira vanishing of $H^1(X,(n-2)A)$ identify sections vanishing there with $xH^0((n-1)A)+yH^0((n-1)A)$. The new generator in each degree lies outside that space.
+
+Both pure coefficients of $z^3,w^2$ in the relation are nonzero. Evaluation at $O$ rules out just one vanishing. If both vanished, the relation would be $xP_5+yQ_5$. Exactness of the same Koszul sequence gives $(P_5,Q_5)=(yT_4,-xT_4)$ as sections, hence as polynomials since there are no relations below degree six. This contradicts a nonzero relation. In characteristic zero we can complete the square, replace $(z,w)$ by $(cz,cw)$ when the leading coefficient of $z^3$ is $c$, and translate $z$ by a quadratic to remove $z^2$.
+
+The embedding by $3A$ has coordinates
+\[
+[x^3:x^2y:xy^2:y^3:xz:yz:w].
+\]
+These generate the third Veronese ring. Reduce powers $z^3$ by the equation. For a remaining power $z^i$, $i=1,2$, weight divisible by three leaves at least $i$ linear factors in $x,y$ to pair with it after removing powers of $w$. The rest groups into cubics. This proves the embedding assertion used in Lemma~\ref{r2}.
+
+\Needspace{5\baselineskip}
+\begin{lemma}[location of a critical point]\label{r5}
+The fibration is regular at $O$. If it is critical at $P$, the unique member $E$ of $|A|$ through $P$ is smooth at $P$, and $\pi(P)\ne\pi(O)$.
+\end{lemma}
+
+\begin{proof}
+All fibres have $A$-degree two and arithmetic genus zero by adjunction and linear equivalence. An integral geometric fibre of arithmetic genus zero is smooth. In a reducible or nonreduced fibre every component has $A$-degree one. Such a component cannot pass through $O$. Otherwise the restrictions of the two pencil sections to its normalization have a common zero in degree one, so they are proportional. A member of $|A|$ would contain the component and hence equal it, impossible since the restriction of $\pi$ to a member has degree two. In fact no member can be vertical, by its intersection two with a general fibre.
+
+At a critical point the fibre equation lies in the square of the maximal ideal of the smooth surface. Its intersection with $E$ has total length two. If $E$ were singular there, the local quotient would surject onto the quotient by that square, of length three. Thus $E$ is smooth at $P$ and all the intersection length is at $P$. The fibre misses $O$.
+\end{proof}
+
+Choose an affine coordinate $t$ on the target of $\pi$ with pole at $\pi(O)$ and $t(P)=0$. Write the same letter for its pullback. With $x,y$ fixed on the non-base part of a pencil member, use the derivation
+\[
+\partial=2w\,\partial_z+(3z^2+A_4)\,\partial_w,\qquad r=\partial t.
+\]
+It annihilates the sextic equation and has weight one. Thus $r$ is regular of weight one wherever $t$ is finite.
+
+\Needspace{5\baselineskip}
+\begin{lemma}[quartic and reconstruction]\label{r6}
+There are binary quadratic forms $q_0,\ldots,q_4$ over $k$ and a linear form $\alpha$ with $q_4=\alpha^2$, such that for finite $t$
+\[
+r^2=Q(x,y,t)=\sum_{i=0}^4 q_i(x,y)t^i.
+\]
+On this locus the original coordinates are recovered by
+\[
+\begin{aligned}
+2z&=\alpha r+q_4t^2+\tfrac12q_3t+\tfrac16q_2,\\
+w&=\tfrac12(q_4t+q_3/4)r+
+\alpha\bigl(q_4t^3/2+3q_3t^2/8+q_2t/4+q_1/8\bigr).
+\end{aligned}
+\]
+\end{lemma}
+
+\begin{proof}
+First take a general smooth member of the pencil. It is a plane cubic with origin $O$ in the usual Weierstrass coordinates. General members are smooth by Bertini away from $O$ and by the simple base intersection at $O$. The poles of $t$ on this member are $O+R$ with $R\ne O$, by Lemma~\ref{r5} and transversality for a general tangent direction at $O$. The functions $1,t$ span the complete degree-two system. Lines through the point $-R=(z_0,w_0)$ cut this system after removing their fixed point, since $O+R+(-R)$ is a line section. The vertical line gives the pole divisor. Hence the slope is $m=\alpha t+\gamma$ with $\alpha\ne0$, and
+\[
+w=mz+n,\qquad n=w_0-mz_0 .
+\]
+Here $\alpha,\gamma$ initially refer to this member with a chosen normalization of $x,y$.
+
+The residual equation after dividing the cubic by $z-z_0$ is
+\[
+z^2+(z_0-m^2)z+A_4+z_0^2-m^2z_0-2mn=0 .
+\]
+Differentiating $w=mz+n$ along the cubic gives $\alpha r=2z+z_0-m^2$ after cancellation of $z-z_0$. Thus $r^2$ is the discriminant of the displayed quadratic divided by $\alpha^2$. Its coefficients from degree four down to degree one are
+\[
+\alpha^2,\quad 4\alpha\gamma,\quad 6(\gamma^2-z_0),\quad
+(4\gamma^3-12\gamma z_0+8w_0)/\alpha .
+\]
+Substitution gives the two reconstruction formulas. The linear form $\alpha$ is the first derivative of $1/t$ at $O$ in the direction $(x,y)$. In the local normalization $z=w$ at $O$ we have $z=w=1+O(\mu^4)$ along $(\mu x,\mu y)$. Substituting the rescaled coordinates into $1/t=\alpha(z-z_0)/(w-\gamma z-n_0)$ with $n_0=w_0-\gamma z_0$ on the normalized cubic gives $\mu\alpha+O(\mu^2)$. This identifies $\alpha$ over $k$ and on all directions at once.
+
+For a general finite label $t$, the smooth fibre $C$ misses $O$ and maps by $[x:y]$ to the pencil line with degree two. On $C$, $r^2$ is a section of $2A$, the pullback of $\mathcal O(2)$ on that line. It has equal values on the two sheets over general directions by the discriminant computation, using the same representative $(x,y)$. After dividing by $y^2$ the invariant rational function descends along this separable double cover. The resulting section downstairs has no pole, since a pole would remain a pole on pullback. It is a binary quadratic.
+
+Interpolate these quadratics at five distinct general labels. On general directions the resulting polynomial in $t$ is the quartic just computed. Its coefficients are unique, so Galois invariance gives them over $k$. All three identities hold on a dense open and are regular wherever $t$ is finite. Thus they also hold on singular pencil members and where $\alpha=0$.
+\end{proof}

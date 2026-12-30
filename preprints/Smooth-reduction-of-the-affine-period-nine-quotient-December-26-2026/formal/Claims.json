@@ -1,0 +1,10 @@
+{
+  "workspace": "shared",
+  "targets": [
+    {
+      "name": "D06.affine_smooth",
+      "proposition": "D06.AffineSmooth",
+      "label": "Smoothness of the integral affine quotient at $3,7,19,73$"
+    }
+  ]
+}

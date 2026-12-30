@@ -1,0 +1,65 @@
+\section{The integral orbit basis}
+Set $A_n=S[x]/(x_n-x)$ for $n=3,9$. Substitution by $x_1$ acts on
+$A_n$ with $\sigma^n=1$. To compare these modules put
+\[
+ U=\prod_{i=0}^2(x_i+x_{i+3}),\qquad V=\prod_{i=3}^5(x_i+x_{i+3}),
+ \qquad J=(x_1+x_4)(x_2+x_5).
+\]
+Three successive differences of squares give $x_6-x_3=FU$ and
+$x_9-x_6=FUV$. Thus $G=F(1+U+UV)$, so $H=1+U+UV$ is monic of degree
+$504$ in $x$. Substitution in this expression gives
+\[
+ \sigma H=1+J(x_3+x_6)+JV(x_6+x_9),\qquad
+ \sigma H-H=GJ(1+V).
+\]
+Consequently $\sigma$ descends to $R$ with $\sigma^9=1$, and there is
+an equivariant exact sequence of $S$-modules
+\begin{equation}\label{eq:seq}
+ 0\longrightarrow A_3\xrightarrow{\ \cdot H\ } A_9
+ \longrightarrow R\longrightarrow 0.
+\end{equation}
+Injectivity follows by cancelling $H$ in $S[x]$. The second identity
+above is needed for equivariance of multiplication by $H$.
+
+\begin{lemma}[Lifting fixed classes]\label{lem:lift}
+The map $A_9^\sigma\longrightarrow B$ is surjective.
+\end{lemma}
+\begin{proof}
+For $0\le b<2^n$ write $b=\sum_{i=0}^{n-1}b_i2^i$ with $b_i\in\{0,1\}$.
+The product $m_b=\prod_i x_i^{b_i}$ is monic of degree $b$ in $x$.
+By triangularity these products form an $S$-basis of $A_n$.
+Substitution rotates the bits because $x_n=x$ in $A_n$.
+
+Take a lift $u\in A_9$ of a fixed class in $R$. Write
+$\sigma u-u=Hh$ with $h\in A_3$ using~\eqref{eq:seq}. Summing the
+nine translates and using injectivity gives $\sum_{i=0}^8\sigma^i h=0$
+in $A_3$. On a bit orbit of length $d=1$ or $3$, let $h_j$ be the
+coefficients of $h$ in forward cyclic order. Each coefficient of the
+sum is $(9/d)\sum_j h_j$. Since $S$ is torsion-free over $\Z$,
+$\sum_j h_j=0$. Hence $k_j-k_{j-1}=h_j$ has a cyclic solution by
+partial sums. Combining these solutions gives $k-\sigma k=h$.
+Now $u+Hk$ is fixed and represents the required class.
+\end{proof}
+
+\begin{proposition}[Integral basis]\label{prop:basis}
+Label each orbit of nine-bit words by its greatest integer.
+For each label except $504,508,510,511$, take the sum of the $m_b$
+over the distinct words of that orbit. Their images form an $S$-basis
+of $B$ of rank $56$. They induce an $\Fp[c]$-basis of $B_p$.
+\end{proposition}
+\begin{proof}
+The orbit sums are a basis of $A_n^\sigma$, since fixed coefficients
+are constant on each orbit. For $n=9$ there are
+$(512+2\cdot8+6\cdot2)/9=60$ orbits by counting fixed words of rotations.
+For $n=3$ the labels are $0,4,6,7$. Multiplying these four sums by $H$
+gives fixed classes in $A_9$ represented by monic polynomials of
+degrees $504,508,510,511$, all below $512$. These degrees are labels
+since the unique representative of degree below $512$ of any nonzero
+fixed class has degree equal to its largest orbit label.
+Replace the four corresponding basis vectors by these products.
+The change is unitriangular in order of degree. The products span the
+fixed kernel in~\eqref{eq:seq}. Lemma~\ref{lem:lift} identifies the quotient
+with $B$. Tensoring this free module with $\Fp$ gives the last assertion.
+\end{proof}
+
+\newpage

@@ -1,0 +1,47 @@
+{
+  "id": "Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026",
+  "version": 1,
+  "date": "2026-12-27",
+  "title": "Strong approximation on a punctured del Pezzo surface of degree one",
+  "field": "Arithmetic geometry",
+  "status": "Coordinate theorem checked in Lean",
+  "manuscript": "AI-generated preprint",
+  "source": {
+    "title": "Strong approximation on a punctured del Pezzo surface of degree one",
+    "question": "Strong approximation off the same places after deleting a rational point",
+    "context": "Special case of Olivier Wittenberg, Question 2.11",
+    "url": "https://arxiv.org/pdf/1604.08543v3#page=14",
+    "convention": "Same excluded places, punctured restricted product, arbitrary rational mark"
+  },
+  "problem": "Problem.md",
+  "paper": {
+    "pdf": "paper.pdf",
+    "tex": "build/main.tex",
+    "markdown": "paper.md"
+  },
+  "formal": {
+    "statement": "formal/Statement.lean",
+    "proof": "formal/Proof.lean",
+    "theorem": "Research.main_result",
+    "proposition": "Research.Target",
+    "lean": "4.37.1",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "lockfile": "formal/lake-manifest.json",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checked": true,
+    "replay": "formal/verify.py",
+    "report": "formal/Verification.txt",
+    "receipt": "formal/Receipt.json",
+    "scope": "Coordinate theorem. Geometric and adelic identifications external to Lean.",
+    "translation": "formal/Model.md",
+    "guide": "formal/Verification.md"
+  },
+  "review": "REVIEW.md",
+  "checksums": "SHA256SUMS.txt",
+  "url": "https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/paper.pdf",
+  "author": "Jinhong Zeng"
+}

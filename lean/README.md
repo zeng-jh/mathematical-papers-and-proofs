@@ -1,0 +1,23 @@
+# Lean proof index
+
+[Manuscript map](../CONTENTS.md) · [Revision history](../history.md)
+
+The checked projects use Lean 4.37.1. Each proof is a continuation of its statement in the same Lean module. Use the linked replay instructions with that paper’s pinned dependencies.
+
+## Smooth reduction of the affine period-nine quotient
+
+[Statement](../preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/formal/Statement.lean) · [Top-level proof](../preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/formal/Proof.lean#L12180) · [Replay](../preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/formal/README.md) · [Recorded output](../preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/formal/Verification.txt)
+
+The theorem checks smoothness of the special fibers of the affine quotient at the four specified primes. The [finite certificates](../preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/certificates/README.md) can also be inspected separately.
+
+## Strong approximation on a punctured del Pezzo surface of degree one
+
+[Statement](../preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/formal/Statement.lean#L153) · [Top-level proof](../preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/formal/Proof.lean#L25615) · [Replay](../preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/formal/README.md) · [Recorded output](../preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/formal/Verification.txt)
+
+The theorem uses a coordinate model. The [identifications with the intrinsic problem](../preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/formal/Model.md) remain outside Lean.
+
+## A log-free bound for the essential minimum on abelian varieties
+
+[Proposed theorem](../preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf) · [Proof status](../preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/REVIEW.md)
+
+Formalization is in progress. No final verified theorem or receipt is included for this argument or its two corollaries.

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "exit": 0,
+  "utc": "2026-12-27T19:17:58.557750+00:00",
+  "digest": "f18b94c593666464ed7d6dfbf8d15c828c6b43044c97dc0ecb52452a0dd6fcd3",
+  "script": "46b71adb9d68c5793e7ae8e2e97a725d7f59e360281e69456dab442d83b514e3",
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "output": "'Research.main_result' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "axioms": {
+    "Research.main_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

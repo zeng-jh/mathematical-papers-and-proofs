@@ -1,0 +1,63 @@
+\section{Recognizing the characteristic equations at infinity}
+The input to Lemma~\ref{lem:det} must be the characteristic polynomial
+of multiplication in the actual invariant algebra. We identify it
+by evaluating at $56$ cycles. Work in $K((t))$ with $c=-t^{-2}$.
+Writing $x_i=y_i/t$ turns the iteration into
+\begin{equation}\label{eq:cycle}
+ y_i^2=1+t y_{i+1},\qquad i\in\Z/9\Z .
+\end{equation}
+For each word $s=(s_i)$ of nine signs there is a unique solution in
+$K[[t]]$ with constant terms $s_i$. Indeed, if
+$y_i=\sum_{n\ge0}u_{i,n}t^n$, $u_{i,0}=s_i$, one recovers each row by
+\begin{equation}\label{eq:rec}
+ 2s_i u_{i,n}=u_{i+1,n-1}-\sum_{j=1}^{n-1}u_{i,j}u_{i,n-j}
+ \qquad(n\ge1).
+\end{equation}
+All four primes are odd, so the coefficient on the left is invertible.
+
+Discard words fixed by rotation through three positions and choose one
+representative of each remaining orbit. There are $(2^9-2^3)/9=56$
+choices. These sign orbits index evaluations, whereas the bit orbits
+of Proposition~\ref{prop:basis} index basis elements. For each chosen $s$
+some $s_{i+3}\ne s_i$. Hence $x_{i+3}-x_i$ evaluates to a nonzero
+Laurent series. Since $F$ divides this difference by iteration, $F$
+is nonzero there. Equation~\eqref{eq:cycle} gives $G=0$, so $H=0$.
+We therefore have a map $R\to K((t))$ for each chosen word. Restrict
+to $B$ and extend scalars to obtain $B_p\to K((t))$.
+
+For $L=L_{k,g}$ let $r_s$ denote $t^2$ times its value. Thus
+\begin{equation}\label{eq:root}
+ r_s=t\sum_i y_i+k\sum_i y_i y_{i+g}.
+\end{equation}
+The value is unchanged by cyclic rotation.
+\begin{lemma}[Finite precision]\label{lem:prec}
+Suppose the $r_s$ are pairwise distinct modulo $t^{11}$.
+Let $Q=\sum_{i=0}^{56}Q_i(c)T^i$ be monic of degree $56$ in $T$
+with $\deg Q_i\le56-i$. If
+\begin{equation}\label{eq:prod}
+ \prod_s(T-r_s)\equiv
+ \sum_{i=0}^{56}t^{2(56-i)}Q_i(-t^{-2})T^i
+ \pmod{t^{113}}
+\end{equation}
+in $K[[t]][T]$, then $Q=P_L$.
+\end{lemma}
+\begin{proof}
+Each $r_s/t^2$ is a root of $P_L(-t^{-2},T)$ by $P_L(L)=0$.
+As the $56$ roots are distinct in $K((t))$ and the polynomial
+is monic of degree $56$, the left side of~\eqref{eq:prod} equals
+$t^{112}P_L(-t^{-2},T/t^2)$ exactly. Write $P_i=[T^i]P_L$.
+If $P_i-Q_i$ has degree $d\ge0$ then
+\[
+ \ord_t\!\left(t^{2(56-i)}(P_i-Q_i)(-t^{-2})\right)
+ =2(56-i-d)\le112.
+\]
+The leading coefficient gives the unique lowest power of $t$.
+This contradicts~\eqref{eq:prod}, which forces order at least $113$.
+\end{proof}
+
+The bound in the lemma applies only to the proposed $Q$. No bound on
+the unknown characteristic coefficients enters the test. In particular
+the precision accounts for the constant coefficient in $T$, where
+the power $t^{112}$ can still occur.
+
+\newpage

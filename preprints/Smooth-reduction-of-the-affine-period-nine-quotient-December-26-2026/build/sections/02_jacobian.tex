@@ -1,0 +1,74 @@
+\section{A Jacobian identity gives a generator}
+Fix $p$ as in Theorem~\ref{thm:main}, put $K=\Fp$ and $D=K[c]$, and
+write $M_z$ for the matrix of multiplication by $z$ on $B_p$ in the basis
+of Proposition~\ref{prop:basis}. For $L\in B_p$ put
+\[
+ P=P_L=\det(TI-M_L),\qquad
+ \delta_L=\det[\,1,L,\ldots,L^{55}\,]\in D,
+\]
+where the second matrix has coordinate columns in the same basis.
+Set $A=D[T]/(P)$ and let $\tau$ be the class of $T$ in $A$.
+An identity involving $P$ will let us work without computing $\delta_L$.
+
+\begin{lemma}[Power determinant]\label{lem:det}
+If $E\in D$ and $a,b,h\in D[T]$ satisfy
+\begin{equation}\label{eq:jac}
+ aP+bP_T+hP_c=E,
+\end{equation}
+then $\delta_L$ divides $E^{56}$ in $D$.
+\end{lemma}
+\begin{proof}
+Reduce $\adj(TI-M_L)$ modulo $P$ to obtain a matrix $J_L$ over $A$.
+The adjugate identity gives $J_L M_L=\tau J_L$.
+Consider the $D$-linear functionals $\varphi:B_p\to A$ satisfying
+$\varphi(Lz)=\tau\varphi(z)$. Their possible values at $1$ form
+an ideal of $A$ since the functionals form an $A$-module.
+For each $i,j$ the map
+\[
+ z\longmapsto (J_L M_z)_{ij}
+\]
+is such a functional, by $M_{Lz}=M_L M_z$. Its value at $1$ is
+$(J_L)_{ij}$. Thus the ideal contains every entry of $J_L$.
+
+Differentiate the determinant in $K[c,T]$ before passing to $A$.
+Expansion by cofactors gives, in $A$,
+\[
+ \overline{P_T}=\tr(J_L),\qquad
+ \overline{P_c}=-\tr(J_L\,\partial_c M_L).
+\]
+Both belong to the ideal, hence so does $E$ by~\eqref{eq:jac}.
+Choose $\varphi$ with $\varphi(1)=E$. Then $\varphi(L^i)=E\tau^i$.
+As $P$ is monic of degree $56$, the powers $1,\tau,\ldots,\tau^{55}$
+form a $D$-basis of $A$. In these coordinates
+$[\varphi][\,1,L,\ldots,L^{55}\,]=E I_{56}$.
+Taking determinants proves the divisibility.
+\end{proof}
+
+\begin{proposition}[A smooth plane open]\label{prop:open}
+Under the hypotheses of Lemma~\ref{lem:det}, the map
+$A[1/E]\to B_p[1/E]$ sending $\tau$ to $L$ is an isomorphism,
+and both algebras are smooth over $K$.
+\end{proposition}
+\begin{proof}
+Cayley--Hamilton applied to $M_L$ and then to $1$ gives $P(L)=0$.
+The matrix of the resulting homomorphism has determinant $\delta_L$,
+which becomes a unit by Lemma~\ref{lem:det}.
+
+For smoothness, let $I^2=0$ in a $K$-algebra $C$ and take a map
+$A[1/E]\to C/I$. Lift $c,T$ arbitrarily to define
+$\psi:K[c,T]\to C$. Then $\psi(P)\in I$. For
+$\partial=b\partial_T+h\partial_c$, the element $\psi(\partial P)$
+is a unit since it reduces to the image of $E$. Set
+$\epsilon=\psi(P)/\psi(\partial P)$. The correction
+\[
+ q\longmapsto\psi(q)-\epsilon\,\psi(\partial q)
+\]
+is multiplicative because $\epsilon^2=0$. It kills $P$, keeps $E$
+invertible and lifts the given map. This proves formal smoothness
+over $K$. Finite presentation gives smoothness.
+\end{proof}
+
+The correction can move $c$. This is precisely why a nonzero $P_c$
+can certify a smooth point even where $P_T$ vanishes.
+
+\newpage

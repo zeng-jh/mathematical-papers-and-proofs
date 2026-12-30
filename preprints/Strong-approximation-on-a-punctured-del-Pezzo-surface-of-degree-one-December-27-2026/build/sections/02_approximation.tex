@@ -1,0 +1,37 @@
+\section{From a move to approximation}
+
+\Needspace{5\baselineskip}
+\begin{lemma}[choosing a centre]\label{r3}
+With $P\in X(k)$ fixed and under the density hypothesis of Theorem~\ref{r1}, every nonempty $k$-open of $X$ contains a $k$-point.
+\end{lemma}
+
+\begin{proof}
+The rational mark supplies a local point at every place. At one finite place outside $S$, the points of the open are dense in $X(k_v)$. Indeed a proper closed subset of a smooth geometrically integral variety has empty interior in a local analytic chart. A regular function vanishing on a ball has zero power series there and hence zero germ, by injectivity into the completed local ring. Prescribe this one open condition and use density on the product.
+\end{proof}
+
+\Needspace{5\baselineskip}
+\begin{proposition}[transport and approximation]\label{r4}
+If a move exists, the conclusion of Theorem~\ref{r1} holds at $P$.
+\end{proposition}
+
+\begin{proof}
+Write $\psi=\phi^{-1}$ and $M=\phi(P)$. On a neighbourhood of $P$ represent $\phi$ and $\pi\phi$ by projective tuples of homogeneous forms, each tuple of a common degree and nonvanishing at $P$. Such tuples are obtained by taking affine coordinates about the image, clearing denominators that are units at $P$, and homogenizing. Write $L$ for the pair representing $\pi\phi$, and $u_0=\pi(M)$.
+
+Enlarge the fixed set $B$ of Lemma~\ref{r2} so that all forms have integral coefficients and both tuples have primitive values on a fixed primitive representative of $P$ away from $B$. For $v\notin B$ and $x\equiv_v P$, these tuples are defined at $x$ and
+\[
+\phi(x)\equiv_v M,\qquad [L(x)]\equiv_v u_0.
+\]
+This follows by scaling the two input vectors to agree modulo the maximal ideal. In particular, if $L(x)\wedge u=0$ for a projective label $u$, a collision at $P$ forces $u\equiv_v u_0$. Here the wedge is the determinant of two vectors of length two.
+
+Take a nonempty basic adelic box with open conditions $W_v\subset U(k_v)$ at a finite set $T$ disjoint from $S$, and $I_v(P)$ at all other places outside $S$. Enlarge the set of tests to $E=T\cup(B\setminus S)$, imposing $I_v(P)$ at each added place. Consider the nonempty $k$-open of points $Q$ away from $P$ where $\phi,\psi$ are inverse at $Q,\phi(Q)$, the displayed tuples are defined, and $u=\pi(\phi(Q))$ differs from $u_0$ and has smooth geometric conic fibre. It is nonempty by birationality and generic smoothness. Lemma~\ref{r3} gives one point of this open. At an auxiliary place outside $S\cup E$ it is integral in $U$, since distinct rational projective points have distinct reductions almost everywhere. Add this place to $E$, requiring both integrality and membership in the open there. All conditions on $E$ are nonempty and open in $X(k_v)$. Density now gives a rational $Q$ satisfying them, necessarily in the chosen open.
+
+Set $Y=\phi(Q)$. Parametrize $C=\pi^{-1}(u)$ over $k$ by $g:\mathbf P^1\to C$ with $g(0)=Y$. The composite $\psi g$ is defined at $0$ and extends to a morphism $c:\mathbf P^1\to X$ by properness and regularity of the source curve. Thus $c(0)=Q$. On a dense open of the line we have $\phi c=g$ and $L(c(t))\wedge u=0$. The latter identity extends everywhere as a homogeneous equation. It excludes $P$ from the entire image of $c$ since $L(P)$ represents $u_0\ne u$.
+
+The set
+\[
+R_Q=\{v\notin S\cup E:u\equiv_v u_0\}
+\]
+is finite. For each of its places, Lemma~\ref{r2} supplies a point of $C$ separated from $M$. The corresponding local parameter open meets the affine line away from the finitely many exceptions to $\phi c=g$, because a nonempty open over $k_v$ is infinite. On this smaller open $c(t)$ is separated from $P$ by the forward reduction implication. At places in $E$ take $t$ close enough to $0$ to retain the conditions at $Q$. At every remaining place outside $S$, the wedge identity guarantees separation for every parameter.
+
+Weak approximation on the affine line gives a single $t\in k$ meeting the finitely many parameter conditions. Then $c(t)$ is in the original box. Every added test imposed integrality, so the set excluded from approximation is still $S$.
+\end{proof}

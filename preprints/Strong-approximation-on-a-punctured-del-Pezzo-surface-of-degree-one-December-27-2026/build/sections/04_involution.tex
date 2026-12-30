@@ -1,0 +1,72 @@
+\section{Exchanging two residual intersections}
+
+Choose a $k$-affine coordinate $s$ on the pencil line centred at the member through $P$, normalizing a linear combination of $x,y$ to one. In this chart Lemma~\ref{r6} reads
+\[
+r^2=F(t)+sG(t)+s^2D(t),\qquad [t^4]Q=(e+fs)^2
+\]
+for polynomials of degree at most four and scalars $e,f$. The point $P$ has coordinates $(s,t,r)=(0,0,0)$ by criticality.
+
+\Needspace{5\baselineskip}
+\begin{lemma}[the branch at the mark]\label{r7}
+In these coordinates
+\[
+F(t)=at+bt^2+ct^3+e^2t^4,\qquad
+a\ne0,\qquad (e,c)\ne(0,0),\qquad G(0)=0 .
+\]
+The quartic chart identifies an open neighbourhood of $P$ with an open on this surface.
+\end{lemma}
+
+\begin{proof}
+On the marked member $E$, $t$ is a separable function of degree two. The derivation $\partial$ is nonzero at $P$ by Lemma~\ref{r5}. On the function field of $E$, differentiating $r^2=F(t)$ and cancelling $r=\partial t\ne0$ gives $2\partial r=F'(t)$. If $\partial r$ vanished at $P$, both $\partial z$ and $\partial w$ would vanish there by reconstruction, since $\partial t(P)=0$. This is impossible. Hence $F'(0)\ne0$. If $e=c=0$, the formula for $2z$ would be constant on $E$, which contradicts its cubic equation. The function $s$ is a local parameter transverse to $E$ at $P$. Differentiation on $X$ at $P$, using $r(P)=0$ and $dt_P=0$, now gives $G(0)=0$.
+
+The equation is irreducible since its right side has a simple zero at the origin and hence is not a square in the rational function field. The projection to $(s,t)$ is dominant by the degree-two restriction to general pencil members. Since the irreducible quartic surface is finite over this plane, the image of $X$ in the surface is dense. The reconstruction formulas give its inverse on this image. They satisfy the surface equation identically and the inverse identities wherever the return chart is defined, by density. At the mark the reconstructed point is $P$ itself and the chart is defined. This proves the local assertion.
+\end{proof}
+
+The aim is to vary the image of the origin on this chart. We use a centre on the surface, allowing both its coordinates $s,t$ to vary. Only to test the domain and variation will we specialize the centre to $s=0$.
+
+\lead{The pencil through a centre.} Let $(s_0,t_0,\rho)$ be a centre with $\rho\ne0$. Set $z'=s-s_0$ and $T=t-t_0$ and expand the equation as
+\[
+r^2=F_0(T)+z'G_0(T)+(z')^2D_0(T).
+\]
+Thus $F_0(0)=\rho^2$ and the coefficient of $T^4$ on the right is $(b_0+fz')^2$ with $b_0=e+fs_0$. Define
+\[
+\begin{aligned}
+L_0(T)&=\rho+F_0'(0)T/(2\rho)+b_0T^2,\\
+L_1(T)&=G_0(0)/(2\rho)+fT^2,\\
+Z&=(r-L_0-z'L_1)/T^2,\qquad \epsilon=z'/(TZ).
+\end{aligned}
+\]
+Substitute $z'=\epsilon TZ$ and $r=L_0+z'L_1+T^2Z$. The equation after division by $T^2$ is
+\[
+\begin{aligned}
+A_* Z^2+B_* Z+C_*&=0,\\
+A_*&=\epsilon^2D_0-(\epsilon L_1+T)^2,\\
+B_*&=\epsilon(G_0-2L_0L_1)/T-2L_0,\\
+C_*&=(F_0-L_0^2)/T^2 .
+\end{aligned}
+\]
+The constant term in the numerator for $B_*$ vanishes and the numerator for $C_*$ vanishes to order at least two. The leading square cancels the top powers, giving degrees at most $3,2,1$ respectively in $T$. Consequently
+\[
+W=2A_*Z+B_*,\qquad W^2=\Delta(T)=B_*^2-4A_*C_*=\sum_{i=0}^4\Delta_iT^i .
+\]
+The polynomial $C_*$ is independent of $\epsilon$. When it is linear let $\lambda$ be its root. Set $\nu=B_*(\lambda)$ and $m=\Delta'(\lambda)/(2\nu)$.
+
+\Needspace{5\baselineskip}
+\begin{lemma}[exchange]\label{r8}
+Suppose the quantities above are defined with $T Z A_*(T)\nu(T-\lambda)\ne0$. Take the unique $h$ for which
+\[
+W=H_h(T),\qquad H_h(V)=h(V-\lambda)^2-\nu-m(V-\lambda).
+\]
+When $h^2\ne\Delta_4$, put
+\[
+T'=2\lambda-T+\frac{2mh+4\lambda\Delta_4+\Delta_3}{h^2-\Delta_4},\qquad
+W'=H_h(T').
+\]
+When $A_*(T')\ne0$, recover $Z'=(W'-B_*(T'))/(2A_*(T'))$ and then recover the shifted pencil coordinate and ordinate by the substitution above with $T',Z'$. This gives an involution wherever both evaluations are defined with the stated nonvanishings.
+\end{lemma}
+
+\begin{proof}
+The polynomial $H_h(V)^2-\Delta(V)$ is divisible by $(V-\lambda)^2$, since $\Delta(\lambda)=\nu^2$ and $2\nu m=\Delta'(\lambda)$. In the variable $V-\lambda$ the remaining quadratic has leading coefficient $h^2-\Delta_4$ and linear coefficient $-2mh-4\lambda\Delta_4-\Delta_3$. The formula interchanges its two roots by their sum. The second point therefore satisfies the discriminant equation. Recovery gives the original surface equation and preserves $\epsilon$ when $T'Z'\ne0$. Provided $T'\ne\lambda$, the second point determines the same $h$. The same exchange then returns the starting point, including its ordinate.
+\end{proof}
+
+All operations are rational over $k$ in the centre and the input. Lemma~\ref{r8} alone leaves open whether the mark belongs to the domain for any centre. We address that issue next.

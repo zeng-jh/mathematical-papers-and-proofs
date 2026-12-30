@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype,booktabs,enumitem,needspace}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue,breaklinks=true]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Strong approximation on a punctured del Pezzo surface of degree one},pdfsubject={Arithmetic geometry},pdfauthor={Jinhong Zeng}}
+\setlength{\emergencystretch}{2em}
+\setlist[enumerate]{itemsep=3pt,topsep=5pt}
+\setlist[itemize]{itemsep=3pt,topsep=5pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\newcommand{\lead}[1]{\par\Needspace{3\baselineskip}\noindent\textbf{#1}\enspace\ignorespaces}
+\title{Strong approximation on a punctured\protect\\ del Pezzo surface of degree one}
+\author{Jinhong Zeng\\[2pt]\small AI-generated preprint}
+\date{December 27, 2026}
+\begin{document}
+\maketitle
+\vspace{-1em}
+\begin{abstract}
+Suppose a degree-one del Pezzo surface over a number field carries two conic fibrations with positive geometric intersection and satisfies strong approximation off a finite set containing the archimedean places. We show that deleting any rational point preserves strong approximation off the same set. The issue is to avoid the puncture modulo every untested prime, even when both fibrations are critical there. On a quartic model we construct a family of birational involutions whose images of the point have varying fibre label. We then use a rational conic through an approximating point to correct the remaining local collisions. A formal power series argument makes the exceptional primes independent of that conic. The accompanying Lean proof checks a coordinate formulation. We give the geometric and adelic identifications separately.
+\end{abstract}
+\input{sections/00_intro}
+\input{sections/01_local_points}
+\input{sections/02_approximation}
+\input{sections/03_quartic}
+\input{sections/04_involution}
+\input{sections/05_variation}
+\input{sections/06_verification}
+\input{references}
+\end{document}

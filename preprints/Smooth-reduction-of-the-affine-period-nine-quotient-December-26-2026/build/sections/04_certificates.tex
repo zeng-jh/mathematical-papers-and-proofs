@@ -1,0 +1,71 @@
+\section{The finite calculation and the proof}
+For each of the following pairs of functions, the aim is to find
+polynomials $E_0,E_1$ as in~\eqref{eq:jac} which have no common zero
+even over an algebraic closure. Write
+$m=\max_{s\ne s'}\ord_t(r_s-r_{s'})$ for a given function.
+The numerical columns below are diagnostics from the arithmetic replay.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{c@{\qquad}lrr@{\qquad}lrr}
+\toprule
+ & \multicolumn{3}{c}{First chart} & \multicolumn{3}{c}{Second chart}\\
+\cmidrule(r){2-4}\cmidrule(l){5-7}
+$p$ & $L$ & $m$ & $\deg E_0$ & $L$ & $m$ & $\deg E_1$\\
+\midrule
+$3$  & $L_{2,2}$ & 7  & 989  & $L_0$     & 10 & 252\\
+$7$  & $L_0$     & 10 & 428  & $L_{2,1}$ & 6  & 1084\\
+$19$ & $L_{1,1}$ & 6  & 1081 & $L_{2,1}$ & 6  & 1101\\
+$73$ & $L_0$     & 10 & 429  & $L_{1,1}$ & 6  & 1059\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{lemma}[Eight charts]\label{lem:charts}
+For each row, both functions satisfy the separation and product tests
+of Lemma~\ref{lem:prec} for their respective candidate polynomials $Q$.
+For each such $Q$ there are polynomials $a,b,h$ with
+$aQ+bQ_T+hQ_c=E(c)$. The two $E$'s in each row generate $K[c]$ as an ideal.
+\end{lemma}
+\begin{proof}[Proof by explicit certificates]
+The directory \code{certificates/charts/} contains one file per chart.
+For example, \code{p3\_k2\_g2.json} corresponds to $p=3$, $k=g=2$.
+Use $k=0,g=1$ for $L_0$. An entry in row $i$, column $j$ is the
+coefficient of $T^i c^j$, counted from zero. Missing coefficients are zero.
+
+\begin{enumerate}
+\item Choose the least word in each orbit of length nine, ordered
+lexicographically with $-1<1$. Apply~\eqref{eq:rec} through degree $112$.
+For each chart compute~\eqref{eq:root}, retaining these same $113$
+coefficients. The $56$ prefixes of length $11$ are distinct.
+\item Multiply the factors $T-r_s$ modulo $t^{113}$, starting with $1$.
+At each step replace coefficient $v_i$ by $v_{i-1}-r_s v_i$, using
+zero outside the previous range. For the final product $V$, form
+\[
+ q_{ij}=(-1)^j[t^{2(56-i-j)}T^i]V
+ \qquad(0\le i\le56,\ 0\le j\le56-i).
+\]
+These entries agree with \code{Q}. The remaining coefficients through
+$t^{112}$ vanish, giving~\eqref{eq:prod}. The row $i=56$ is $[1]$.
+\item Read $a,b,h$ from \code{A}, \code{B}, \code{C}. For each of the three
+products use ordinary convolution in the two indices, differentiating
+$Q$ entrywise first when required. Their sum has zero rows for $i>0$.
+Row zero equals the array \code{E} in increasing powers of $c$.
+\item Euclidean division of the two $E$'s gives monic gcd $1$ in all
+four rows. Equivalently, the Lean certificates exhibit
+$W_0D_0E_0+W_1D_1E_1=1$ with $W_i,D_i\in K[c]$.
+The $D_i$ are auxiliary factors. No identification with $\delta_L$ is used.
+\end{enumerate}
+The file \code{certificates/check.py} performs these operations. The
+Lean proofs of the polynomial identities use data internal to the proof.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Lemmas~\ref{lem:prec} and~\ref{lem:charts} identify both equations
+in each row with the required characteristic polynomials.
+By Proposition~\ref{prop:open} the two opens where $E_0$ and $E_1$,
+respectively, are invertible are smooth over $K$. Their union is $\Spec B_p$
+by the unit ideal identity. Smoothness is local on the source.
+\end{proof}
+
+\newpage

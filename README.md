@@ -4,14 +4,22 @@ A collection of mathematical preprints by **Jinhong Zeng**, with LaTeX sources, 
 
 ## Navigating the collection
 
+- Read the [overview](overview.pdf) for a one-page guide to the three problems.
 - Use the [manuscript map](CONTENTS.md) to compare abstracts and verification status.
 - Browse [preprints](preprints/) for each paper’s PDF, Markdown text, source, citation and build instructions.
+- See the [Lean proof index](lean/README.md) for the checked statements and replay instructions.
 - Consult the [history](history.md) for revisions and the [submission guide](GUIDE.md) for the file layout.
 
 ## Manuscripts
 
 **[A log-free bound for the essential minimum on abelian varieties](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf)**<br>
 Proposed proof. Full Lean verification is in progress. [Files and citation](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/README.md)
+
+**[Strong approximation on a punctured del Pezzo surface of degree one](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/paper.pdf)**<br>
+Coordinate theorem checked in Lean. The geometric and adelic identifications require separate review. [Files and citation](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/README.md)
+
+**[Smooth reduction of the affine period-nine quotient](preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/paper.pdf)**<br>
+Algebraic theorem checked in Lean. Nine chart certificates are available. [Files and citation](preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/README.md)
 
 ## Verification and attribution
 

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "exit": 0,
+  "utc": "2026-12-26T18:14:17.353268+00:00",
+  "digest": "264e8485d1094063f667d08ddc8337427c62fff9637341781de5eab4b656e15f",
+  "script": "c30e236ca1a8cfdabbe18868994464d885c191c2058081882f32cf4f366b5ba5",
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "output": "'D06.affine_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "axioms": {
+    "D06.affine_smooth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

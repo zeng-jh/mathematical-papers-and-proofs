@@ -1,0 +1,57 @@
+\section{Variation at the critical point}
+
+\Needspace{5\baselineskip}
+\begin{proposition}[a moving image]\label{r9}
+There is a nonempty $k$-open of centres in $X$ for which the exchange gives a birational involution defined at $P$ and at its image. The label of that image under $\pi$ varies nontrivially with the centre.
+\end{proposition}
+
+\begin{proof}
+Work first on the geometric marked member and use the unshifted coordinate $t$. Write the centre as $(0,x_0,\rho)$, where $\rho^2=F(x_0)$. Here $x_0$ is a fibre label, unrelated to the weight-one coordinate $x$. This curve is integral by the simple zero of $F$. It is birational to $E$ by Lemma~\ref{r7}, so we may work at its generic point. Define
+\[
+d=\frac{F'(x_0)}{2\rho},\qquad
+L(t)=\rho+d(t-x_0)+e(t-x_0)^2,\qquad
+\ell=c+4e^2x_0-2ed .
+\]
+The polynomial $F-L^2$ has a double zero at $x_0$ and degree at most three. Comparing its cubic and constant coefficients gives
+\[
+F(t)-L(t)^2=(t-x_0)^2\ell(t-u),\qquad
+u=\frac{L(0)^2}{x_0^2\ell},\qquad v=L(u).
+\]
+In particular $v^2=F(u)$. We check first that $\ell\ne0$ and $u$ varies. Near the smooth branch $(x_0,\rho)=(0,0)$, use $\rho$ as uniformizer. Then $x_0\sim\rho^2/a$ and $L(0)\sim\rho/2$, where $\sim$ means equality of leading terms. If $e\ne0$ we have $\ell\sim-ea/\rho$ and $u\sim-a/(4e\rho)$. If $e=0$ then $\ell=c\ne0$ and $u\sim a/(4cx_0)$. In both cases $u$ has a pole and $v$ is generically nonzero.
+
+The second parabola is tangent at $(u,v)$ and passes through the origin. Put
+\[
+d_u=F'(u)/(2v),\qquad j=(u d_u-v)/u^2,\qquad
+H(t)=v+d_u(t-u)+j(t-u)^2 .
+\]
+The double zero at $u$ and the zero at $0$ give
+\[
+F(t)-H(t)^2=(t-u)^2(e^2-j^2)t(t-y_0),\qquad
+y_0=Y(u),
+\]
+where
+\[
+Y(U)=\frac{4aF(U)}
+ {(-a+cU^2+2e^2U^3)^2-4e^2U^2F(U)} .
+\]
+Indeed $j=(uF'(u)-2F(u))/(2vu^2)$ and comparison of the coefficient of $t$ gives $y_0=a/(u^2(j^2-e^2))$. The denominator displayed for $Y$ has constant coefficient $a^2$. Thus $j^2\ne e^2$ generically and $Y(U)\sim4U$ at zero. In particular $y_0$ varies and differs generically from $u$.
+
+We also need $y_0\ne x_0$. If $e\ne0$ the terms of degrees six and five in the denominator of $Y$ cancel. The numerator has degree four, so $Y$ cannot vanish at infinity. Since $u$ has a pole as $x_0$ tends to zero, $y_0$ cannot be $x_0$. If $e=0$ then $Y(u)\sim4a/(cu)\sim16x_0$ at the same branch. This proves the distinction also in the cubic case.
+
+\lead{Checking the two evaluations.} For the input $P$ we have $T=-x_0$, $Z=-L(0)/x_0^2$ and $\epsilon=0$. On this slice the formulas simplify to
+\[
+A_*=-T^2,\quad B_*=-2L(t),\quad C_*=\ell(t-u),\quad
+W=-2r,\quad \Delta=4F(t).
+\]
+Hence $\lambda=u-x_0$ and $\nu=-2v$. The parabola $H_h$ in Lemma~\ref{r8} is exactly $2H(t)$ after translation, with $h=2j$. The second residual intersection sends $P$ to
+\[
+(s,t,r)=(0,y_0,-H(y_0)).
+\]
+The leading coefficient test is $4(j^2-e^2)\ne0$. At the new input $T'=y_0-x_0\ne0$ and $T'-\lambda=y_0-u\ne0$. Its $Z'$ is nonzero, since $F(y_0)-L(y_0)^2=(y_0-x_0)^2\ell(y_0-u)\ne0$. At the first input $u\ne0$ supplies $T\ne\lambda$. All these tests hold at the generic centre. The image lies in the return chart generically, since its label varies and the omitted locus on the integral marked curve is finite. Thus the original surface coordinates can be recovered in both directions.
+
+Require the finitely many denominators and chart tests for the centre, for $P$ and for its image to be nonzero. These are open conditions over $k$ on the surface of centres, and the geometric calculation proves their simultaneous nonemptiness. For a fixed centre there, the two compositions are identities on an open neighbourhood of $P$ by Lemma~\ref{r8} and reconstruction. In particular the map is dominant and birational, with itself as rational inverse. Its label at $P$ cannot be constant on the surface of centres since it already varies on the test curve. This proves the proposition without asking for a second rational point of $E$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{r1}]
+If $d\pi_P\ne0$ take the identity. Otherwise apply Proposition~\ref{r9}. Smooth geometric conic fibres occur off a finite closed subset of the base by spreading out the generic conic. Remove the inverse image of that subset under the varying label, and also the inverse image of $\pi(P)$. This leaves a nonempty $k$-open. Lemma~\ref{r3} supplies a rational centre there, giving a move whose image of $P$ is on a smooth fibre. Proposition~\ref{r4} now applies. Since $P$ was arbitrary, this proves the required density for every puncture with the same $S$.
+\end{proof}

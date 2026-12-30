@@ -1,0 +1,10 @@
+{
+  "workspace": "shared",
+  "targets": [
+    {
+      "name": "Research.main_result",
+      "proposition": "Research.Target",
+      "label": "Main result of Problem.md"
+    }
+  ]
+}

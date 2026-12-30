@@ -1,0 +1,43 @@
+\section{The question and the two charts}
+Put $S=\Z[c]$, $x_0=x$ and $x_{i+1}=x_i^2+c$. In $S[x]$ write
+\[
+ F=x_3-x,\qquad G=x_9-x,\qquad H=G/F=\Phi_9(x,c).
+\]
+The substitution $\sigma(x)=x_1$, fixing $c$, induces an action of the cyclic
+group of order nine on $R=S[x]/(H)$, as verified below. Put
+$B=R^{\langle \sigma\rangle}$ and $Y_0(9)=\Spec B$.
+
+\begin{theorem}[Affine reduction]\label{thm:main}
+For every $p\in\{3,7,19,73\}$, the scheme
+\[
+ Y_0(9)\times_{\Spec\Z}\Spec\Fp=\Spec B_p,\qquad
+ B_p=\Fp\otimes_{\Z} B,
+\]
+is smooth over $\Fp$.
+\end{theorem}
+
+This answers Question 10.2(1) of Doyle, Krieger, Obus, Pries,
+Rubinstein-Salzedo and West~\cite{DKOPRW} for the integral affine quotient.
+We use Definitions 3.3 and 3.7 over $\Z$ and the reduction convention
+following their Theorem 10.1. The four primes are precisely the prime
+divisors of $2^9-1=7\cdot73$ and $2^9+1=3^3\cdot19$.
+The assertion concerns the affine curve. It allows ramification over the
+$c$-line and makes no assertion about a compactification.
+
+Two difficulties govern the argument. First, reduction at $3$ precludes
+averaging over the group. We lift invariant classes integrally and only
+then reduce the fixed ring. Second, a plane equation
+satisfied by a function on a curve may lose information where that function
+fails to generate its coordinate ring. We show that its characteristic
+equation detects this failure through the two partial derivatives.
+
+For indices modulo nine define in $B_p$
+\begin{equation}\label{eq:L}
+ L_{k,g}=\sum_{i=0}^8 x_i + k\sum_{i=0}^8 x_i x_{i+g},
+ \qquad L_0=L_{0,1}.
+\end{equation}
+Here the sums denote images of integral invariants. Each prime will require
+only two choices of $(k,g)$. We first determine the degree of the resulting
+equations and then derive a test for their smooth opens.
+
+\newpage

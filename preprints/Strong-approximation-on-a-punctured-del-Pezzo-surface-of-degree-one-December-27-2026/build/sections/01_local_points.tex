@@ -1,0 +1,38 @@
+\section{Integral points on a moving conic}
+
+Fix a projective embedding over $k$. At a finite place $v$, write $x\equiv_v p$ for equality of the projective reductions obtained by scaling each vector to be primitive. Write $\mathcal O_v$ for the valuation ring in $k_v$ and $\kappa_v$ for its residue field. For the closure of $X$ in projective space over the integers with the section of $P$ removed, the integral set is
+\[
+I_v(P)=\{x\in X(k_v):x\not\equiv_v P\}.
+\]
+Indeed, the projective point extends uniquely by properness and it avoids the section precisely when its closed point does. These sets are open. Different choices of model agree away from finitely many places after spreading out the identity. We use this model throughout.
+
+\Needspace{5\baselineskip}
+\begin{lemma}[uniform escape]\label{r2}
+Suppose $M\in X(k)$ is regular for $\pi$. Use the embedding by $-3K_X$. There is a finite set $B$ of finite places, depending on $X,\pi,M$ and the embedding, with the following property. For every smooth geometric conic fibre defined over $k$ with a point $Y\in X(k)$, and each $v\notin B$, the fibre has a $k$-point whose reduction differs from that of $M$.
+\end{lemma}
+
+\begin{proof}
+Write $A=-K_X$. The embedding is recalled in Section~4. For a smooth fibre $C$ we have $C^2=0$ and $A\cdot C=2$ by adjunction. The point $Y$ splits the conic. An isomorphism $\mathbf P^1_k\to C$ in the given embedding is thus represented by seven binary sextics without a common zero. We choose it to take infinity to $Y$ and write $G(T)$ for the dehomogenized tuple. We make no integrality assumption on its coefficients.
+
+Choose an affine chart around $M$ in the projective embedding and a base coordinate regular at $\pi(M)$. Since $X$ is smooth and $d\pi_M\ne0$, one can choose an affine projective coordinate $h$ whose differential together with that of the base coordinate is a basis at $M$. The pair $(\pi,h)$ in these coordinates is étale near $M$. Over the integers with finitely many primes inverted the chart, the two functions and an étale neighbourhood of the section all extend. This follows by clearing the finitely many equations and inverting a Jacobian minor that is nonzero at $M$. Include those primes and the places with fewer than seven residue elements in $B$. The choice is now fixed.
+
+If $Y\not\equiv_v M$ we are done. Otherwise the integral section of $Y$ lies in this neighbourhood at $v$. Put $R=\mathcal O_v$. There is a formal arc on the fibre through $Y$, with parameter $s$, satisfying
+\[
+\pi(Z(s))=\pi(Y),\qquad h(Z(s))=h(Y)+s,\qquad Z(0)=Y.
+\]
+Indeed the étale lifting property over $R[s]/(s^{n+1})$ lifts the prescribed pair successively from $s=0$. Equivalently, each new coefficient solves a linear system with the same invertible Jacobian. In the chosen affine chart the projective tuple $Z(s)$ has one coordinate equal to $1$, and its reduction is nonconstant.
+
+Over the fraction field of $R[[s]]$ the arc has a finite parameter $\tau$ on the conic since it is not identically $Y$. We may write
+\[
+\tau=a+b\,N(s)/D(s),\qquad a,b\in k_v,\quad b\ne0,
+\]
+where $N,D\in R[[s]]$ have nonzero reductions of different orders in $s$. For a nonzero series with bounded denominators, its content means a scalar of minimum coefficient valuation. Write $\tau=U/V$ with $U,V\in R[[s]]$, dividing both series by the content of $V$ so that $V$ is primitive. Take $n$ to be the order of its reduction, set $a=U_n/V_n$ and divide $U-aV$ by its content $b$. The resulting numerator $N$ is nonzero since the arc varies, and its coefficient at $n$ is zero. This proves the assertion with $D=V$. Consequently $\bar N/\bar D$ is transcendental over $\kappa_v$, since its order is nonzero.
+
+Multiply $G(a+bT)$ by a common scalar so that the resulting tuple $J(T)$ is integral and at least one coefficient is a unit. The tuple
+\[
+D(s)^6 J\bigl(N(s)/D(s)\bigr)
+\]
+has entries in $R[[s]]$ and nonzero reduction by transcendence. All its two-by-two minors with $Z(s)$ vanish. Hence $\bar J$ cannot be projectively constant at $\bar M$, since $\bar Z$ varies. Some minor of $\bar J(T)$ with $\bar M$ is a nonzero polynomial of degree at most six. One of seven distinct residue samples makes it nonzero. A lift supplies a local point separated from $M$, and separation is open. Density of $k$ in $k_v$ applied to the original parameter supplies a rational point as required.
+\end{proof}
+
+The exceptional set in Lemma~\ref{r2} was fixed before choosing $C$, $Y$ or its parameter. Clearing the coefficients of a single parametrization and discarding the primes of bad reduction of that parametrization would lose this order of choices.

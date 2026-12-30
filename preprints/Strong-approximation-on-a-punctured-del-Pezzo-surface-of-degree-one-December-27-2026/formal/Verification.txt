@@ -1,0 +1,15 @@
+R04a version 1
+27 December 2026
+Fresh compilation of the archived sources in a prepared Lake workspace.
+The project receipt records a separate Workbench run.
+
+Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+d732fa62d080516f045e851795c0da69276fc0a4a757c26b72f237dde120da95 Statement.lean
+a52872ad111fe0162c434a8e8661f0a746936d2cb364e639090ce54e9fb46261 Proof.lean
+'Research.smoothFibreEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research.critical_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research.criticalInvolutionFamilies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research.secondPointExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research.main_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  Research.main_result : Research.Target

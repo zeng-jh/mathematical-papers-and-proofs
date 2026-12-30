@@ -1,0 +1,18 @@
+\section{The question and the strategy}
+
+For a smooth variety $V$ over a number field $k$, write $V(\mathbb A_k^S)$ for the restricted product of $V(k_v)$ over the places outside $S$, with its adelic topology. Strong approximation off $S$ means that the diagonal image of $V(k)$ is dense in this space. For proper $V$ one tests only finitely many local conditions. After removing a point one must also keep the reductions away from that point at all remaining places of good reduction.
+
+\Needspace{5\baselineskip}
+\begin{theorem}\label{r1}
+Let $S$ be a finite set of places of $k$ containing all the archimedean places. Let $X$ be a smooth projective geometrically integral del Pezzo surface over $k$ with $K_X^2=1$. Suppose that $X$ admits two conic fibrations $\pi_1,\pi_2:X\to\mathbf P^1_k$ over $k$ with smooth conics as generic fibres and with geometric fibre classes satisfying $F_1\cdot F_2>0$. Assume that $X(k)$ is dense in $X(\mathbb A_k^S)$. For every $P\in X(k)$, putting $U=X\setminus\{P\}$, we have
+\[
+\overline{U(k)}=U(\mathbb A_k^S)
+\]
+in the restricted product topology of $U$. Neither fibre through $P$ is required to be smooth at $P$.
+\end{theorem}
+
+This is a case of the arithmetic purity question posed by Wittenberg \cite[Question 2.11]{W}. A point on a smooth surface has codimension two. The argument with a rational curve through a chosen point is related to Zhang \cite[Lemma 3.1 and Remark 3.2]{Z}. We prove the approximation step directly. The use of a moving centre is motivated by elementary transformations of conic bundles, as in Kollár and Mella \cite[\S32]{KM}. Here we need control of the image of one fixed point, including its value when the anticanonical curve through it is singular.
+
+Fix $P$ and put $\pi=\pi_1$. Call $M$ \emph{regular for the fibration} if $d\pi_M\ne0$. A \emph{move} is a birational self-map $\phi$ of $X$ over $k$, defined at $P$, for which $M=\phi(P)$ is regular for the fibration. If $P$ is regular we take the identity. Otherwise we shall find a move by varying the centre of an involution on $X$. This construction works with the chosen fibration. We retain both fibrations and their intersection hypothesis in the statement to match the question and its formal version.
+
+There are two distinct uses of density. First we need a rational centre in a nonempty open set. Later, with the move fixed, we choose a rational point approximating the prescribed local data. The conic through its image may depend on every one of these choices. Uniformity in this last conic is essential.

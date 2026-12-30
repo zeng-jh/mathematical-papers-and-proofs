@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,urlcolor=MidnightBlue,linkcolor=MidnightBlue]{hyperref}
+\hypersetup{pdftitle={Mathematical Papers and Proofs},pdfauthor={Jinhong Zeng}}
+\setlength{\emergencystretch}{2em}
+\title{Mathematical Papers and Proofs}
+\author{Jinhong Zeng\\[2pt]\small Collection of AI-generated preprints}
+\date{December 30, 2026}
+\begin{document}
+\maketitle
+\vspace{-1em}
+\begin{abstract}
+This collection contains three preprints in arithmetic geometry and arithmetic dynamics. Each title links to a manuscript. The \href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/CONTENTS.md}{manuscript map} gives abstracts, source files, citations and verification records.
+\end{abstract}
+
+\section*{Arithmetic geometry}
+\noindent\textbf{\href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf}{A log-free bound for the essential minimum on abelian varieties}}
+
+\smallskip\noindent
+For a transverse subvariety of dimension $n$ in a polarized abelian variety of dimension $g$, the proposed estimate is
+\[
+  \mu_L(V)\ \ge\ c_{g,n}
+  \left(\frac{\deg_L A}{\deg_L V}\right)^{1/(g-n)}.
+\]
+The argument relates slopes of the conormal bundle to eigenvalues of the average tangent projection. The manuscript gives constants for abelian surfaces and elliptic squares. \emph{The proof is proposed for review. Full Lean verification is in progress.}
+
+\medskip
+\noindent\textbf{\href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/paper.pdf}{Strong approximation on a punctured del Pezzo surface of degree one}}
+
+\smallskip\noindent
+Suppose a degree-one del Pezzo surface has two conic fibrations with positive fiber intersection and satisfies strong approximation off a finite set of places. A moving involution and a conic through a rational point are used to preserve approximation off the same places after a rational point is removed. \emph{Lean checks the coordinate statement. Section 7 explains the geometric and adelic identifications that remain outside this check.}
+
+\section*{Arithmetic dynamics}
+\noindent\textbf{\href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/paper.pdf}{Smooth reduction of the affine period-nine quotient}}
+
+\smallskip\noindent
+The integral affine quotient of the period-nine dynatomic curve for $x\mapsto x^2+c$ has smooth reduction at $3,7,19$ and $73$. The argument uses a rank-$56$ invariant basis and two open charts at each prime. \emph{Lean checks the algebraic claim. An independent arithmetic script tests nine charts, four covers and six specializations.}
+
+\vfill
+\noindent\small
+\href{https://github.com/zeng-jh/mathematical-papers-and-proofs}{Repository}
+\quad\textperiodcentered\quad
+\href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/lean/README.md}{Lean proof index}
+\quad\textperiodcentered\quad
+\href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/history.md}{Version history}
+\end{document}
