@@ -1,4 +1,4 @@
-# Proof guide for version 1
+# Proof guide
 
 The [formal target](Statement.lean#L153) is proved at the [end of the proof](Proof.lean#L25615). Both the [original receipt](Receipt.json) and the [fresh replay](Verification.txt) report only the standard axioms. The opening comment of the frozen proof records the status of an earlier reduction. The later argument passes through a moving involution and the conic family, avoiding the earlier requirement to supply a relative plane model.
 

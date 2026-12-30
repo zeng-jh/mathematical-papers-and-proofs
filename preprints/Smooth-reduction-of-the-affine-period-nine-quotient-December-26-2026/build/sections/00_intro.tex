@@ -1,4 +1,7 @@
-\section{The question and the two charts}
+\section{Introduction}
+
+An orbit of exact period nine for $f_c(x)=x^2+c$ has nine possible choices of a marked point. The quotient by iteration forgets the marking. For orbits of length nine we prove that this quotient has smooth reduction at every prime dividing $2^9-1$ or $2^9+1$. The case $p=3$ is of particular interest because the order of the group is then zero in the residue field.
+
 Put $S=\Z[c]$, $x_0=x$ and $x_{i+1}=x_i^2+c$. In $S[x]$ write
 \[
  F=x_3-x,\qquad G=x_9-x,\qquad H=G/F=\Phi_9(x,c).
@@ -16,28 +19,45 @@ For every $p\in\{3,7,19,73\}$, the scheme
 is smooth over $\Fp$.
 \end{theorem}
 
-This answers Question 10.2(1) of Doyle, Krieger, Obus, Pries,
-Rubinstein-Salzedo and West~\cite{DKOPRW} for the integral affine quotient.
-We use Definitions 3.3 and 3.7 over $\Z$ and the reduction convention
-following their Theorem 10.1. The four primes are precisely the prime
-divisors of $2^9-1=7\cdot73$ and $2^9+1=3^3\cdot19$.
-The assertion concerns the affine curve. It allows ramification over the
-$c$-line and makes no assertion about a compactification.
+\subsection{Origins and consequences}
 
-Two difficulties govern the argument. First, reduction at $3$ precludes
-averaging over the group. We lift invariant classes integrally and only
-then reduce the fixed ring. Second, a plane equation
-satisfied by a function on a curve may lose information where that function
-fails to generate its coordinate ring. We show that its characteristic
-equation detects this failure through the two partial derivatives.
+Theorem~\ref{thm:main} answers Question 10.2(1) of Doyle, Krieger, Obus, Pries, Rubinstein-Salzedo and West~\cite{DKOPRW} for the integral affine quotient. We use their Definitions 3.3 and 3.7 and the reduction convention following their Theorem 10.1. The four primes arise from the factorizations
+\[
+ 2^9-1=7\cdot73,\qquad 2^9+1=3^3\cdot19.
+\]
+At $c=0$ the map is squaring. At $c=-2$ it is induced by squaring under $z\mapsto z+z^{-1}$, since
+\[
+ (z+z^{-1})^2-2=z^2+z^{-2}.
+\]
+Thus $z^{2^9}=z$ and $z^{2^9}=z^{-1}$ account for the two exponents on the multiplicative group. The theorem covers the entire affine parameter line, including points where the projection to that line ramifies. It makes no assertion about a compactification.
 
-For indices modulo nine define in $B_p$
+\subsection{The method and its antecedents}
+
+Doyle and coauthors study the fibres at $0$ and $-2$ in their analysis of the discriminant. We work over the whole parameter ring. The first step is to take invariants over $\Z[c]$ and then reduce. At $3$ one cannot average over the group, so we construct an integral basis by lifting fixed classes.
+
+A second difficulty is that a plane equation satisfied by a function $L$ on the quotient may identify distinct points. Write $P_L(c,T)$ for the characteristic polynomial of multiplication by $L$. We use a single identity
+\[
+ aP_L+b\,\partial_T P_L+h\,\partial_c P_L=E(c)
+\]
+to prove both that the plane curve is smooth over the prime field wherever $E(c)\ne0$ and that $L$ generates the entire algebra there. Two such identities with coprime right sides suffice at each prime.
+
+\subsection{Proof overview}
+
+\paragraph{1. Lift the invariants.} Section 2 compares the equations for the third and ninth iterates. Rotation of binary words describes the action in both rings. Four relations among the orbit sums leave a free module of rank $56$.
+
+\paragraph{2. Identify the plane charts.} Section 3 compares the powers of $L$ with the integral basis after reduction. The determinant of the change of generators divides $E^{56}$, so it is a unit wherever $E$ is a unit.
+
+\paragraph{3. Compute at infinity.} Section 4 substitutes $c=-t^{-2}$. The $(2^9-2^3)/9=56$ rotation classes of signs of exact period nine give evaluations of the quotient algebra. The degree bound in Lemma~\ref{lem:prec} makes the expansion through $t^{112}$ sufficient to recover the characteristic equation.
+
+\paragraph{4. Cover the parameter line.} Section 5 verifies two polynomial identities per prime and proves that the two opens cover. Section 6 explains the six specializations at $0$ and $-2$ and the scope of the Lean proof.
+
+\subsection{Conventions}
+
+Indices on the $x_i$ are read modulo nine in $R$. For integers $k,g$ write
 \begin{equation}\label{eq:L}
  L_{k,g}=\sum_{i=0}^8 x_i + k\sum_{i=0}^8 x_i x_{i+g},
  \qquad L_0=L_{0,1}.
 \end{equation}
-Here the sums denote images of integral invariants. Each prime will require
-only two choices of $(k,g)$. We first determine the degree of the resulting
-equations and then derive a test for their smooth opens.
+We use the same symbols for these integral invariants and their images in $B_p$. We write $K=\Fp$ when the prime is fixed. Smoothness throughout is over $K$, so both partial derivatives of a plane equation enter the criterion.
 
 \newpage

@@ -4,16 +4,11 @@ Jinhong Zeng<br>
 AI-generated preprint<br>
 December 26, 2026
 
-**Abstract.** For the family $x\mapsto x^2+c$, we prove that the affine quotient of the
-period-nine dynatomic curve over $\mathbf Z$ has smooth reduction at
-$3,7,19$ and $73$. We construct an integral basis of the invariant algebra
-and cover each reduction by two plane curves on suitable open sets.
-A single identity in the plane Jacobian ideal both certifies smoothness
-and forces the chosen coordinate to generate the algebra locally.
-Expansions at infinity identify the plane equations to finite precision.
-A Lean formalization verifies the algebraic theorem, including the polynomial identities.
+**Abstract.** We prove that the integral affine quotient of the period-nine dynatomic curve for $x\mapsto x^2+c$ has smooth reduction at $3,7,19$ and $73$. This answers Question 10.2(1) of Doyle, Krieger, Obus, Pries, Rubinstein-Salzedo and West for this model. We construct a basis of the invariant algebra over $\mathbf Z[c]$ and cover each reduction by two plane charts. A single identity in the Jacobian ideal proves smoothness of a chart and shows that its coordinate generates the localized algebra. Expansions at infinity determine the characteristic equations. Lean verifies the algebraic theorem and the polynomial identities.
 
-## 1. The question and the two charts
+## 1. Introduction
+
+An orbit of exact period nine for $f_c(x)=x^2+c$ has nine possible choices of a marked point. The quotient by iteration forgets the marking. For orbits of length nine we prove that this quotient has smooth reduction at every prime dividing $2^9-1$ or $2^9+1$. The case $p=3$ is of particular interest because the order of the group is then zero in the residue field.
 
 Put $S=\mathbf{Z}[c]$, $x_0=x$ and $x_{i+1}=x_i^2+c$. In $S[x]$ write
 $$
@@ -30,29 +25,46 @@ $B=R^{\langle \sigma\rangle}$ and $Y_0(9)=\operatorname{Spec} B$.
 > $$
 > is smooth over $\mathbf{F}_p$.
 
-This answers Question 10.2(1) of Doyle, Krieger, Obus, Pries,
-Rubinstein-Salzedo and West in [*Reduction of dynatomic curves*](https://arxiv.org/abs/1703.04172v2) for the integral affine quotient.
-We use Definitions 3.3 and 3.7 over $\mathbf{Z}$ and the reduction convention
-following their Theorem 10.1. The four primes are precisely the prime
-divisors of $2^9-1=7\cdot73$ and $2^9+1=3^3\cdot19$.
-The assertion concerns the affine curve. It allows ramification over the
-$c$-line and makes no assertion about a compactification.
+### Origins and consequences
 
-Two difficulties govern the argument. First, reduction at $3$ precludes
-averaging over the group. We lift invariant classes integrally and only
-then reduce the fixed ring. Second, a plane equation
-satisfied by a function on a curve may lose information where that function
-fails to generate its coordinate ring. We show that its characteristic
-equation detects this failure through the two partial derivatives.
-
-For indices modulo nine define in $B_p$
+Theorem 1.1 answers Question 10.2(1) of Doyle, Krieger, Obus, Pries, Rubinstein-Salzedo and West [1] for the integral affine quotient. We use their Definitions 3.3 and 3.7 and the reduction convention following their Theorem 10.1. The four primes arise from the factorizations
 $$
-L_{k,g}=\sum_{i=0}^8 x_i + k\sum_{i=0}^8 x_i x_{i+g},
+ 2^9-1=7\cdot73,\qquad 2^9+1=3^3\cdot19.
+$$
+At $c=0$ the map is squaring. At $c=-2$ it is induced by squaring under $z\mapsto z+z^{-1}$, since
+$$
+ (z+z^{-1})^2-2=z^2+z^{-2}.
+$$
+Thus $z^{2^9}=z$ and $z^{2^9}=z^{-1}$ account for the two exponents on the multiplicative group. The theorem covers the entire affine parameter line, including points where the projection to that line ramifies. It makes no assertion about a compactification.
+
+### The method and its antecedents
+
+Doyle and coauthors study the fibres at $0$ and $-2$ in their analysis of the discriminant. We work over the whole parameter ring. The first step is to take invariants over $\mathbf{Z}[c]$ and then reduce. At $3$ one cannot average over the group, so we construct an integral basis by lifting fixed classes.
+
+A second difficulty is that a plane equation satisfied by a function $L$ on the quotient may identify distinct points. Write $P_L(c,T)$ for the characteristic polynomial of multiplication by $L$. We use a single identity
+$$
+ aP_L+b\,\partial_T P_L+h\,\partial_c P_L=E(c)
+$$
+to prove both that the plane curve is smooth over the prime field wherever $E(c)\ne0$ and that $L$ generates the entire algebra there. Two such identities with coprime right sides suffice at each prime.
+
+### Proof overview
+
+**1. Lift the invariants.** Section 2 compares the equations for the third and ninth iterates. Rotation of binary words describes the action in both rings. Four relations among the orbit sums leave a free module of rank $56$.
+
+**2. Identify the plane charts.** Section 3 compares the powers of $L$ with the integral basis after reduction. The determinant of the change of generators divides $E^{56}$, so it is a unit wherever $E$ is a unit.
+
+**3. Compute at infinity.** Section 4 substitutes $c=-t^{-2}$. The $(2^9-2^3)/9=56$ rotation classes of signs of exact period nine give evaluations of the quotient algebra. The degree bound in Lemma 4.1 makes the expansion through $t^{112}$ sufficient to recover the characteristic equation.
+
+**4. Cover the parameter line.** Section 5 verifies two polynomial identities per prime and proves that the two opens cover. Section 6 explains the six specializations at $0$ and $-2$ and the scope of the Lean proof.
+
+### Conventions
+
+Indices on the $x_i$ are read modulo nine in $R$. For integers $k,g$ write
+$$
+ L_{k,g}=\sum_{i=0}^8 x_i + k\sum_{i=0}^8 x_i x_{i+g},
  \qquad L_0=L_{0,1}. \tag{1.1}
 $$
-Here the sums denote images of integral invariants. Each prime will require
-only two choices of $(k,g)$. We first determine the degree of the resulting
-equations and then derive a test for their smooth opens.
+We use the same symbols for these integral invariants and their images in $B_p$. We write $K=\mathbf{F}_p$ when the prime is fixed. Smoothness throughout is over $K$, so both partial derivatives of a plane equation enter the criterion.
 
 ## 2. The integral orbit basis
 
@@ -236,7 +248,7 @@ the unknown characteristic coefficients enters the test. In particular
 the precision accounts for the constant coefficient in $T$, where
 the power $t^{112}$ can still occur.
 
-## 5. The finite calculation and the proof
+## 5. Polynomial certificates and the two-chart covers
 
 For each of the following pairs of functions, the aim is to find polynomials $E_0,E_1$ as in (3.1) which have no common zero
 even over an algebraic closure. Write
@@ -288,6 +300,8 @@ The $D_i$ are auxiliary factors. No identification with $\delta_L$ is used.
 The file `certificates/check.py` performs these operations. The
 Lean proofs of the polynomial identities use data internal to the proof. $\square$
 
+### Proof of the main theorem
+
 **Proof of Theorem 1.1.** Lemmas 4.1 and 5.1 identify both equations
 in each row with the required characteristic polynomials.
 By Proposition 3.2 the two opens where $E_0$ and $E_1$,
@@ -325,7 +339,7 @@ even though the characteristic divides the order of the group.
 Checking only these six parameters would leave the rest of the line
 untested. The proof of Theorem 1.1 uses the global covers.
 
-### Scope and reproduction
+### Formal verification of the algebraic statement
 
 The formal statement uses the image in $R$ of those polynomials $u$
 for which $u$ and $\sigma u$ have equal residue. Every class has a
@@ -352,6 +366,10 @@ The proof uses Lean 4.37.1 and the supplied mathlib lockfile.
 The top-level theorem depends only on `propext`, `Classical.choice`
 and `Quot.sound`. The formal check covers the algebraic claim.
 The supplementary arithmetic checker can be run separately from the Lean proof.
+
+## Acknowledgments
+
+The author used OpenAI’s Codex to develop the argument, compute the polynomial certificates, formalize the algebraic theorem in Lean and prepare the manuscript. The author directed the investigation and selected the results for this preprint.
 
 ## References
 

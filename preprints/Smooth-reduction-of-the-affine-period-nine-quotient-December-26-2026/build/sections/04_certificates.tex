@@ -1,4 +1,4 @@
-\section{The finite calculation and the proof}
+\section{Polynomial certificates and the two-chart covers}
 For each of the following pairs of functions, the aim is to find
 polynomials $E_0,E_1$ as in~\eqref{eq:jac} which have no common zero
 even over an algebraic closure. Write
@@ -60,6 +60,8 @@ The file \code{certificates/check.py} performs these operations. The
 Lean proofs of the polynomial identities use data internal to the proof.
 \end{proof}
 
+\Needspace{8\baselineskip}
+\subsection{Proof of the main theorem}
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
 Lemmas~\ref{lem:prec} and~\ref{lem:charts} identify both equations
 in each row with the required characteristic polynomials.
@@ -67,5 +69,3 @@ By Proposition~\ref{prop:open} the two opens where $E_0$ and $E_1$,
 respectively, are invertible are smooth over $K$. Their union is $\Spec B_p$
 by the unit ideal identity. Smoothness is local on the source.
 \end{proof}
-
-\newpage

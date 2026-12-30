@@ -4,11 +4,13 @@ Jinhong Zeng<br>
 AI-generated preprint<br>
 December 27, 2026
 
-**Abstract.** Suppose a degree-one del Pezzo surface over a number field carries two conic fibrations with positive geometric intersection and satisfies strong approximation off a finite set containing the archimedean places. We show that deleting any rational point preserves strong approximation off the same set. The issue is to avoid the puncture modulo every untested prime, even when both fibrations are critical there. On a quartic model we construct a family of birational involutions whose images of the point have varying fibre label. We then use a rational conic through an approximating point to correct the remaining local collisions. A formal power series argument makes the exceptional primes independent of that conic. The accompanying Lean proof checks a coordinate formulation. We give the geometric and adelic identifications separately.
+**Abstract.** Let $X$ be a degree-one del Pezzo surface over a number field with two conic fibrations whose geometric fibre classes have positive intersection. If $X$ satisfies strong approximation off a finite set $S$ containing the archimedean places, then so does the complement of any rational point. This gives a case of Wittenberg's arithmetic purity question. When the deleted point is critical for both fibrations, we vary the centre of a birational involution to move the point to a smooth fibre. A uniform local estimate on conics then lets us avoid the deleted point modulo every remaining prime while preserving the original approximation conditions. Lean verifies a coordinate formulation. We give the geometric and adelic identifications separately.
 
-## 1. The question and the strategy
+## 1. Introduction
 
-For a smooth variety $V$ over a number field $k$, write $V(\mathbb A_k^S)$ for the restricted product of $V(k_v)$ over the places outside $S$, with its adelic topology. Strong approximation off $S$ means that the diagonal image of $V(k)$ is dense in this space. For proper $V$ one tests only finitely many local conditions. After removing a point one must also keep the reductions away from that point at all remaining places of good reduction.
+Removing a rational point from a proper surface changes the approximation problem at infinitely many places. A rational point close to prescribed local points can still reduce to the deleted point at a prime where no approximation was requested. We show how to avoid all such coincidences on a degree-one del Pezzo surface with two conic fibrations.
+
+For a smooth variety $V$ over a number field $k$, let $V(\mathbb A_k^S)$ denote the restricted product of $V(k_v)$ over $v\notin S$, with its adelic topology. Strong approximation off $S$ means that the diagonal image of $V(k)$ is dense in this space.
 
 **Theorem 1.1.** Let $S$ be a finite set of places of $k$ containing all the archimedean places. Let $X$ be a smooth projective geometrically integral del Pezzo surface over $k$ with $K_X^2=1$. Suppose that $X$ admits two conic fibrations $\pi_1,\pi_2:X\to\mathbf P^1_k$ over $k$ with smooth conics as generic fibres and with geometric fibre classes satisfying $F_1\cdot F_2>0$. Assume that $X(k)$ is dense in $X(\mathbb A_k^S)$. For every $P\in X(k)$, putting $U=X\setminus\{P\}$, we have
 $$
@@ -16,11 +18,31 @@ $$
 $$
 in the restricted product topology of $U$. Neither fibre through $P$ is required to be smooth at $P$.
 
-This is a case of the arithmetic purity question posed by Wittenberg [W, Question 2.11]. A point on a smooth surface has codimension two. The argument with a rational curve through a chosen point is related to Zhang [Z, Lemma 3.1 and Remark 3.2]. We prove the approximation step directly. The use of a moving centre is motivated by elementary transformations of conic bundles, as in Kollár and Mella [KM, §32]. Here we need control of the image of one fixed point, including its value when the anticanonical curve through it is singular.
+### Origins and consequences
 
-Fix $P$ and put $\pi=\pi_1$. Call $M$ **regular for the fibration** if $d\pi_M\ne0$. A **move** is a birational self-map $\phi$ of $X$ over $k$, defined at $P$, for which $M=\phi(P)$ is regular for the fibration. If $P$ is regular we take the identity. Otherwise we shall find a move by varying the centre of an involution on $X$. This construction works with the chosen fibration. We retain both fibrations and their intersection hypothesis in the statement to match the question and its formal version.
+Wittenberg [W, Question 2.11] asks whether strong approximation off $S$ survives the removal of a closed subset of codimension at least two from a smooth variety. Theorem 1.1 gives an affirmative answer for a single rational point on the surfaces above. The set $S$ stays fixed, even when both differentials $d\pi_1$ and $d\pi_2$ vanish at the point.
 
-There are two distinct uses of density. First we need a rational centre in a nonempty open set. Later, with the move fixed, we choose a rational point approximating the prescribed local data. The conic through its image may depend on every one of these choices. Uniformity in this last conic is essential.
+For a proper surface, a basic open set imposes conditions at only finitely many places. On $U$ one must in addition avoid the reduction of $P$ at every remaining place outside $S$, using a fixed integral model. A finite set of exceptional primes can be included among the places where one prescribes local conditions. It is essential that one can choose this set before choosing the rational point that meets them.
+
+### The method and its antecedents
+
+Zhang [Z, Lemma 3.1 and Remark 3.2] uses a rational curve through an approximating point to arrange integrality at the remaining places. Here the curve comes from a conic fibration. If the fibration is regular at the deleted point, a local parameter gives a uniform way to find points on nearby conics whose reductions avoid it. The conic itself is allowed to depend on the approximation conditions.
+
+At a critical point the local parameter argument breaks down. We first move the point by a birational involution. The elementary transformations of conic bundles discussed by Kollár and Mella [KM, §32] motivate varying the centre. Our construction needs control over the image of one specified point as the centre varies. We obtain this control by computing two residual intersections on a quartic model.
+
+### Proof overview
+
+**1. Fix the exceptional places.** Section 2 uses a formal parameter at a regular point $M$ of the fibration. In the embedding by $-3K_X$ each smooth conic with a rational point is parametrized by binary sextics. After a change of parameter, a nonzero minor of degree at most six detects separation from $M$ on reduction.
+
+**2. Correct the local conditions.** Section 3 transports the problem to a conic through the image of an approximating point. Only the primes where two distinct fibre labels coincide on reduction need further attention. Weak approximation on the parameter line handles all of them at once.
+
+**3. Construct the involution.** Sections 4 and 5 give a quartic model near a critical point. A pair of residual intersections defines an exchange, and the reconstruction formulas return the exchanged point to the surface.
+
+**4. Vary the centre.** Section 6 proves that the fibre label of the image of $P$ varies, including when the quartic drops to a cubic. Density on $X$ supplies a rational centre for which the image is on a smooth fibre. Section 7 relates the intrinsic statement to the coordinate theorem checked in Lean.
+
+### Conventions
+
+Fix $P$ and put $\pi=\pi_1$. A point $M$ is *regular for the fibration* if $d\pi_M\ne0$. A *move* is a birational self-map $\phi$ of $X$ over $k$, defined at $P$, for which $M=\phi(P)$ is regular for the fibration. If $P$ is regular we take the identity. We retain both fibrations and their intersection hypothesis in the statement, although the construction of the move uses the chosen fibration. The *label* of a fibre is its point on $\mathbf P^1_k$.
 
 ## 2. Integral points on a moving conic
 
@@ -260,26 +282,36 @@ The leading coefficient test is $4(j^2-e^2)\ne0$. At the new input $T'=y_0-x_0\n
 
 Require the finitely many denominators and chart tests for the centre, for $P$ and for its image to be nonzero. These are open conditions over $k$ on the surface of centres, and the geometric calculation proves their simultaneous nonemptiness. For a fixed centre there, the two compositions are identities on an open neighbourhood of $P$ by Lemma 5.2 and reconstruction. In particular the map is dominant and birational, with itself as rational inverse. Its label at $P$ cannot be constant on the surface of centres since it already varies on the test curve. This proves the proposition without asking for a second rational point of $E$. $\square$
 
+### Proof of the main theorem
+
 **Proof of Theorem 1.1.** If $d\pi_P\ne0$ take the identity. Otherwise apply Proposition 6.1. Smooth geometric conic fibres occur off a finite closed subset of the base by spreading out the generic conic. Remove the inverse image of that subset under the varying label, and also the inverse image of $\pi(P)$. This leaves a nonempty $k$-open. Lemma 3.1 supplies a rational centre there, giving a move whose image of $P$ is on a smooth fibre. Proposition 3.2 now applies. Since $P$ was arbitrary, this proves the required density for every puncture with the same $S$. $\square$
 
-## 7. What the formal proof checks
+## 7. The coordinate theorem and its geometric interpretation
 
 The accompanying Lean 4 declaration is `Research.main_result : Research.Target`. Its inputs are a number field, a finite set of finite places, a short weighted sextic with smooth punctured cone, two chart families satisfying the conic and intersection conditions, and density for the unpunctured surface. It gives the restricted product assertion for every rational representative of the mark. We explain the passage from Theorem 1.1 to these inputs and back to the conclusion. This passage is external to the Lean declaration.
 
-**Points and maps.** Section 4 gives the sextic and projective embedding over $k$. The punctured cone is locally the product of the surface with $\mathbf G_m$. Indeed one may normalize $x$, $y$ or $w/z$ to one wherever the chosen function is defined and nonzero. These weight-one functions cover the cone by its equation. This proves smoothness of the cone off zero and gives representatives for all field points. Equality of points is proportionality of the seven embedding coordinates. A nonzero two-by-two minor detects distinct points.
+### Points and maps
+
+Section 4 gives the sextic and projective embedding over $k$. The punctured cone is locally the product of the surface with $\mathbf G_m$. Indeed one may normalize $x$, $y$ or $w/z$ to one wherever the chosen function is defined and nonzero. These weight-one functions cover the cone by its equation. This proves smoothness of the cone off zero and gives representatives for all field points. Equality of points is proportionality of the seven embedding coordinates. A nonzero two-by-two minor detects distinct points.
 
 For either morphism $\pi_i$, put $\mathcal L=\pi_i^*\mathcal O(1)$. For large $n$ choose finitely many generating sections of $\mathcal O_X(3nA)\otimes\mathcal L^{-1}$ by ampleness. Multiplying each by the two coordinate sections of $\mathcal L$ gives a pair of forms of equal degree $n$ in the seven coordinates, by third Veronese generation. The pairs cover the surface and agree on overlaps. Off finitely many geometric labels the whole fibre is a smooth conic, hence a projective line over $\bar k$. Its embedding degree is six by adjunction, giving the required parametrizations with no simultaneous zero. If any pair of geometric labels were omitted by $(\pi_1,\pi_2)$, the corresponding effective fibres would be disjoint, contradicting $F_1\cdot F_2>0$. This supplies the joint-image condition used in the statement.
 
-**The topology.** At each completion the topology on representatives is generated by pullbacks of open sets in the seven-dimensional vector space invariant under nonzero scalar multiplication. On nonzero vectors these are exactly the inverse images of projective opens, as one sees by normalizing each nonzero coordinate in turn. Thus all representative opens are saturated, and the surjection onto the projective points preserves and reflects density. This applies also to the punctured locus.
+### The topology
+
+At each completion the topology on representatives is generated by pullbacks of open sets in the seven-dimensional vector space invariant under nonzero scalar multiplication. On nonzero vectors these are exactly the inverse images of projective opens, as one sees by normalizing each nonzero coordinate in turn. Thus all representative opens are saturated, and the surjection onto the projective points preserves and reflects density. This applies also to the punctured locus.
 
 In the formal integral test a nonzero minor must have absolute value at least that of every product of one coordinate from each of the two vectors. After primitive normalization the maximum product has absolute value one, and every minor has absolute value at most one. A unit minor is exactly distinct projective reduction. The local integral sets therefore pull back to the prescribed ones. Surjectivity and saturation apply to restricted product boxes as well, so density passes from the projective product to the representative hypothesis and from the representative conclusion to $U(\mathbb A_k^S)$. A fixed nonzero rational minor ensures integrality almost everywhere. All infinite places have already been excluded, so the finite places recorded in the statement are precisely the finite part of $S$.
 
-**Comparison of arguments.** The proof above uses intrinsic geometry to shorten several coordinate calculations. For example, Lemma 2.1 uses an étale chart where the formal proof lifts a power series by solving linear equations coefficient by coefficient. The formal proof of the critical move records a double cover explicitly. To see the connection, shrink to an invariant affine open containing the exchanged points $P,M$ where the involution $\sigma$ is regular. Such an open is obtained by taking a common affine neighbourhood inside the isomorphism locus and intersecting it with its translate. The intersection is affine by separatedness. For a regular function $g$ separating $P,M$, invert $d^2$ where $d=g-\sigma^*g$. On the resulting ring $B$ one has
+### Comparison of arguments
+
+The proof above uses intrinsic geometry to shorten several coordinate calculations. For example, Lemma 2.1 uses an étale chart where the formal proof lifts a power series by solving linear equations coefficient by coefficient. The formal proof of the critical move records a double cover explicitly. To see the connection, shrink to an invariant affine open containing the exchanged points $P,M$ where the involution $\sigma$ is regular. Such an open is obtained by taking a common affine neighbourhood inside the isomorphism locus and intersecting it with its translate. The intersection is affine by separatedness. For a regular function $g$ separating $P,M$, invert $d^2$ where $d=g-\sigma^*g$. On the resulting ring $B$ one has
 $$
 B=B^\sigma\oplus dB^\sigma,\qquad
 b=\frac{b+\sigma^*b}{2}+d\,\frac{b-\sigma^*b}{2d}.
 $$
 The evaluations at the two points agree on the invariant ring and differ on the unit $d$. This is the second point in the formal proof. In the geometric argument we can use the involution itself as the move.
+
+### Correspondence with Lean declarations
 
 The following locations in the archived `Proof.lean` give entry points to the corresponding arguments. Names are relative to the namespace `Research`.
 
@@ -296,6 +328,10 @@ The following locations in the archived `Proof.lean` give entry points to the co
 | Theorem 1.1 in coordinates | `main_result` | 25615 |
 
 The type check and axiom report apply to the coordinate theorem. The geometric and adelic identifications in this section lie outside the formal statement.
+
+## Acknowledgments
+
+The author used OpenAI’s Codex to develop the geometric and arithmetic arguments, formalize the coordinate theorem in Lean and prepare the manuscript. The author directed the investigation and selected the results for this preprint.
 
 ## References
 

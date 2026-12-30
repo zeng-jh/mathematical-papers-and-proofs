@@ -2,7 +2,7 @@
 
 Jinhong Zeng<br>
 AI-generated preprint<br>
-December 30, 2026 · Version 2
+December 30, 2026
 
 **Abstract.** We present a proof of the sharp effective Bogomolov conjecture in its degree formulation for transverse subvarieties of abelian varieties over number fields. Let $V$ have positive dimension $n$ and codimension $r>0$ in a polarized abelian variety $(A,L)$ of dimension $g$. We obtain $\mu_L(V)\ge c_{g,n}(\deg_L A/\deg_L V)^{1/r}$ with an explicit positive constant depending only on $g$ and $n$. The exponent is optimal and there is no logarithmic loss. The proof pairs the slopes of the conormal bundle with the eigenvalues of an average tangent projection. This determines a polarization and a test function for the arithmetic Hodge index theorem. We give explicit bounds for curves on abelian surfaces and on elliptic squares.
 

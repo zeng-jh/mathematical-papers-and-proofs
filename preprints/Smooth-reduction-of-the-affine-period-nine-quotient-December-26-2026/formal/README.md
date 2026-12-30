@@ -19,7 +19,7 @@ The [wrapper](verify.py) writes a temporary module from the exact statement and 
 
 ## Paper to source
 
-All names below are in `D06`. Line numbers refer to the version 1 assembly. Search by declaration name if a viewer cannot render the large file.
+All names below are in `D06`. Line numbers refer to the archived assembly. Search by declaration name if a viewer cannot render the large file.
 
 | Paper | Proof source |
 |---|---|

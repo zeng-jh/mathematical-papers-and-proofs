@@ -2,7 +2,7 @@
 
 **Author:** Jinhong Zeng
 
-**Date:** December 30, 2026 · Version 2
+**Date:** December 30, 2026
 
 **Disclosure:** AI-generated preprint.
 
@@ -11,13 +11,13 @@
 ## Citation
 
 ```bibtex
-@misc{Zeng:Sharp-Effective-Bogomolov-2026-v2,
+@misc{Zeng:The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026,
   author = {Zeng, Jinhong},
   title = {{The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties}},
   howpublished = {Mathematical Papers and Proofs preprint
-                  \href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf}{Zeng:Sharp-Effective-Bogomolov-2026-v2}},
+                  \href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/paper.pdf}{Zeng:The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026}},
   year = {2026},
-  note = {AI-generated preprint, version 2}
+  note = {AI-generated preprint}
 }
 ```
 
@@ -40,6 +40,4 @@ $$
 
 The [curve corollaries](build/sections/06_curves.tex) give $\mu_L(C)\deg_L C\ge L^2/95\,551\,488$ for abelian surfaces and $1/47\,775\,744$ on elliptic squares with the product principal polarization.
 
-## Version note
-
-This revision of [the first edition](https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/3e2c00f68c057230c4bc9caf3aa2fc9b8ddf5785/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf) names the conjecture, explains its relation to earlier estimates, proves optimality of the exponent and adds an account of the AI contribution. The main inequality and its constants are unchanged.
+[Publication history](../../history.md)

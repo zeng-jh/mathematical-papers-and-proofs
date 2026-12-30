@@ -1,5 +1,4 @@
 {
-  "version": 2,
   "date": "2026-12-30",
   "title": "The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties",
   "field": "Arithmetic geometry",
@@ -10,10 +9,10 @@
   "problem": "Problem.md",
   "review": "REVIEW.md",
   "checksums": "SHA256SUMS.txt",
-  "id": "A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026",
+  "id": "The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026",
   "author": "Jinhong Zeng",
   "manuscript": "AI-generated preprint",
-  "url": "https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf",
+  "url": "https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/paper.pdf",
   "status": "Proposed proof. Full Lean verification in progress.",
   "paper": {
     "pdf": "paper.pdf",

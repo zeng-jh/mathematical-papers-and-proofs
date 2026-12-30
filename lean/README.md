@@ -18,6 +18,6 @@ The theorem uses a coordinate model. The [identifications with the intrinsic pro
 
 ## The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties
 
-[Proposed theorem](../preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf) · [Proof status](../preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/REVIEW.md)
+[Proposed theorem](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/paper.pdf) · [Proof status](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/REVIEW.md)
 
-Formalization is in progress. No final verified theorem or receipt is included for this argument or its two corollaries.
+Formalization is in progress. No final verified theorem or receipt is included for this argument or its corollaries.

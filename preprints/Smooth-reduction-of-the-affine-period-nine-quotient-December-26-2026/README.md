@@ -17,7 +17,7 @@
   howpublished = {Mathematical Papers and Proofs preprint
                   \href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/paper.pdf}{Zeng:Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026}},
   year = {2026},
-  note = {AI-generated preprint, version 1}
+  note = {AI-generated preprint}
 }
 ```
 
@@ -50,4 +50,4 @@ The integral step uses the full period equations for three and nine iterates. Fo
 
 - [Formal verification](formal/README.md) includes the statement, proof, pinned dependencies and the correspondence with the numbered results.
 - [Arithmetic replay](certificates/README.md) reconstructs the polynomial tests using standard Python. The extra chart at $p=7$ is for a local calculation.
-- [Metadata](result.json) and [file digests](SHA256SUMS.txt) identify this proposal. The [verification record](REVIEW.md) describes the scope of the checks.
+- [Metadata](result.json) and [file digests](SHA256SUMS.txt) identify this preprint. The [verification record](REVIEW.md) describes the scope of the checks.

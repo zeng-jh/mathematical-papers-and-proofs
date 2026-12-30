@@ -32,7 +32,7 @@
 \maketitle
 \vspace{-1em}
 \begin{abstract}
-Suppose a degree-one del Pezzo surface over a number field carries two conic fibrations with positive geometric intersection and satisfies strong approximation off a finite set containing the archimedean places. We show that deleting any rational point preserves strong approximation off the same set. The issue is to avoid the puncture modulo every untested prime, even when both fibrations are critical there. On a quartic model we construct a family of birational involutions whose images of the point have varying fibre label. We then use a rational conic through an approximating point to correct the remaining local collisions. A formal power series argument makes the exceptional primes independent of that conic. The accompanying Lean proof checks a coordinate formulation. We give the geometric and adelic identifications separately.
+Let $X$ be a degree-one del Pezzo surface over a number field with two conic fibrations whose geometric fibre classes have positive intersection. If $X$ satisfies strong approximation off a finite set $S$ containing the archimedean places, then so does the complement of any rational point. This gives a case of Wittenberg's arithmetic purity question. When the deleted point is critical for both fibrations, we vary the centre of a birational involution to move the point to a smooth fibre. A uniform local estimate on conics then lets us avoid the deleted point modulo every remaining prime while preserving the original approximation conditions. Lean verifies a coordinate formulation. We give the geometric and adelic identifications separately.
 \end{abstract}
 \input{sections/00_intro}
 \input{sections/01_local_points}
@@ -41,5 +41,6 @@ Suppose a degree-one del Pezzo surface over a number field carries two conic fib
 \input{sections/04_involution}
 \input{sections/05_variation}
 \input{sections/06_verification}
+\input{acknowledgments}
 \input{references}
 \end{document}

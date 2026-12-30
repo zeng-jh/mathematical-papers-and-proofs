@@ -4,10 +4,10 @@
 
 ## Directory and files
 
-Use `preprints/Descriptive-title-Month-Day-Year/`. Use the manuscript title and its version date for the path. Internal project identifiers do not belong in titles, directory names, headers, footers, citations or PDF metadata.
+Name the directory `preprints/Descriptive-title-Month-Day-Year/` using the manuscript title and original date. Show the date on the title page and omit revision numbers. Record revisions in Git and the collection history. Internal project identifiers do not belong in titles, directory names, headers, footers, citations or PDF metadata.
 
 - Give the directory a `README.md` with a linked title, author, date, AI disclosure, BibTeX citation, build command and status.
-- Include `paper.pdf` and `paper.md`. Keep the LaTeX entry point at `build/main.tex`, the section sources under `build/sections/` and the references in `build/references.tex`.
+- Include `paper.pdf` and `paper.md`. Keep the LaTeX entry point at `build/main.tex`, the section sources under `build/sections/`, the acknowledgments in `build/acknowledgments.tex` and the references in `build/references.tex`.
 - State the question in `Problem.md`. Explain the scope of any checks and remaining gaps in `REVIEW.md`. Use `result.json` for machine-readable metadata.
 - Include checked sources, dependency pins, a replay script and the original report in `formal/` only when available. Keep supplementary finite calculations with a checker in `certificates/`. Preserve exact identifiers in machine-verifiable evidence.
 - Include every distributed file except the manifest itself in `SHA256SUMS.txt`. Hash the published bytes with SHA-256. Use relative paths with forward slashes.

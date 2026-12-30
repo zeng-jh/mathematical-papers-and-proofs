@@ -17,7 +17,7 @@
   howpublished = {Mathematical Papers and Proofs preprint
                   \href{https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/paper.pdf}{Zeng:Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026}},
   year = {2026},
-  note = {AI-generated preprint, version 1}
+  note = {AI-generated preprint}
 }
 ```
 
@@ -42,4 +42,4 @@ The same set $S$ occurs on both sides. The topology on $U$ is the restricted pro
 - [Sections 2–3](paper.pdf) explain how one conic through a rational point repairs all remaining local collisions. The finite set in Lemma 2.1 is independent of the chosen conic.
 - [Sections 4–6](paper.pdf) produce a birational involution moving a critical point. The two residual intersections in Proposition 6.1 are tested on a geometric curve, so a second rational point of that curve is unnecessary.
 - [Section 7](paper.pdf) explains the geometric and adelic identifications external to Lean. The [formalization guide](formal/README.md) includes replay instructions and a [paper-to-source map](formal/Verification.md).
-- [Metadata](result.json), [checksums](SHA256SUMS.txt) and the [review record](REVIEW.md) identify this version.
+- [Metadata](result.json), [checksums](SHA256SUMS.txt) and the [review record](REVIEW.md) identify this preprint.

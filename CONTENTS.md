@@ -20,13 +20,13 @@ Each title opens the PDF. Each preprint directory includes its citation and repr
 <tbody><tr>
 <td>
 
-&emsp;[The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf)
+&emsp;[The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/paper.pdf)
 
 We present a proof of the sharp effective Bogomolov conjecture in its degree formulation for transverse subvarieties of abelian varieties over number fields. Let $`V`$ have positive dimension $`n`$ and codimension $`r>0`$ in a polarized abelian variety $`(A,L)`$ of dimension $`g`$. We obtain $`\mu_L(V)\ge c_{g,n}(\deg_L A/\deg_L V)^{1/r}`$ with an explicit positive constant depending only on $`g`$ and $`n`$. The exponent is optimal and there is no logarithmic loss. The proof pairs the slopes of the conormal bundle with the eigenvalues of an average tangent projection. This determines a polarization and a test function for the arithmetic Hodge index theorem. We give explicit bounds for curves on abelian surfaces and on elliptic squares.
 
 **Lean verification.** Proposed proof. Full Lean verification is in progress.
 
-[Files and citation](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/README.md) · [Question](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/Problem.md) · [LaTeX](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/build/main.tex) · [Markdown](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.md) · [Verification record](preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/REVIEW.md)
+[Files and citation](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/README.md) · [Question](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/Problem.md) · [LaTeX](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/build/main.tex) · [Markdown](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/paper.md) · [Verification record](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/REVIEW.md)
 
 </td>
 </tr></tbody>
@@ -46,9 +46,9 @@ We present a proof of the sharp effective Bogomolov conjecture in its degree for
 
 &emsp;[Strong approximation on a punctured del Pezzo surface of degree one](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/paper.pdf)
 
-Suppose a degree-one del Pezzo surface over a number field carries two conic fibrations with positive geometric intersection and satisfies strong approximation off a finite set containing the archimedean places. We show that deleting any rational point preserves strong approximation off the same set. The issue is to avoid the puncture modulo every untested prime, even when both fibrations are critical there. On a quartic model we construct a family of birational involutions whose images of the point have varying fibre label. We then use a rational conic through an approximating point to correct the remaining local collisions. A formal power series argument makes the exceptional primes independent of that conic. The accompanying Lean proof checks a coordinate formulation. We give the geometric and adelic identifications separately.
+Let $`X`$ be a degree-one del Pezzo surface over a number field with two conic fibrations whose geometric fibre classes have positive intersection. If $`X`$ satisfies strong approximation off a finite set $`S`$ containing the archimedean places, then so does the complement of any rational point. This gives a case of Wittenberg's arithmetic purity question. When the deleted point is critical for both fibrations, we vary the centre of a birational involution to move the point to a smooth fibre. A uniform local estimate on conics then lets us avoid the deleted point modulo every remaining prime while preserving the original approximation conditions. Lean verifies a coordinate formulation. We give the geometric and adelic identifications separately.
 
-**Lean verification.** Coordinate theorem checked in Lean. The geometric and adelic identifications require separate review.
+**Lean verification.** Coordinate theorem checked in Lean. The geometric and adelic identifications are given separately in Section 7.
 
 [Files and citation](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/README.md) · [Question](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/Problem.md) · [LaTeX](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/build/main.tex) · [Markdown](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/paper.md) · [Verification record](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/REVIEW.md) · [Lean replay](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/formal/README.md) · [Model](preprints/Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026/formal/Model.md)
 
@@ -70,7 +70,7 @@ Suppose a degree-one del Pezzo surface over a number field carries two conic fib
 
 &emsp;[Smooth reduction of the affine period-nine quotient](preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/paper.pdf)
 
-For the family $`x\mapsto x^2+c`$, we prove that the affine quotient of the period-nine dynatomic curve over $`\mathbf Z`$ has smooth reduction at $`3,7,19`$ and $`73`$. We construct an integral basis of the invariant algebra and cover each reduction by two plane curves on suitable open sets. A single identity in the plane Jacobian ideal both certifies smoothness and forces the chosen coordinate to generate the algebra locally. Expansions at infinity identify the plane equations to finite precision. A Lean formalization verifies the algebraic theorem, including the polynomial identities.
+We prove that the integral affine quotient of the period-nine dynatomic curve for $`x\mapsto x^2+c`$ has smooth reduction at $`3,7,19`$ and $`73`$. This answers Question 10.2(1) of Doyle, Krieger, Obus, Pries, Rubinstein-Salzedo and West for this model. We construct a basis of the invariant algebra over $`\mathbf Z[c]`$ and cover each reduction by two plane charts. A single identity in the Jacobian ideal proves smoothness of a chart and shows that its coordinate generates the localized algebra. Expansions at infinity determine the characteristic equations. Lean verifies the algebraic theorem and the polynomial identities.
 
 **Lean verification.** Algebraic theorem checked in Lean. Nine chart certificates are available.
 

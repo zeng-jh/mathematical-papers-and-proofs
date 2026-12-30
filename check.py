@@ -70,7 +70,7 @@ def check_result(folder, catalogue):
     for path in seen:
         if path.suffix == ".md":
             check_links(path)
-    print(f"{code} v{record['version']}  {len(seen)} checksums match")
+    print(f"{code}  {len(seen)} checksums match")
 
 
 def main():
