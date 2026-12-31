@@ -22,9 +22,3 @@ Lean checks the coordinate theorem. Section 7 explains the geometric and adelic 
 
 **[Smooth reduction of the affine period-nine quotient](preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/paper.pdf)**<br>
 Algebraic theorem checked in Lean. Nine chart certificates are available. [Paper page](https://zeng-jh.github.io/mathematical-papers-and-proofs/period-nine-quotient/) · [Repository files](preprints/Smooth-reduction-of-the-affine-period-nine-quotient-December-26-2026/README.md)
-
-## Verification and attribution
-
-Run `python -B check.py` to check internal links, recorded hashes and formal report references. The command does not compile Lean. Each preprint identifies its mathematical scope and any steps still outside its formal statement.
-
-The catalogue and typesetting follow the organization of [OpenAI’s mathematics collection](https://github.com/openai/math). This independent collection makes no claim of affiliation, endorsement or priority. For a citation, use the BibTeX entry in the individual preprint directory.
