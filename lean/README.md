@@ -18,6 +18,6 @@ The theorem uses a coordinate model. The [identifications with the intrinsic pro
 
 ## The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties
 
-[Proposed theorem](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/paper.pdf) · [Proof status](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/REVIEW.md)
+[Statement](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/formal/Statement.lean#L120) · [Top-level proof](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/formal/Proof.lean#L85227) · [Replay](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/formal/README.md) · [Recorded output](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/formal/Verification.txt)
 
-Formalization is in progress. No final verified theorem or receipt is included for this argument or its corollaries.
+Lean checks the coordinate bounds for all admissible dimensions, for a fixed polarization and for curves on abelian surfaces and elliptic squares. The [geometric interpretation](../preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/formal/Model.md) and Proposition 1.3 on optimality remain outside the check.

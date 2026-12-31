@@ -2,11 +2,15 @@
 
 [Manuscript map](CONTENTS.md) · [Preparing revisions](GUIDE.md)
 
+## December 31, 2026
+
+**Sharp effective Bogomolov bound.** Added the [Lean proof and replay instructions](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/formal/README.md) for the coordinate formulations of Theorem 1.1 and Corollaries 1.2, 7.1 and 7.2. The [verification record](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/REVIEW.md) describes the scope of the check. The acknowledgments now report the result. The mathematical text and original preprint date are unchanged.
+
 ## December 30, 2026
 
 **Sharp effective Bogomolov bound.** [The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/paper.pdf) adds a full introduction, Corollary 1.2 deriving the sharp degree bound, Proposition 1.3 on optimality of the exponent and an AI disclosure in the acknowledgments. The main bound and its constants are unchanged. The folder now matches the title. The [earlier PDF](https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/1d400b19ec2dcd0ff7f2a9c03805710158626a5a/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf) remains available through Git history.
 
-**Original title.** [A log-free bound for the essential minimum on abelian varieties](https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/3e2c00f68c057230c4bc9caf3aa2fc9b8ddf5785/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf) gives a proposed proof of a log-free bound and two corollaries. The complete proof has no Lean certificate. [Proof status](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/REVIEW.md).
+**Original title.** [A log-free bound for the essential minimum on abelian varieties](https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/3e2c00f68c057230c4bc9caf3aa2fc9b8ddf5785/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf) gives a proposed proof of a log-free bound and two corollaries. That edition had no Lean certificate. [Proof status](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/REVIEW.md).
 
 **Earlier manuscripts.** Both papers retain their original dates. Each introduction now explains the source question, the method and the proof in four steps. The acknowledgments describe the role of Codex. The theorem statements, formal sources and original receipts are unchanged.
 

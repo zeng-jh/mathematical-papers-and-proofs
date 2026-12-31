@@ -1,0 +1,25 @@
+{
+  "workspace": "shared",
+  "targets": [
+    {
+      "name": "Research.general_gv2",
+      "proposition": "Research.General",
+      "label": "G-v2 with the ambient polarization volume and explicit dimension constant"
+    },
+    {
+      "name": "Research.main_result",
+      "proposition": "Research.Target",
+      "label": "Main result of Problem.md"
+    },
+    {
+      "name": "Research.surface_curve",
+      "proposition": "Research.Surface",
+      "label": "G-v2 for transverse curves on polarized abelian surfaces"
+    },
+    {
+      "name": "Research.elliptic_square",
+      "proposition": "Research.EllipticSquare",
+      "label": "G-v2 for transverse curves on the product of two copies of an elliptic curve over Q"
+    }
+  ]
+}

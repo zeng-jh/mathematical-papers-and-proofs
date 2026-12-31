@@ -2,11 +2,17 @@
 
 [Paper](paper.pdf) · [Question](Problem.md) · [Source](build/main.tex) · [Checksums](SHA256SUMS.txt)
 
+## December 31, 2026
+
+**Four coordinate statements checked in Lean 4.37.1.** The [proof](formal/Proof.lean#L85227) establishes the explicit bound in Theorem 1.1 and derives the fixed-polarization bound and both curve results. The [replay guide](formal/README.md) maps each result to its Lean declaration. The [original receipt](formal/Receipt.json) and [replay output](formal/Verification.txt) report only `propext`, `Classical.choice` and `Quot.sound`.
+
+The formal proof reaches the bounds through a conormal energy estimate. The arithmetic Hodge argument in the article and the proof of optimality in Proposition 1.3 require separate review. The [model note](formal/Model.md) lists the steps needed to pass from abstract polarized abelian varieties to the projective coordinates, degrees and heights used in Lean.
+
 ## December 30, 2026
 
 Jinhong Zeng is the named author. Codex generated the proposed argument and manuscript. Separate AI reviews examined the underlying argument before this public typesetting. These checks establish neither priority nor formal correctness.
 
-**Formal status.** Lean verification is in progress. This edition contains no certified theorem for the main bound, the abelian surface specialization or the elliptic square specialization. Corollaries 1.2, 7.1 and 7.2 depend on Theorem 1.1.
+The original edition preceded the Lean check. Corollaries 1.2, 7.1 and 7.2 depend on Theorem 1.1.
 
 [Section 1](build/sections/00_intro.tex) includes the fixed-polarization deduction and a multiplication-map proof of optimality. The earlier checks concerned the argument underlying [the earlier manuscript](https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/3e2c00f68c057230c4bc9caf3aa2fc9b8ddf5785/preprints/A-log-free-bound-for-the-essential-minimum-on-abelian-varieties-December-30-2026/paper.pdf).
 

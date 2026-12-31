@@ -423,7 +423,7 @@ The calculation uses neither complex multiplication nor triviality of a translat
 
 ## Acknowledgments
 
-The author used OpenAI’s Codex extensively in developing the argument, testing proposed deductions, preparing the manuscript and working on the Lean formalization. The author directed the investigation and selected the results for this preprint. The complete Lean verification of Theorem 1.1 and its corollaries is in progress.
+The author used OpenAI’s Codex extensively in developing the argument, testing proposed deductions, preparing the manuscript and working on the Lean formalization. The author directed the investigation and selected the results for this preprint. Lean verifies the projective coordinate formulations of Theorem 1.1 and Corollaries 1.2, 7.1 and 7.2. The identification with abstract polarized abelian varieties remains outside Lean.
 
 ## References
 

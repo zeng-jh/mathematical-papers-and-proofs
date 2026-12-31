@@ -1,0 +1,17 @@
+Sharp effective Bogomolov bounds in projective coordinates
+31 December 2026
+Fresh compilation of the archived statements and proof in a prepared Lake workspace.
+The original receipt records a separate check of the same Lean script.
+
+Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+0326ab01cf5a5e645a566e2dec4de394f468bca1512e3aa01c42659c366d330f Statement.lean
+df1afab58c1abb767b13831ac5f578f78994d18fdbdf1d3ad06c0abd913cf7f7 Proof.lean
+'Research.general_gv2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research.main_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research.surface_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research.elliptic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  Research.general_gv2 : Research.General
+PASS  Research.main_result : Research.Target
+PASS  Research.surface_curve : Research.Surface
+PASS  Research.elliptic_square : Research.EllipticSquare

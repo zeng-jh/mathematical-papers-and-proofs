@@ -6,7 +6,9 @@
 
 **Disclosure:** AI-generated preprint.
 
-**Lean verification:** Full verification of the proposed proof and its corollaries is in progress.
+**Lean verification.** Lean checks the coordinate formulations of Theorem 1.1 and Corollaries 1.2, 7.1 and 7.2. The [model note](formal/Model.md) explains the geometric interpretation outside Lean. Proposition 1.3 on optimality is separate.
+
+[Statement](formal/Statement.lean#L120) · [Proof](formal/Proof.lean#L85227) · [Replay instructions](formal/README.md) · [Recorded output](formal/Verification.txt) · [Original receipt](formal/Receipt.json)
 
 ## Citation
 

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "exit": 0,
+  "utc": "2026-12-31T12:07:02.358938+00:00",
+  "digest": "6c9730778bab489bad2882b80eb63a6f90a3aacf5c1b02b88bf5a2b59f0125fc",
+  "script": "04fff3c6241029dbd722629c19bb1da2149dc3ec4e75d93ac567805aef52996a",
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "output": "'Research.general_gv2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Research.main_result' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Research.surface_curve' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Research.elliptic_square' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "axioms": {
+    "Research.general_gv2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.main_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.surface_curve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.elliptic_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

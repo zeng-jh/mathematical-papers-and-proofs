@@ -23,8 +23,8 @@ PAPERS = [
     dict(folder='The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026',
          slug='sharp-effective-bogomolov', key='Zeng2026Bogomolov',
          summary='A proposed lower bound for the essential minimum with the optimal degree exponent and no logarithmic loss.',
-         status='Lean verification in progress',
-         verification='The manuscript proposes a proof in the degree formulation. Full Lean verification of the main theorem and its corollaries is in progress.',
+         status='Coordinate bounds checked in Lean',
+         verification='Lean checks the coordinate formulations of Theorem 1.1 and Corollaries 1.2, 7.1 and 7.2. The geometric interpretation and the proof of optimality in Proposition 1.3 remain outside Lean.',
          theorem='Proposed theorem', pages=11,
          result="""Let <i>A</i> be an abelian variety of dimension <i>g</i> over a number field, with a symmetric ample line bundle <i>L</i>. Let <i>V</i> be a transverse integral subvariety over the algebraic closure, of dimension <i>n</i> and codimension <i>r</i> = <i>g</i> − <i>n</i>, both positive. Transversality means that no translate of a proper abelian subvariety contains <i>V</i>.""",
          formula="""<math display="block" aria-label="The essential minimum of V is at least c sub g n times the ratio of the degrees of A and V raised to the power one over r."><mrow>
@@ -33,7 +33,7 @@ PAPERS = [
 <msup><mrow><mo>(</mo><mfrac><mrow><msub><mi>deg</mi><mi>L</mi></msub><mi>A</mi></mrow><mrow><msub><mi>deg</mi><mi>L</mi></msub><mi>V</mi></mrow></mfrac><mo>)</mo></mrow><mrow><mn>1</mn><mo>/</mo><mi>r</mi></mrow></msup>
 </mrow></math>""",
          note='The proposed constant <i>c</i><sub><i>g,n</i></sub> is explicit, positive and depends only on the two dimensions. For a curve on an abelian surface, the exponent is one.',
-         links=[]),
+         links=[('Lean proof and replay','tree','formal'),('Geometric interpretation','blob','formal/Model.md')]),
     dict(folder='Strong-approximation-on-a-punctured-del-Pezzo-surface-of-degree-one-December-27-2026',
          slug='strong-approximation-del-pezzo', key='Zeng2026DelPezzo',
          summary='How to preserve strong approximation off the same places when a rational point is removed, even at a critical point of both conic fibrations.',

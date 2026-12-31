@@ -3,8 +3,26 @@
   "title": "The sharp effective Bogomolov conjecture for transverse subvarieties of abelian varieties",
   "field": "Arithmetic geometry",
   "formal": {
-    "checked": false,
-    "status": "In progress. No final Lean receipt for any of the claims in this preprint."
+    "statement": "formal/Statement.lean",
+    "proof": "formal/Proof.lean",
+    "theorem": "Research.general_gv2",
+    "proposition": "Research.General",
+    "claims": "formal/Claims.json",
+    "lean": "4.37.1",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "lockfile": "formal/lake-manifest.json",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checked": true,
+    "replay": "formal/verify.py",
+    "report": "formal/Verification.txt",
+    "receipt": "formal/Receipt.json",
+    "scope": "Coordinate formulations of Theorem 1.1 and Corollaries 1.2, 7.1 and 7.2. Geometric identifications and Proposition 1.3 remain outside Lean.",
+    "translation": "formal/Model.md",
+    "guide": "formal/README.md"
   },
   "problem": "Problem.md",
   "review": "REVIEW.md",
@@ -13,7 +31,7 @@
   "author": "Jinhong Zeng",
   "manuscript": "AI-generated preprint",
   "url": "https://github.com/zeng-jh/mathematical-papers-and-proofs/blob/main/preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/paper.pdf",
-  "status": "Proposed proof. Full Lean verification in progress.",
+  "status": "Coordinate bounds checked in Lean",
   "paper": {
     "pdf": "paper.pdf",
     "tex": "build/main.tex",
