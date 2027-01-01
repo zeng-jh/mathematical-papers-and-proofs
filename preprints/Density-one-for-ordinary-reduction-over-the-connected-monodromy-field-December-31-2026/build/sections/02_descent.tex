@@ -1,0 +1,119 @@
+\section{From one exceptional interval to a contradiction}\label{sec:descent}
+
+Write $m=[F:\Q]$. Given a property $P$ of degree-one places and
+$\lambda>0$, set
+\begin{equation}\label{eq:mass}
+ M_\lambda(T;P)=\frac{1}{m}
+ \sum_{\substack{p\notin\Sigma\\|\log p-T|<\lambda}}
+ \frac{\log p}{p}\sum_{\substack{v\mid p\\Nv=p}}\one_{P(v)} .
+\end{equation}
+The normalization by $m$ will arise from the distribution of Frobenius
+in Section~\ref{sec:averages}. By the prime ideal theorem and partial
+summation, for fixed $\lambda$ we have
+\begin{equation}\label{eq:total}
+ M_\lambda(T;\text{all})\longrightarrow 2\lambda/m .
+\end{equation}
+Indeed, for $y=e^{T-\lambda}$ and $z=e^{T+\lambda}$ the main term
+before division by $m$ is $\int_y^z du/u$. The error is $o(1)$
+since $z/y$ is fixed. Places of residue degree at least two in this
+range contribute $O_F(\sqrt z\log z/y)$.
+
+\subsection{The comparison of two intervals}
+
+\begin{proposition}\label{prop:transfer}
+Suppose $G_{A,\ell}$ over $F$ is connected. Fix $1\le h\le g$,
+$k\ge2$ an integer, $0<\lambda\le 1/(100k)$ and $\delta>0$.
+Along any sequence $T\to\infty$ for which
+\begin{equation}\label{eq:parent}
+ M_\lambda(kT;c_{h,1}\in\Z)\ge\delta,
+\end{equation}
+we have
+\begin{equation}\label{eq:child}
+ M_\lambda(T;c_{h,k}\notin\Z)\longrightarrow0 .
+\end{equation}
+\end{proposition}
+
+The expression $c_{h,k}$ at the smaller primes uses the $k$th power
+of the Frobenius at the same degree-one place. There is no condition on
+the existence of places of norm $p^k$. For example, with $g=h=3$ and
+$k=2$, a positive mass of nonordinary places near $e^{2T}$ would
+force almost every place near $e^T$ to have rank at most one by
+Lemma~\ref{lem:powers}. The proposition is proved in
+Section~\ref{sec:transfer}.
+
+\subsection{The finite set of scales}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main} assuming Proposition~\ref{prop:transfer}]
+Replace the ground field by $F=K^{\conn}$, so that the connectedness
+hypothesis holds. Define
+\[
+ q=\operatorname{lcm}\{2,\ldots,\tbinom{2g}{g}\},\qquad
+ D_i=2q^{g-1-i}\quad(0\le i<g).
+\]
+Use the finite sets
+\[
+ \mathcal D_g=\{1\},\qquad
+ \mathcal D_i=\{d\ge1:D_i\mid d,\ d\mid D_0\}\quad(0\le i<g).
+\]
+Take $\lambda=1/(100D_0)$. For every exponent $k$ used below we have
+$k\le D_0$, so this one width satisfies the comparison hypothesis.
+
+Suppose \eqref{eq:main} fails. Along a sequence $x\to\infty$ at least
+$\eta x/\log x$ places are exceptional for some $\eta>0$. At most
+$m\pi(\sqrt x)$ of them have residue degree at least two. Remove
+$\Sigma$ and the rational primes $p<\epsilon x$, which cost at most
+$O_{A,F}(1)+m\pi(\epsilon x)$ more places. With $\epsilon>0$ fixed
+sufficiently small, at least $(\eta/2)x/\log x$ exceptional
+degree-one places remain for large $x$. Each has weight at least
+$(\log x)/(mx)$. Cover $[\log(\epsilon x),\log x]$ by a bounded
+number of open intervals of radius $\lambda$. Some center $T_0=T_0(x)$
+therefore gives
+\[
+ \liminf_{x\to\infty} M_\lambda(T_0; f<g)>0
+\]
+along this sequence. In particular $T_0\to\infty$.
+
+We claim by descending induction on $i$ that for each $d\in\mathcal D_i$
+\begin{equation}\label{eq:induct}
+ \liminf_{x\to\infty}M_\lambda(T_0/d; f<i)>0 .
+\end{equation}
+The case $i=g$ has just been proved. Suppose $i\ge1$ and fix
+$d\in\mathcal D_{i-1}$. For any pair
+\[
+ i\le h\le g,\qquad k\ge2,\qquad b=d/k\in\mathcal D_i ,
+\]
+the induction hypothesis at $b$ gives \eqref{eq:parent} at $T=T_0/d$,
+since $kT=T_0/b$ and $f<i$ implies $c_{h,1}\in\Z$. For this fixed
+pair the mass in \eqref{eq:child} tends to zero.
+
+Every place with $f\ge i-1$ is detected by one of these pairs.
+At $i=g$, take $h=g$ and $k=d$. This is an even exponent and
+$b=1$. Parts (i) and (ii) of Lemma~\ref{lem:powers} apply. At
+$i<g$, if $f\ge i$, take $h=f$ and $k=2$. If $f=i-1$, take $h=i$
+and the exponent in part (iii). In these last two cases $k\mid q$.
+Since $D_{i-1}=qD_i$, the integer $d/k$ is divisible by $D_i$ and
+divides $D_0$, as required.
+
+There are only finitely many pairs. Their union has mass tending
+to zero, so
+\[
+ M_\lambda(T_0/d; f<i-1)\longrightarrow 2\lambda/m
+\]
+by \eqref{eq:total}. This is the induction step. At $i=0$ it asserts
+positive mass on the empty set. When $g=1$ the first step already has
+this consequence. The contradiction excludes every positive upper
+limit of $B_{A,F}(x)/(x/\log x)$, proving \eqref{eq:main}.
+
+Finally $\pi_F(x)\sim x/\log x$. For $s>1$ partial summation expresses
+the exceptional Dirichlet series as
+\[
+ \sum_{v\ \mathrm{exceptional}}(Nv)^{-s}
+   =s\int_1^\infty B_{A,F}(x)x^{-s-1}\dd x .
+\]
+Above a fixed cutoff the integrand is bounded by
+$\epsilon s x^{-s}/\log x$ for any prescribed $\epsilon>0$.
+The integral of $s x^{-s}/\log x$ above that cutoff is asymptotic
+to $\log(1/(s-1))$ as $s\downarrow1$, by substituting $u=(s-1)\log x$.
+The exceptional series is thus little-oh of the series over all places,
+which has this same logarithmic asymptotic by the prime ideal theorem.
+\end{proof}

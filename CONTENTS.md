@@ -1,12 +1,36 @@
 # Mathematics manuscript collection
 
-**Three manuscripts covering three result families.**
+**Four manuscripts covering four result families.**
 
 [**Read the overview PDF**](overview.pdf).
 
 ## Manuscript map
 
 Each title opens the PDF. Each preprint directory includes its citation and reproducible sources.
+
+<table>
+<thead><tr><th align="left">Arithmetic geometry</th></tr></thead>
+<tbody><tr>
+<td>
+
+**Ordinary reduction.** The exceptional places of an abelian variety over its connected monodromy field have counting function $o(x/\log x)$. The proof compares divisibility at two different scales.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Density one for ordinary reduction over the connected monodromy field](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/paper.pdf)
+
+We prove that every positive-dimensional abelian variety over a number field has good ordinary reduction at a set of finite places of natural density one over its connected monodromy field. The same places have Dirichlet density one. The key step compares two short intervals in the logarithm of the residue characteristic. Divisibility of an exterior trace at a positive proportion of the larger primes forces integrality of a power trace at almost all of the smaller primes. We derive the comparison from estimates for averages of flags in the GaussianModel library. Connected monodromy allows us to vary the set of primes used for testing while keeping the marking fixed. A descent on the $p$-rank excludes every positive upper density of exceptions. The general theorem is formalized in Lean. We also give a separate argument over the rational numbers for the Jacobian of $y^2=x^7-x-1$.
+
+**Lean verification.** Theorem 1.1 at 101, including the exceptional count and both densities, is verified. Corollary 1.2 and independence across auxiliary primes remain outside this check.
+
+[Files and citation](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/README.md) · [Question](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/Problem.md) · [LaTeX](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/build/main.tex) · [Markdown](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/paper.md) · [Verification record](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/REVIEW.md) · [Lean replay](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/formal/README.md)
+
+</td>
+</tr></tbody>
+</table>
 
 <table>
 <thead><tr><th align="left">Arithmetic geometry</th></tr></thead>

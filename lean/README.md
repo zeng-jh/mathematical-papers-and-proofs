@@ -2,7 +2,13 @@
 
 [Manuscript map](../CONTENTS.md) · [Revision history](../history.md)
 
-The checked projects use Lean 4.37.1. Each proof is a continuation of its statement in the same Lean module. Use the linked replay instructions with that paper’s pinned dependencies.
+The ordinary reduction proof uses Lean 4.34.1. The other three proofs use Lean 4.37.1. Each proof is a continuation of its statement in the same Lean module. Use the linked replay instructions with that paper’s pinned dependencies.
+
+## Density one for ordinary reduction over the connected monodromy field
+
+[Statement](../preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/formal/Statement.lean#L288) · [Top-level proof](../preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/formal/Proof.lean#L13145) · [Replay](../preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/formal/README.md) · [Recorded output](../preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/formal/Verification.txt)
+
+The two declarations cover natural and Dirichlet density one, with a negligible exceptional count over the connected field defined at 101. The [scope notes](../preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/REVIEW.md) distinguish the general theorem from its application to a specific Jacobian.
 
 ## Smooth reduction of the affine period-nine quotient
 

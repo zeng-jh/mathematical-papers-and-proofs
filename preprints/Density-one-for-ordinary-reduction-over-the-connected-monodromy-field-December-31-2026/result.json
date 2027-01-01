@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-31",
+  "title": "Density one for ordinary reduction over the connected monodromy field",
+  "field": "Arithmetic geometry",
+  "formal": {
+    "checked": true,
+    "lean": "4.34.1",
+    "theorem": "OrdinaryGeometry.connectedOrdinaryReduction",
+    "proposition": "OrdinaryGeometry.ConnectedOrdinaryReduction",
+    "targets": [
+      {
+        "name": "OrdinaryGeometry.connectedOrdinaryReduction",
+        "proposition": "OrdinaryGeometry.ConnectedOrdinaryReduction",
+        "label": "Natural and Dirichlet density one with the exceptional count over the connected monodromy field"
+      },
+      {
+        "name": "OrdinaryGeometry.potentialOrdinaryReduction",
+        "proposition": "OrdinaryGeometry.PotentialDensityOne",
+        "label": "Potential natural and Dirichlet density one for every positive-dimensional abelian variety over a number field"
+      }
+    ],
+    "statement": "formal/Statement.lean",
+    "proof": "formal/Proof.lean",
+    "lockfile": "formal/lake-manifest.json",
+    "report": "formal/Verification.txt",
+    "receipt": "formal/Receipt.json",
+    "replay": "formal/replay.py",
+    "scope": "Connected field at 101, exceptional count and both densities for all positive-dimensional abelian varieties over number fields. No comparison across auxiliary primes or septic specialization."
+  },
+  "problem": "Problem.md",
+  "review": "REVIEW.md",
+  "checksums": "SHA256SUMS.txt",
+  "id": "Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026",
+  "author": "Jinhong Zeng",
+  "manuscript": "AI-generated preprint",
+  "status": "Theorem 1.1 verified in Lean. Corollary 1.2 is outside the formal check.",
+  "paper": {
+    "pdf": "paper.pdf",
+    "tex": "build/main.tex",
+    "markdown": "paper.md"
+  },
+  "revised": "2027-01-01"
+}

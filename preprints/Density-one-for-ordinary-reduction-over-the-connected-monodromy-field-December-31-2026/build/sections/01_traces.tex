@@ -1,0 +1,144 @@
+\section{Exterior traces and the \texorpdfstring{$p$}{p}-rank}\label{sec:traces}
+
+Let $F$ be a number field and let $A/F$ have dimension $g>0$.
+In this section connectedness is unnecessary. We omit a finite set
+$\Sigma$ of rational primes containing $\ell$, all primes at most
+$\binom{2g}{g}$, all primes ramified in the normal closure of $F$, and
+all primes below any place of bad reduction. We allow fixed finite
+enlargements of $\Sigma$.
+
+For a degree-one place $v$ over $p\notin\Sigma$, let $\alpha_1,\ldots,
+\alpha_{2g}$ be the eigenvalues, with multiplicities, of arithmetic
+Frobenius on $V=V_\ell A$. For $1\le h\le g$ and $k\ge1$ put
+\begin{equation}\label{eq:trace}
+ a_{h,k}(v)=e_h(\alpha_1^k,\ldots,\alpha_{2g}^k),\qquad
+ c_{h,k}(v)=p^{-k}a_{h,k}(v),
+\end{equation}
+where $e_h$ is the elementary symmetric polynomial. Let $\chi$ be the
+$\ell$-adic cyclotomic character. The representation
+$\rho_h=(\bigwedge^h V)\otimes\chi^{-1}$ has trace $c_{h,k}(v)$ on
+the $k$th power of Frobenius, since $\chi(\operatorname{Frob}_v)=p$.
+
+Good reduction identifies the prime-to-$p$ Tate modules by specialization.
+The characteristic polynomial is monic integral, the complex absolute
+values of its roots are $\sqrt p$, and the roots are paired under
+$\alpha\mapsto p/\alpha$. The pairing follows from a polarization
+over $F$ and the Weil pairing. An ample bundle over $F$ suffices, since
+we work on the rational Tate module. For these facts see
+\cite[\S\S12, 16, 19, 20]{Milne}. In particular
+\begin{equation}\label{eq:size}
+ a_{h,k}(v)\in\Z,\qquad
+ |a_{h,k}(v)|\le\binom{2g}{h}p^{kh/2}.
+\end{equation}
+We use rational integrality of $c_{h,k}$, equivalently integrality at
+$p$, since its only possible denominator is a power of $p$.
+
+\subsection{Unit roots}
+
+Choose a $p$-adic embedding of the splitting field and normalize the
+valuation by $v_p(p)=1$. All slopes $v_p(\alpha_j)$ lie in $[0,1]$
+and the multiset is symmetric about $1/2$. Write $f(v)$ for the
+$p$-rank of $A_v$.
+
+\begin{lemma}\label{lem:units}
+Exactly $f(v)$ of the $\alpha_j$ are units. In particular $f(v)<i$
+implies $c_{h,1}(v)\in\Z$ for every $i\le h\le g$, and $f(v)=g$
+if and only if $p\nmid a_{g,1}(v)$.
+\end{lemma}
+
+\begin{proof}
+Write $f=f(v)$. Multiplication by $p$ on $A_v(\overline{\F}_p)$ is
+surjective with kernel of order $p^f$. The geometric $p^j$-torsion
+therefore has order $p^{jf}$, exponent dividing $p^j$ and $p$-torsion of
+rank $f$. Its elementary divisors give $(\Z/p^j\Z)^f$. Taking compatible
+bases identifies the union with $(\Q_p/\Z_p)^f$, with Frobenius
+acting by some $U\in\GL_f(\Z_p)$. Taking fixed points and using
+elementary divisors again gives
+\[
+ v_p(\det(1-U^n))=v_p(\#A_v(\F_{p^n}))
+                 =\sum_{j=1}^{2g}v_p(1-\alpha_j^n).
+\]
+No eigenvalue of $U$ is a root of unity, since the fixed groups are
+finite. The same holds for the $\alpha_j$ by their complex absolute values.
+For every unit $\beta$ in these two finite multisets choose a common
+$d\ge1$ with $v_p(\beta^d-1)>1/(p-1)$, first killing the residues
+and then taking sufficiently many $p$th powers. At $n=dp^a$ each such
+unit contributes $a+O(1)$ by the binomial theorem, and a nonunit
+contributes zero. Comparing the coefficients of $a$ proves the count,
+also when $f=0$.
+
+If $h>f$, every $h$-fold product has positive valuation. Their sum
+is a rational integer, hence belongs to $p\Z$. When $f=g$ there is
+exactly one unit product of length $g$, so its residue cannot cancel.
+\end{proof}
+
+\subsection{Detecting a nonintegral power trace}
+
+\begin{lemma}\label{lem:powers}
+The following tests hold for every $v$ under consideration.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item If $f(v)=h\ge1$, the reduced denominator of $c_{h,k}(v)$ is
+$p^k$ for every $k\ge1$.
+\item If $f(v)=g-1$, the reduced denominator of $c_{g,k}(v)$ is
+$p^{k/2}$ for every even $k\ge2$.
+\item If $f(v)=i-1$ with $1\le i<g$, there exists
+$2\le k\le\binom{2g}{i}$ with $c_{i,k}(v)\notin\Z$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (i) use the unique product of all unit roots, now raised to the
+$k$th power.
+
+For (ii) remove the $g-1$ unit roots and their reciprocals multiplied
+by $p$. The two remaining roots $\alpha,\beta$ have intermediate
+slopes summing to one. The pair is stable under the local Galois
+group. Unequal slopes would make the valuation of
+$\alpha+\beta\in\Q_p$ strictly between zero and one. Consequently
+both slopes are $1/2$, $\alpha+\beta\in p\Z_p$, and
+$\alpha\beta/p\in\Z_p^\times$. Modulo the maximal ideal of the
+splitting field we have
+\[
+ \frac{\alpha^2}{p}\equiv-\frac{\alpha\beta}{p}
+               \equiv\frac{\beta^2}{p}.
+\]
+Thus for $k=2a$ the sum $(\alpha^k+\beta^k)/p^a$ reduces to twice a
+nonzero residue. The prime $p$ is odd. The two products using every
+unit and one of this pair therefore contribute a sum of valuation $a$.
+All other products contribute valuation at least $k$ after taking
+$k$th powers. This gives (ii).
+
+For (iii) put $r_i=\binom{2g}{i}$. There is an intermediate slope since
+$f(v)<g$. The product of its root with all $i-1$ units, divided by $p$,
+is an eigenvalue of $\rho_i(\operatorname{Frob}_v)$ of negative
+valuation. If its matrix had integral power traces at $p$ for all
+$1\le k\le r_i$, Newton's identities would make all the characteristic
+coefficients integral at $p$, since $p>r_i$. This contradicts the
+negative valuation of a root of a monic polynomial over $\Z_p$.
+The first trace is integral by Lemma~\ref{lem:units}.
+\end{proof}
+
+The distinction between (ii) and (iii) matters. The first step of
+the descent below has only one known interval to work with. It uses
+every even power in a fixed finite list. Later steps may choose a
+power separately at each place.
+
+\subsection{An example of the second test}
+
+For the curve of Corollary~\ref{cor:septic} at $p=23$ the counts
+$\#C(\F_{23^j})$, $j=1,2,3$, are $24,546,12306$.
+They can be obtained by summing $1+\chi_j(x^7-x-1)$ over the
+field and adding the point at infinity, with $\chi_j$ the quadratic
+character extended by zero. Newton's identities and reciprocal
+pairing give
+\[
+ P(t)=\det(1-t\operatorname{Frob}_{23})
+   =1+8t^2+46t^3+184t^4+12167t^6.
+\]
+There are two unit roots, since $P(t)$ has degree two modulo $23$.
+The coefficient of $t^6$ in $P(t)P(-t)$ is $-a_{3,2}$.
+Thus $c_{3,1}=-2$ while $c_{3,2}=-1094/23$. An integral first
+trace at this place coexists with exactly the denominator predicted
+by Lemma~\ref{lem:powers}(ii). A finite calculation of this kind
+detects the obstruction locally. Proposition~\ref{prop:transfer}
+is what relates it to primes in a different interval.

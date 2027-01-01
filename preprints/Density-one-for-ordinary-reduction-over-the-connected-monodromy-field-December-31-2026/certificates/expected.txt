@@ -1,0 +1,6 @@
+Discriminant -776887
+Monic gcds modulo 2 (ascending coefficients) [[1], [1], [1]]
+Monic gcds modulo 3 (ascending coefficients) [[1], [2, 1, 1], [1]]
+Counts at 23, 23^2, 23^3 [24, 546, 12306]
+Coefficients of det(1-tF) [1, 0, 8, 46, 184, 0, 12167]
+Twisted traces at powers 1 and 2 -2 -1094/23

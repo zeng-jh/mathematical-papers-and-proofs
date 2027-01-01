@@ -1,0 +1,173 @@
+\section{Proof of the comparison of two intervals}\label{sec:transfer}
+
+\begin{proof}[Proof of Proposition~\ref{prop:transfer}]
+Fix $h,k,\lambda,\delta$ as in the proposition, and take a sequence
+satisfying \eqref{eq:parent}. For each center $T$ choose
+\begin{equation}\label{eq:X}
+ X=\exp(kT+2),\qquad N=\left\lfloor\frac{\log_\ell X}{10k}\right\rfloor,
+ \qquad n=\left\lceil(g+5)\log_\ell X\right\rceil,\qquad J=n^3 .
+\end{equation}
+Then $10N\le n\le K_0N$ for some fixed $K_0=K_0(g,k)$, eventually.
+All intervals used for $t(z)$ below lie in unit bands beginning
+above $(\log J)^2$. Use the same $Y(z)$ from
+Section~\ref{sec:concentration} for both intervals.
+
+\medskip
+\noindent\textbf{The larger primes.}
+Let $\calP_+$ consist of the labels $\omega=(q,u)$ with
+$|\log q-kT|<\lambda$, $\gamma(\theta_\omega)\in\Gamma$ and
+$c_{h,1}\in\Z$ at the associated place. We impose the Frobenius
+condition on the true class modulo $I_q$, discarding null sets.
+By Lemma~\ref{lem:angular} this is a Borel restriction on
+$\theta_\omega$ and $\mu(\calP_+)\ge\delta$. Consider
+\[
+ Z_+=\{z:\gamma(z)\in\Gamma,\ |t(z)-kT|<1/8\}.
+\]
+Every label in $\calP_+$ is a test label for each $z\in Z_+$.
+
+For such $z$ take the column $w_h(\gamma(z))$ of Lemma~\ref{lem:columns}.
+For brevity set
+\[
+ F_h(z)=\sup_{0\le u_0\le X}
+ d_2\bigl(\tau_{w_h(\gamma(z)),u_0}Y(z),Y(z)\bigr),
+\]
+where the supremum is over finitary integer functions of the controls.
+There are countably many such functions, since the digit alphabet is
+finite and the control sites are countable. For each of them the gate
+depends only on the column modulo $\ell^n$, so $F_h$ is measurable.
+We extend it by zero off $Z_+$.
+
+The scalar read by this gate on a label of $\calP_+$ is
+\begin{equation}\label{eq:large}
+ b^*(\gamma(\theta_\omega z^{-1}))w_h(\gamma(z))
+   =C_0\tr\rho_h(\gamma(\theta_\omega))=C_0 c_{h,1}\in\Z .
+\end{equation}
+Its ordinary absolute value is $O_{A,g}(X^{g/2})$ by \eqref{eq:size}.
+For any of the controls in the supremum the distance of the added
+phase from zero is at most $O_{A,g}(X^{1+g/2}/\ell^n)$. This is
+$o(\ell^{-N})$ by \eqref{eq:X}. Input~\ref{in:digits}(ii) therefore
+bounds the individual movements by a common $o(1)$. Applying
+Proposition~\ref{prop:rigid} to the positive mass in $\calP_+$ gives
+\begin{equation}\label{eq:parentmovement}
+ \int_{Z_+}F_h(z)\dd z=o(1).
+\end{equation}
+
+\medskip
+\noindent\textbf{The smaller primes.}
+Let $\calP_-$ consist of the labels $\omega=(p,u)$ with
+$|\log p-T|<\lambda$, $\gamma(\theta_\omega)\in\Gamma$ and
+$c_{h,k}\notin\Z$, again restricted to the true class. Put
+\[
+ Z_-=\{z:\gamma(z)\in\Gamma,\ |t(z)-T|<\lambda\}.
+\]
+Every such $\omega$ belongs to $\calT_z$ for every $z\in Z_-$.
+Set $z'=z\theta_\omega^{\,k-1}$. Then $\gamma(z')\in\Gamma$ and
+\[
+ |t(z')-kT|\le |t(z)-T|+(k-1)|\log p-T|<k\lambda\le1/100.
+\]
+Thus $z'\in Z_+$. At the small-prime mark $y=y_{z,\omega}$ the
+column of the gate based at $z'$ now reads
+\begin{align}
+ r'&=b^*(\gamma(\theta_\omega z^{-1}))w_h(\gamma(z'))\notag\\
+   &=C_0\tr\rho_h(\gamma(\theta_\omega^{\,k}))=C_0c_{h,k}.
+ \label{eq:small}
+\end{align}
+The order of multiplication matters here. The cancellation
+$(\theta_\omega z^{-1})(z\theta_\omega^{\,k-1})=\theta_\omega^k$
+does not require commutativity.
+
+Write $r'=a'/D'$ in lowest terms with $D'>0$. Since $C_0$ is a power
+of $\ell$ and $p\ne\ell$, \eqref{eq:trace} and \eqref{eq:size} give
+\begin{equation}\label{eq:den}
+ p\le D'\le p^k\le X,\qquad p\gg_k X^{1/k},\qquad
+ |r'|\ll_{A,g}X^{g/2}.
+\end{equation}
+Let $b'$ represent $r'$ modulo $\ell^n$. The integer $j'$ defined
+by $D'b'=a'+j'\ell^n$ is prime to $D'$, and
+\[
+ [r']_n=j'/D'+r'/\ell^n\pmod1 .
+\]
+Choose a uniform grid offset $\beta_0$ from $N$ fresh control digits.
+For each value of the offset choose the integer $0\le u_0<D'$
+so that $u_0j'/D'$ is a nearest grid point of denominator $D'$ to
+$\beta_0$ on the circle. This is a finitary control allowed in
+$F_h(z')$. The actual phase shift differs from $\beta_0$ by at most
+\begin{equation}\label{eq:grid}
+ \frac1{2D'}+\frac{D'|r'|}{\ell^n}=o(\ell^{-N}).
+\end{equation}
+To see uniformity, multiply the first term by $\ell^N$ and use
+$p\gg_k X^{1/k}$ to get $O_k(X^{-9/(10k)})$. The corresponding
+bound for the second term follows from
+$\ell^N D'|r'|/\ell^n\ll_{A,g}X^{1/(10k)+1+g/2-(g+5)}$.
+
+\medskip
+\noindent\textbf{Hiding the reading.}
+Write $\tau=\tau_{w_h(\gamma(z')),u_0}$ and $P=Y(z')$.
+By \eqref{eq:grid} and Input~\ref{in:digits}, $\tau y$ is $o(1)$
+in $d_2$ from the mark with offset $\beta_0$. The flag $P$ has
+bounded norm by \eqref{eq:contract} and depends only on the main
+sites by Input~\ref{in:avg}. Therefore, for every $a'>0$,
+\begin{align}
+ R_u(a',P,y)
+ &=R_u(a',\tau P,\tau y)\notag\\
+ &\le R_u(a',P,\tau y)+d_2(\tau P,P)\norm{y}\notag\\
+ &\le F_h(z')+o(1). \label{eq:hidden}
+\end{align}
+The second line uses \eqref{eq:left}. The last uses \eqref{eq:right}
+and \eqref{eq:hide}. The control chosen here may depend on $p,u,z$.
+It has disappeared from the bound that we integrate.
+
+\medskip
+\noindent\textbf{Exchange and integration.}
+Put $a=a_z(\omega)$ and $B=B_z(\omega)$ at a label where both
+orders are positive. Given $\eta>0$, set
+\[
+ \eps=\min\left\{B/a,\frac{2\eta}{1+\norm{Y(z)}^2}\right\}.
+\]
+In \eqref{eq:exchange} the extra term is at most $\eta$.
+Move the first flag from $Y(z)$ to $Y(z')$ by \eqref{eq:left}.
+Since $\eps a\le B$ and \eqref{eq:hidden} is uniform in the order,
+monotonicity of $\Delta_u$ gives
+\[
+ R_z(\omega)\le \eta+F_h(z')+o(1)+\Delta_u(B,Y(z),Y(z')).
+\]
+Letting $\eta$ decrease to zero gives
+\begin{equation}\label{eq:finalexchange}
+ R_z(\omega)\le F_h(z\theta_\omega^{\,k-1})+o(1)
+       +\Delta_u\bigl(B_z(\omega),Y(z),Y(z\theta_\omega^{\,k-1})\bigr).
+\end{equation}
+
+Integrate over $Z_-\times\calP_-$ with measure $dz\dd\mu$.
+For each fixed label, right translation sends $Z_-$ into $Z_+$
+and preserves Haar measure. Consequently
+\[
+ \int_{\calP_-}\int_{Z_-} F_h(z\theta_\omega^{\,k-1})\dd z\dd\mu(\omega)
+ \le \mu(\calP_-)\int_{Z_+}F_h(z)\dd z=o(1)
+\]
+by \eqref{eq:parentmovement} and boundedness of the label mass. For the last term, at each fixed $p$ enlarge the nonnegative integral
+to all $u$ above $p$ and to a full unit band containing $Z_-$. Both
+arguments use the same frame marking $\zeta\mapsto\kappa_0(\zeta)
+\Mk(b^*(\gamma(\zeta)))$, Fine by
+Lemma~\ref{lem:fine}. For large $T$ every $p$ in this interval
+satisfies $I_p\subset H$. By \eqref{eq:thin} with $j=k-1$ the cost
+is at most $1/J$ before weighting. Its total contribution is at most
+\[
+ \frac1J\sum_{|\log p-T|<\lambda}\frac{\log p}{p}=O_\lambda(1/J).
+\]
+Here the prime number theorem suffices. These estimates give an
+upper bound tending to zero for the integral in \eqref{eq:finalexchange}.
+
+On the other hand, \eqref{eq:concentrate} gives
+\[
+ \left|\int_{Z_-}\int_{\calP_-}R_z(\omega)\dd\mu(\omega)\dd z
+       -\frac{2\lambda}{m}\mu(\calP_-)\right|
+ \le\int_{Z_-}E(z)\dd z=o(1).
+\]
+Since $\lambda$ and $m$ are fixed, $\mu(\calP_-)\to0$.
+Lemma~\ref{lem:angular} identifies this mass with \eqref{eq:child}.
+\end{proof}
+
+Together with Section~\ref{sec:descent} this proves
+Theorem~\ref{thm:main}. The only use of a positive lower bound on
+a set of labels was in the larger interval. No density statement
+on the smaller interval was assumed.

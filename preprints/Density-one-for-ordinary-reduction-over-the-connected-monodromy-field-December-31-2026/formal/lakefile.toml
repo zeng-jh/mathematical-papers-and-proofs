@@ -1,0 +1,9 @@
+name = "OR01"
+packagesDir = "G/.lake/packages"
+
+# Isolated extraction of the pinned GLN commit 2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474
+# G/selection.json SHA256 77d5cbea8a7c6d218f05ab9a78009d5153d306d891dedc453f526e28d4f21759
+# The application files are checked together from source.
+[[require]]
+name = "gln"
+path = "G"
