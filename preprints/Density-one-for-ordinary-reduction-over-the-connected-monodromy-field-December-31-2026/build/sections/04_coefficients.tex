@@ -1,0 +1,223 @@
+\section{The coefficient lattice and a sharp lower bound}\label{sec:coeff}
+
+Assume from now on that the algebraic monodromy group over $F$ is
+connected. We construct a row on $G$ which serves two purposes. Its
+untwisted trace supplies a norm estimate, and its twist reads every
+quantity in \eqref{eq:trace} after a suitable translation.
+
+\subsection{The translate lattice}
+
+Let
+\[
+ W=\bigoplus_{h=1}^g\bigwedge^h V,\qquad
+ \varphi(\sigma)=
+ \begin{cases}
+  \tr W(\sigma)&\sigma\in\Gamma,\\
+  0&\sigma\notin\Gamma .
+ \end{cases}
+\]
+Take the $\Z_\ell$-span $\Lambda$ of the functions
+$\sigma\mapsto\varphi(\sigma u)$, $u\in G$. Each translate is supported
+on one right coset $\Gamma u^{-1}$. On identifying that coset with
+$\Gamma$, the functions obtained there are the translates of the
+character of $W$. They lie in the finite span of matrix entries on
+a stable integral lattice, so their span is free of some finite rank
+$s$. The rank is positive since $\varphi(1)=\dim W$. The $m$ cosets
+give a direct sum of $m$ such blocks, of total rank $r=ms$.
+
+Choose a basis block by block and let $b(\sigma)$ be its evaluation
+row. Right translation $u\cdot\psi(\sigma)=\psi(\sigma u)$ gives a
+representation $D:G\to\GL_r(\Z_\ell)$ with
+\begin{equation}\label{eq:translate}
+ b(\sigma u)=b(\sigma)D(u),\qquad b(\sigma)q_0=\varphi(\sigma),
+\end{equation}
+where $q_0$ is the column of $\varphi$. Evaluation at finitely many
+points embeds the rational function space $\Lambda\otimes\Q_\ell$
+into a finite-dimensional coordinate space. Solving there proves
+continuity of $D$. For $p\notin\Sigma$ the group $I_p$ acts trivially
+on the cosets and on the translated matrix coefficients, since all
+its conjugates act trivially on $V$. Thus $D$ is unramified outside a
+fixed finite set. Every row $b(\sigma)$ has the same minimum valuation
+of its entries as $b(1)$, by invertibility over $\Z_\ell$.
+
+Put $b^*(\sigma)=\chi(\sigma)^{-1}b(\sigma)$. Each row in either
+family has nonzero entries only in its own coset block.
+
+\begin{lemma}\label{lem:span}
+Haar-almost every $s$-tuple in $\Gamma$ gives independent rows in the
+identity block for $b^*$. The same holds in each coset in its own block.
+\end{lemma}
+
+\begin{proof}
+On $\Gamma$ the coordinates of $b$ are regular functions of the
+entries of the given representation on $V$. Every finite-index
+subgroup of $\Gamma$ has Zariski-dense image in the same algebraic
+group. Indeed, finitely many translates of its closure cover the
+connected algebraic group, which is irreducible. Every nonempty open
+set of $\Gamma$ contains a coset of an open subgroup. Thus its rows
+span the whole block, since a linear combination vanishing there
+would vanish identically.
+
+If the preimage of a proper row subspace has positive measure, choose
+one of smallest dimension. Its translates by $D(\Gamma)$ have
+preimages of the same positive measure, and two distinct translates
+intersect in a subspace with null preimage. Thus there are finitely
+many translates. The stabilizer is closed and of finite index, hence
+open. Any point of the preimage then belongs to a whole open coset
+in the preimage, a contradiction. Successive conditioning on the
+previous rows now proves the assertion. Translation gives the same
+argument on other cosets, and multiplying rows by nonzero scalars
+does not change independence.
+\end{proof}
+
+\begin{lemma}\label{lem:columns}
+There are a fixed power $C_0$ of $\ell$ and continuous integral
+columns $w_h(\tau)$ supported on the identity block, for $\tau\in\Gamma$
+and $1\le h\le g$, such that
+\begin{equation}\label{eq:columns}
+ b^*(\sigma)w_h(\tau)=C_0\tr\rho_h(\sigma\tau)
+ \qquad(\sigma,\tau\in\Gamma).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $E\subset\operatorname{End}(W)$ be the $\Q_\ell$-span of the
+matrices $W(\sigma)$, $\sigma\in\Gamma$. It is a unital algebra.
+The radical $I$ of the pairing $(B,C)\mapsto\tr(BC)$ on $E$ is a
+two-sided ideal. For $B\in I$, all positive power traces vanish,
+so Newton's identities imply that $B$ is nilpotent. The element
+$BW(\tau)$ also belongs to $I$, and its restriction to each exterior
+summand is nilpotent. In particular
+\[
+ B\longmapsto\tr\bigl((BW(\tau))|_{\wedge^h V}\bigr)
+\]
+kills $I$. By nondegeneracy on $E/I$ this functional is represented
+by trace pairing against an element of $E$. Evaluating at $W(\sigma)$
+shows that the individual translated exterior character is a linear
+combination of translates of the total character. Extending by zero
+gives a column on the identity block.
+
+Solve for its coordinates at one fixed independent tuple of evaluations.
+They depend continuously on $\tau$ and have bounded denominators by
+compactness. Multiply by $\chi(\tau)^{-1}$ and clear denominators by
+one power $C_0$ for all $h$. The factor $\chi(\sigma)^{-1}$ in the
+row supplies the other part of the twist.
+\end{proof}
+
+\subsection{Calibrating the twist}
+
+A step strength is a fixed nonnegative linear combination of indicators
+of sets $t(\zeta)\in I$, $\gamma(\zeta)\in U$, with $I$ a bounded
+interval and $U$ clopen in $G$. For such $\kappa$ define
+\[
+ y(\zeta)=\Mk\bigl(b^*(\gamma(\zeta))\bigr),\qquad
+ Y_\kappa(z)=\Av_z(\kappa y).
+\]
+Throughout the next two sections $N\to\infty$ and
+\begin{equation}\label{eq:precision}
+ 10N\le n\le K_0N,\qquad J=n^3,\qquad \xi\ge(\log J)^2
+\end{equation}
+for fixed $K_0$. An error $o_{L^1}(1)$ has integral of its absolute
+value tending to zero on $\calB_\xi$, uniformly in $n,\xi$ in
+\eqref{eq:precision}. A one-sided bound with this error means that
+the positive part of its violation is $o_{L^1}(1)$.
+
+\begin{lemma}\label{lem:fine}
+For each fixed step strength $\kappa$, the marking $\kappa y$ is
+Fine at level $J$ for large $N$, with a subgroup containing $I_p$
+for every $p$ outside a fixed finite set.
+\end{lemma}
+
+\begin{proof}
+Intersect the kernels of $D$ and $\chi$ modulo $\ell^n$ with an open
+normal subgroup detecting all the fixed clopen sets of $\kappa$.
+The resulting $H$ has index at most $C'\ell^{n(r^2+1)}$ and is
+unramified outside a fixed finite set $S$. The normalized genus
+$1+\log(\operatorname{rd}(E_H))$, where $\operatorname{rd}$ denotes
+root discriminant and $E_H$ is the fixed field, is bounded by
+\[
+ 1+\sum_{p\in S}\log p+\log[G:H]=O(n)
+\]
+by the discriminant estimate in \cite{GLN}. This is at most $J$
+eventually, and $J$ eventually exceeds every prime of $S$.
+
+The marks have finite range by reduction modulo $\ell^n$.
+Their fourth moments are bounded in terms of the fixed strengths,
+and their position support is fixed. Under a right translation from
+the definition of Fine, the coefficient row does not change modulo
+$\ell^n$. Only the interval endpoints can change the strength.
+A constant times the indicator of their $e^{-J}$-neighborhoods
+bounds the displacement for every allowed translation, with integral
+$O_\kappa(e^{-J})\le e^{-\sqrt J}$ for large $J$.
+\end{proof}
+
+\begin{extinput}[Weak norm bound for an integral coefficient]\label{in:weak}
+Consider a continuous integral action $D$ of rank $r$ on $G$,
+unramified outside finitely many primes. Suppose the translates of
+$q_0$ generate the lattice, the single nonzero type $b(1)$ has
+translates separating columns, and the values
+$b(1)D(\gamma(\theta_\omega))q_0$ are rational integers of absolute
+value at most $p^C$ for almost every $u$ at each sufficiently large
+$p$. For the row $b(\sigma)=b(1)D(\sigma)$, a fixed step strength
+$\kappa$ and the zero offset, the weak bound of \cite{GLN} gives
+\begin{equation}\label{eq:weak}
+ \norm{\Av_z\bigl(\kappa\,\Mk(b\circ\gamma)\bigr)}
+ \ge L_z(\kappa)/\sqrt r-o(1)
+ \quad\text{for }t(z)\ge n^{1/4},\quad 10N\le n\le K_0N .
+\end{equation}
+\end{extinput}
+
+This is the single-type, fixed-strength specialization. The
+primewise hypothesis implies the weighted almost-integrality
+hypothesis there, since eventually every prime in any fixed-width
+logarithmic interval is good for this test. The step strength fits
+a fixed bound on its size and number of unit intervals, and its
+position support lies in $|t|\le N^{1/20}$ eventually.
+
+\begin{proposition}\label{prop:lower}
+For every fixed step strength,
+\begin{equation}\label{eq:lower}
+ \norm{Y_\kappa(z)}^2\ge L(\kappa)^2/(ms)-o_{L^1}(1).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+In \eqref{eq:translate} the column $q_0$ is cyclic by construction
+and evaluation separates functions. The untwisted scalar is zero
+outside $\Gamma$. Inside $\Gamma$ it is a sum of integral exterior
+traces at one degree-one place by Lemma~\ref{lem:angular}, bounded
+by a fixed power of $p$ by \eqref{eq:size}. We may therefore apply
+\eqref{eq:weak} to the untwisted marks.
+
+First work on $\calB_{\sqrt n}$. For almost every active label,
+$\chi(\gamma(\theta_\omega))=p$ and
+\[
+ b^*(\gamma(\zeta_z(\omega)))
+   =\chi(\gamma(z))\,p^{-1} b(\gamma(\zeta_z(\omega))).
+\]
+At fixed $z$ one scalar gate removes the common unit $\chi(\gamma(z))$.
+The resulting phase $x'$ and the untwisted phase are related by
+multiplication by $p$ on the circle. This follows exactly by reducing
+the rows modulo $\ell^n$.
+
+If the bin of $x'$ is $a$ at precision $N$, the bin of $px'$ has
+the form $pa+j\bmod\ell^N$ with $0\le j<p$. Both readings are uniform,
+since the minimum entry valuation of the rows is fixed and $n-N$
+tends to infinity. By Input~\ref{in:digits}(i) the normalized flags
+are within
+\[
+ \frac{2C+2\sqrt{1+\log_\ell p}}{\sqrt N}=o(1)
+\]
+uniformly on the active labels of this band, where
+$\log p=\sqrt n+O_\kappa(1)$. The phases themselves need not be close.
+Gate equivariance and \eqref{eq:contract} give the same comparison
+of norms up to the bounded factor $L_z(\kappa)$.
+Equations~\eqref{eq:weak} and \eqref{eq:loads} now give the required
+lower bound on this band.
+
+By Lemma~\ref{lem:fine}, \eqref{eq:valuesnorm} applies to the
+\emph{twisted} marking. Since $\sqrt n\ge(\log J)^2$ eventually,
+its common comparison number is at least $L(\kappa)^2/(ms)-o(1)$.
+A second application of the same bound, with the same marking, gives
+\eqref{eq:lower} on all the bands in \eqref{eq:precision}.
+\end{proof}

@@ -1,0 +1,236 @@
+\section{Concentration of the response}\label{sec:concentration}
+
+We construct one average $Y(z)$ which will be used at both ends of
+\eqref{eq:thin}. The aim is to control its displacement under a gate
+even when the only direct information about that gate comes from a
+small positive proportion of the labels.
+
+\subsection{A frame in a single coset}
+
+In each coset choose $s$ independent rows of $b^*$ and disjoint
+clopen neighborhoods of the corresponding points, small enough that
+the $i$th row stays in $\mathcal U_i$ of \eqref{eq:stairs} for that
+tuple. This is possible by continuity and inversion in the span of
+the tuple. We call such a list of cells a frame. Use each cell in
+the position interval $[1/2,1)$, with constant strength making its
+integral one. The resulting step strength on the identity coset is
+denoted by $\kappa_0$. Write
+\[
+ Y(z)=Y_{\kappa_0}(z),\qquad H(z)=H_z(Y(z)).
+\]
+In particular $L(\kappa_0)=s$.
+
+\begin{lemma}\label{lem:block}
+For every fixed step strength $\kappa$ supported on
+$\gamma^{-1}(\Gamma)$,
+\begin{equation}\label{eq:block}
+ \norm{Y_\kappa(z)}^2\ge L(\kappa)^2/s-o_{L^1}(1).
+\end{equation}
+Moreover $\norm{Y(z)}^2=s+o_{L^1}(1)$.
+\end{lemma}
+
+\begin{proof}
+Put $l=L(\kappa)$. Add the frames in the other $m-1$ cosets,
+scaling each of their $s$ cells to mass $l/s$. The total strength
+has mass $ml$, and \eqref{eq:lower} gives a squared norm at least
+$ml^2/s-o_{L^1}(1)$. For every added frame, \eqref{eq:besselflow}
+and \eqref{eq:loads} give an upper bound $l/\sqrt s+o(1)$ for its
+norm, uniformly in $z$ on these bands.
+
+The row in each coset uses only the main digit sites of its own
+block, with zero control offset. The site map is injective.
+Split off one coset at a time from the union of the others.
+Input~\ref{in:avg} gives additivity of the squared norms at every
+such step. Subtracting the $m-1$ upper bounds proves \eqref{eq:block}.
+For $\kappa_0$, the same Bessel bound gives the matching upper bound
+$\sqrt s+o(1)$.
+\end{proof}
+
+\subsection{Deleting and adding small intervals}
+
+For each $z$ use the test set
+\[
+ \calT_z=\{\omega:|\log p-t(z)|<1/4,\ \gamma(\zeta_z(\omega))\in\Gamma\}.
+\]
+It comes from the fixed strength
+$\kappa_1(\zeta)=\one_{\{|t(\zeta)|<1/4,\ \gamma(\zeta)\in\Gamma\}}$
+with $L(\kappa_1)=W_0=1/(2m)$. Its support is disjoint from that
+of $\kappa_0$. For every label put
+\[
+ y_{z,\omega}=y(\zeta_z(\omega)),\qquad
+ R_z(\omega)=R_u(a_z(\omega),y_{z,\omega},Y(z)).
+\]
+
+We integrate $R_z$ only on the test set and use the null-set
+convention of Section~\ref{sec:averages}.
+
+\begin{lemma}\label{lem:height}
+We have $H(z)=o_{L^1}(1)$ and
+\begin{equation}\label{eq:signed}
+ \int_{\calT_z}R_z(\omega)\dd\mu(\omega)\ge W_0-o_{L^1}(1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Partition the position interval of the frame into $j$ equal parts.
+Write $\kappa_0=\sum_i\kappa^{(i)}$ for the disjoint pieces and
+$l_i=L(\kappa^{(i)})=s/j$. Delete just the $i$th piece. Since the
+marks have norm at most one, the input cost in \eqref{eq:rise} is
+at most $L_z(\kappa^{(i)})^2$. The deleted response is exactly the
+difference of the two responses at $Y(z)$, so
+\begin{align*}
+ 2\mathcal R_z(\kappa^{(i)}y,Y(z))
+ &\le \norm{Y(z)}^2-\norm{Y_{\kappa_0-\kappa^{(i)}}(z)}^2
+             +L_z(\kappa^{(i)})^2\\
+ &\le 2l_i+(1-1/s)l_i^2+o_{L^1}(1)
+\end{align*}
+by \eqref{eq:block}. Sum over $i$ and use \eqref{eq:resp}.
+The left side becomes $2(\norm{Y(z)}^2+H(z))$. For each fixed $j$
+the upper limit of the band integral of $H$ is therefore at most
+$(1-1/s)s^2/(2j)$. Let $j\to\infty$ and use $H\ge0$.
+
+Now partition the test interval instead, with corresponding pieces
+$\beta_i$ of $\kappa_1$, each of mass $w=W_0/j$. Add one piece to
+the original frame. This time \eqref{eq:rise} gives
+\begin{align*}
+ 2\mathcal R_z(\beta_i y,Y(z))
+ &\ge\norm{Y_{\kappa_0+\beta_i}(z)}^2-\norm{Y(z)}^2-L_z(\beta_i)^2\\
+ &\ge 2w-(1-1/s)w^2-o_{L^1}(1).
+\end{align*}
+The response on each new label is taken at the original order
+$a_z(\omega)$ because the added strength is one. The summed
+quadratic loss is at most $W_0^2/j$. Again take the precision limit
+at fixed $j$ before sending $j$ to infinity. This gives
+\eqref{eq:signed}.
+\end{proof}
+
+\subsection{Finding independent rows in a restricted set}
+
+\begin{lemma}\label{lem:select}
+For each $\delta>0$ there is a finite list of frames in $\Gamma$
+and a number $r_\delta>0$ with the following property for all
+sufficiently large $t(z)$. Every measurable subset $B$ of $\calT_z$
+of $\mu$-mass at least $\delta$ meets each cell of some frame in
+mass at least $r_\delta$. A label belongs to a cell according to
+$\gamma(\zeta_z(\omega))$.
+\end{lemma}
+
+\begin{proof}
+The image measure of the test labels on $\Gamma$ converges on fixed
+clopen sets to $W_0$ times normalized Haar measure, uniformly as
+$t(z)\to\infty$, by \eqref{eq:loads}. The corresponding $s$-fold
+product measures converge on finite unions of clopen rectangles.
+Almost every limiting tuple is independent by Lemma~\ref{lem:span}.
+Each independent tuple has a clopen product neighborhood satisfying
+the frame condition for its own central rows. By inner regularity
+and compactness, finitely many of these rectangles cover all but
+mass less than $\delta^s/4$ of the limiting product measure.
+The uncovered mass for the test labels is then less than
+$\delta^s/2$ for all sufficiently large $t(z)$.
+
+The product of the restricted measures on $B$ has mass at least
+$\delta^s$ and is dominated by the full product measure. If the
+list has length $a$, one rectangle therefore captures restricted
+product mass at least $\delta^s/(2a)$. Every factor is bounded by
+the uniformly bounded test mass. This gives a common positive lower
+bound on each factor. If the mass condition is eventually impossible
+there is nothing to prove.
+\end{proof}
+
+\subsection{Absolute concentration and movement under gates}
+
+\begin{proposition}\label{prop:concentration}
+In the range \eqref{eq:precision},
+\begin{equation}\label{eq:concentrate}
+ E(z):=\int_{\calT_z}|R_z(\omega)-1|\dd\mu(\omega)
+       =o_{L^1}(1).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Fix $\eta,\delta>0$. Suppose that the set $B$ of test labels where
+$R_z>1+\eta$ has mass at least $\delta$. Apply Lemma~\ref{lem:select}
+and write $B_i$ for its intersections with the selected cells,
+$r_*=r_\delta$. Set $\alpha=r_*/\mu(B_i)$ on $B_i$ and zero elsewhere.
+The sets are disjoint, $0\le\alpha\le1$, and every selected cell has
+weighted mass $r_*$. By \eqref{eq:scale} and the decrease of response
+with the order,
+\[
+ R_u(a,\alpha y,Y)\ge\alpha R_u(a,y,Y).
+\]
+At $\alpha=0$ this follows from the norm bound. Apply
+\eqref{eq:besselload} at this fixed $z$ on the finite window
+$t(z)-1/2\le\log p<t(z)+1/2$. We obtain
+\begin{equation}\label{eq:tail}
+ (1+\eta)s r_*
+ \le\int R_u(a_z(\omega),\alpha y_{z,\omega},Y(z))\dd\mu(\omega)
+ \le r_*(\sqrt s+s e_N)\norm{Y(z)}+H(z),
+\end{equation}
+where the integral is over the window and the strength vanishes
+off the selected sets. The staircase estimates hold simultaneously
+because there are only finitely many frames for this $\delta$.
+
+The last expression tends to $s r_*$ in band measure by
+Lemmas~\ref{lem:block} and \ref{lem:height}. Thus the set of $z$
+where the assumed upper tail has mass at least $\delta$ has vanishing
+band measure. Both the test mass and $|R_z|$ are uniformly bounded
+by \eqref{eq:loads}, \eqref{eq:contract} and \eqref{eq:scale}.
+Letting $\delta$ and $\eta$ decrease proves that the integral of
+$(R_z-1)_+$ on the test labels is $o_{L^1}(1)$. Now use
+$|R_z-1|=2(R_z-1)_++1-R_z$, \eqref{eq:signed}, and
+$\mu(\calT_z)=W_0+o(1)$ to conclude.
+\end{proof}
+
+\begin{proposition}[Uniform movement bound]\label{prop:rigid}
+Fix $\delta>0$ and let $\epsilon_N\to0$. Suppose at $z$ that a gate
+$\tau$ satisfies
+\[
+ d_2(\tau y_{z,\omega},y_{z,\omega})\le\epsilon_N
+\]
+on a subset of $\calT_z$ of mass at least $\delta$ specified by a
+Borel condition on $\theta_\omega$. Then $d_2(\tau Y(z),Y(z))$
+is bounded by a common nonnegative function of $z$ that is
+$o_{L^1}(1)$ in \eqref{eq:precision}. The bound is independent of
+the subset and the gate.
+\end{proposition}
+
+\begin{proof}
+At fixed $z$ select cells and weights as in the preceding proof,
+now using the given subset in place of the high-response set.
+Since $\theta_\omega=\zeta_z(\omega)z$, the weights are values of
+a bounded measurable function on the flow, supported in the test
+interval. We use $\alpha$ also for this function. Define
+$P=\Av_z(\alpha y)$. This is an ordinary marking at this single
+$z$, even if the restricting condition involves a set of positions
+of Lebesgue measure zero.
+
+By \eqref{eq:besselflow}, $\norm{P}\le r_*(\sqrt s+s e_N)$.
+Equation~\eqref{eq:resp} and the same scaling inequality give
+\[
+ \pair{P}{Y(z)}
+ \ge\mathcal R_z(\alpha y,Y(z))-H(z)
+ \ge s r_*-E(z)-H(z).
+\]
+Putting $Q=r_*^{-1}P$ and expanding the squared distance yields
+\begin{equation}\label{eq:rigiderror}
+ d_2(Q,Y(z))^2
+ \le \big|\norm{Y(z)}^2-s\big|
+     +(\sqrt s+s e_N)^2-s+2(E(z)+H(z))/r_* .
+\end{equation}
+The right side is a nonnegative measurable function independent of
+the choices. Its integral tends to zero uniformly on the bands.
+By gate equivariance and \eqref{eq:contract}, the movement of $P$
+is at most $s r_*\epsilon_N$. The triangle inequality now gives
+\[
+ d_2(\tau Y(z),Y(z))\le 2d_2(Q,Y(z))+s\epsilon_N .
+\]
+Use the square root of the right side of \eqref{eq:rigiderror}
+for the first distance, and Cauchy--Schwarz on the unit band.
+This proves the assertion without choosing the cells measurably in $z$.
+\end{proof}
+
+The high-response test in \eqref{eq:tail} can depend on the auxiliary
+label $u$. In Proposition~\ref{prop:rigid} the restriction instead
+comes from $\theta_\omega$, allowing an average on the flow. Neither
+restriction has to be Fine. The only marking needed in the translation
+estimate \eqref{eq:thin} is the fixed frame $\kappa_0 y$.

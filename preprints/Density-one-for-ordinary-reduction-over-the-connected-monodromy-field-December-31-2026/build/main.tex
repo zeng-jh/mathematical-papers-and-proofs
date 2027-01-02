@@ -1,0 +1,81 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype,booktabs,enumitem,needspace}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue,breaklinks=true]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Density one for ordinary reduction over the connected monodromy field},
+pdfsubject={Arithmetic geometry. Main theorem verified in Lean 4.34.1},
+pdfauthor={Jinhong Zeng},pdfkeywords={abelian varieties, ordinary reduction, p-rank, monodromy, natural density}}
+\setlength{\emergencystretch}{2em}
+\setlist[enumerate]{itemsep=3pt,topsep=5pt}
+\setlist[itemize]{itemsep=3pt,topsep=5pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{extinput}[theorem]{Input}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\newcommand{\Qbar}{\overline{\mathbf Q}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ord}{\mathrm{ord}}
+\newcommand{\conn}{\mathrm{conn}}
+\newcommand{\htf}{\operatorname{ht}}
+\newcommand{\Mk}{\mathsf m}
+\newcommand{\Av}{\mathcal A}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\,d}
+\newcommand{\pair}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\sfref}[2]{\href{https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/#1.lean}{\texttt{#2}}}
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\C}{\mathbf{C}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\GSp}{\operatorname{GSp}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\pos}{\operatorname{pos}}
+\newcommand{\calT}{\mathcal{T}}
+\newcommand{\calL}{\mathcal{L}}
+\newcommand{\calP}{\mathcal{P}}
+\newcommand{\calU}{\mathcal{U}}
+\newcommand{\calB}{\mathcal{B}}
+\newcommand{\calE}{\mathcal{E}}
+\title{Density one for ordinary reduction over the\protect\\ connected monodromy field}
+\author{Jinhong Zeng\\[3pt]\small AI-generated preprint\\[-1pt]\small Theorem 1.1 verified in Lean}
+\date{December 31, 2026\quad{\small Revised January 1, 2027}}
+\begin{document}
+\maketitle
+\vspace{-1em}
+\begin{abstract}
+We prove that every positive-dimensional abelian variety over a number field has good ordinary reduction at a set of finite places of natural density one over its connected monodromy field. The same places have Dirichlet density one. The key step compares two short intervals in the logarithm of the residue characteristic. Divisibility of an exterior trace at a positive proportion of the larger primes forces integrality of a power trace at almost all of the smaller primes. We derive the comparison from estimates for averages of flags in the GaussianModel library. Connected monodromy allows us to vary the set of primes used for testing while keeping the marking fixed. A descent on the $p$-rank excludes every positive upper density of exceptions. The general theorem is formalized in Lean. We also give a separate argument over the rational numbers for the Jacobian of $y^2=x^7-x-1$.
+\end{abstract}
+\input{sections/00_intro}
+\input{sections/01_traces}
+\input{sections/02_descent}
+\input{sections/03_averages}
+\input{sections/04_coefficients}
+\input{sections/05_concentration}
+\input{sections/06_transfer}
+\input{sections/07_fields}
+\appendix
+\input{sections/08_sources}
+\input{sections/09_formal}
+\input{acknowledgments}
+\input{references}
+\end{document}

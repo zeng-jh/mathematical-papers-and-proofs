@@ -1,0 +1,7 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+98d6e23bc864307f1e0b6480abc257cad367fe227970af403014411fe8c61792 Statement.lean
+8bef10cb5ce79a44141afbc77223de1d2890b403efb1290bf4913f2e6c5c25dd Proof.lean
+'OrdinaryGeometry.connectedOrdinaryReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  OrdinaryGeometry.connectedOrdinaryReduction : OrdinaryGeometry.ConnectedOrdinaryReduction
+'OrdinaryGeometry.potentialOrdinaryReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  OrdinaryGeometry.potentialOrdinaryReduction : OrdinaryGeometry.PotentialDensityOne

@@ -1,0 +1,109 @@
+\section{Change of field and the septic Jacobian}\label{sec:fields}
+
+\subsection{What a normal enlargement counts}
+
+Ordinarity and its failure are preserved by extension of the residue
+field at good places, since the $p$-rank is geometric. If $M/F$ is a
+fixed finite extension, then every exceptional place upstairs lies
+over an exceptional place downstairs. There are at most $[M:F]$
+places above any one place and norms can only increase. In particular
+\eqref{eq:main} passes to $M$.
+
+For the counting identities alone, take any finite Galois extension
+$M/\Q$ containing $K$. Containment of $K^{\conn}$ is needed only
+when applying the preceding base-change argument to the main theorem.
+Let $D=[M:\Q]$, $a=[M:K]$ and let $\mathcal S$ consist of rational
+primes splitting completely in $M$. For $p\in\mathcal S$ outside the
+finite exclusions let $b_p$ be the number of nonordinary places of
+$K$ over $p$. Set $b_p=0$ at the excluded primes. Then
+\begin{align}
+ \pi_M(x)&=D\,\#\{p\le x:p\in\mathcal S\}+O_M(\sqrt x+1),\notag\\
+ B_{A,M}(x)&=a\sum_{\substack{p\le x\\p\in\mathcal S}} b_p
+                   +O_{A,M}(\sqrt x+1). \label{eq:split}
+\end{align}
+Indeed, an unramified prime with a degree-one place in $M$ splits
+completely. Each of its $K$-places extends to $a$ places of $M$.
+Places of higher degree and the fixed finite exclusions account for
+the errors.
+
+For clarity fix $w$ over such a split prime in $M$. The map
+$\sigma\mapsto\sigma^{-1}w$ bijects $\Gal(M/\Q)$ with the places
+over $p$, since the decomposition group is trivial. The pullback of
+$w$ by $\sigma|_K$ is $(\sigma^{-1}w)|_K$. Each embedding occurs
+$a$ times among the automorphisms, and each $K$-place occurs $a$
+times among the restrictions of the upstairs places. Hence the
+\emph{distinct embeddings} $K\hookrightarrow M$ give each $K$-place
+exactly once. For the product over all these embeddings of the
+conjugates of $A$, the summand $a b_p$ in \eqref{eq:split} becomes
+$D\one_{\{b_p>0\}}$, by additivity of $p$-rank. The inequalities
+\[
+ \one_{\{b_p>0\}}\le b_p\le [K:\Q]\one_{\{b_p>0\}}
+\]
+show that both density-one statements upstairs amount to having
+$o(x/\log x)$ split primes with any exceptional conjugate. These
+counts alone say nothing about degree-one places below nonsplit
+rational primes. That is why Lemma~\ref{lem:angular} was applied
+directly over $F$.
+
+\subsection{Proof for the septic}
+
+\begin{proof}[Proof of Corollary~\ref{cor:septic}]
+The polynomial $P(x)=x^7-x-1$ has discriminant
+$6^6-7^7=-776887$. The smooth projective double cover has genus
+three and good reduction away from $2$ and the prime divisors of
+this discriminant, by separability of its branch divisor there.
+The Jacobian has good reduction at these good places.
+
+Modulo $2$, the polynomial has no root in $\F_2$, $\F_4$ or $\F_8$.
+For nonzero elements of $\F_4$ we have $x^7=x$, and in $\F_8$ we
+have $x^7=1$ for $x\ne0$. Thus there is no factor of degree $1,2$
+or $3$, and the septic is irreducible. Modulo $3$ one has
+\[
+ P(x)=(x^2+x+2)(x^5+2x^4+2x^3+2x+1).
+\]
+The monic greatest common divisors with $x^{3^j}-x$ for $j=1,2,3$
+are $1$, $x^2+x+2$ and $1$, respectively, so the two displayed
+factors are irreducible. Both characteristics are unramified for
+the polynomial. The Galois group contains a $7$-cycle and an
+element of type $(2,5)$, whose fifth power is a transposition.
+Conjugating this transposition by the cycle gives the edges of a
+connected graph on seven vertices, since each nonzero step modulo
+seven generates the cyclic group. The edge transpositions generate
+$S_7$.
+
+Zarhin's theorem \cite[Theorem 2.6(i)]{Zarhin} now gives the full
+symplectic similitude Lie algebra on the rational Tate module.
+The algebraic monodromy group lies in $\GSp_6$ by the polarization,
+and its Lie algebra contains this full Lie algebra. Since $\GSp_6$
+is connected, the algebraic group is $\GSp_6$. Thus
+$\Q^{\conn}=\Q$ for this Jacobian, and Theorem~\ref{thm:main} applies.
+\end{proof}
+
+\subsection{Why the field matters}
+
+For $E:y^2=x^3-x$ over $\Q$ and $p\equiv3\bmod4$, the terms at
+$x$ and $-x$ in the quadratic character sum cancel, giving trace
+zero. For $p\equiv1\bmod4$ the coefficient of $x^{p-1}$ in
+$(x^3-x)^{(p-1)/2}$ is
+\[
+ (-1)^{(p-1)/4}\binom{(p-1)/2}{(p-1)/4}\not\equiv0\pmod p.
+\]
+It equals the trace modulo $p$ by Euler's criterion and the power
+sum formula over $\F_p$, since the polynomial has degree less than
+$2(p-1)$ and zero constant term. Lemma~\ref{lem:units} and the prime
+number theorem in progressions give ordinary density $1/2$ over
+$\Q$, whereas \eqref{eq:split} gives density one over $\Q(i)$.
+The nonidentity element of $\Gal(\Q(i)/\Q)$ interchanges the
+two eigenspaces for the action of $\Q(i)$. Hence the trace vanishes
+on the entire open coset of $G_{\Q(i)}$ in $G_{\Q}$ lying over
+complex conjugation. It equals two at the identity, so the spanning
+assertion in Lemma~\ref{lem:span} fails on this coset.
+
+One can see the failure of Proposition~\ref{prop:transfer} directly.
+Take $h=1$, $k=2$ and $0<\lambda\le 1/200$. Write $a_p$ for the
+trace. The first test $c_{1,1}=a_p/p$ is integral exactly at the
+inert odd primes. But $c_{1,2}=(a_p^2-2p)/p^2$ equals $-2/p$ there
+and has reduced denominator $p^2$ at every split odd prime.
+By partial summation in the two progressions, the mass in
+\eqref{eq:parent} tends to $\lambda$ and that in \eqref{eq:child}
+tends to $2\lambda$.

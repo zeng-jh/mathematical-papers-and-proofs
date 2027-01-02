@@ -1,0 +1,15 @@
+{
+  "workspace": "project",
+  "targets": [
+    {
+      "name": "OrdinaryGeometry.connectedOrdinaryReduction",
+      "proposition": "OrdinaryGeometry.ConnectedOrdinaryReduction",
+      "label": "Natural and Dirichlet density one with the exceptional count over the connected monodromy field"
+    },
+    {
+      "name": "OrdinaryGeometry.potentialOrdinaryReduction",
+      "proposition": "OrdinaryGeometry.PotentialDensityOne",
+      "label": "Potential natural and Dirichlet density one for every positive-dimensional abelian variety over a number field"
+    }
+  ]
+}

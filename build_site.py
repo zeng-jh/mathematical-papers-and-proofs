@@ -20,6 +20,19 @@ AUTHOR = 'Jinhong Zeng'
 
 # Keep web addresses independent of the title and the dated source folders.
 PAPERS = [
+    dict(folder='Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026',
+         slug='ordinary-reduction', key='Zeng2026OrdinaryReduction',
+         summary='Over a fixed connected monodromy field, the ordinary places of any abelian variety have natural and Dirichlet density one.',
+         status='Main theorem checked in Lean',
+         verification='Lean 4.34.1 checks Theorem 1.1 for the field defined at 101, including the exceptional count and both density limits. Independence across auxiliary primes and the septic example in Corollary 1.2 are outside this check.',
+         theorem='Ordinary reduction', pages=24,
+         result="""Let <i>A</i> be an abelian variety of positive dimension over a number field <i>K</i>. Let <i>F</i> be the field fixed by the preimage of the identity component of its 101-adic algebraic monodromy group. Count all finite places of <i>F</i> of norm at most <i>x</i> where <i>A</i> fails to have good ordinary reduction. Their number satisfies""",
+         formula="""<math display="block" aria-label="B sub A F of x is little o of x over log x as x tends to infinity"><mrow>
+<msub><mi>B</mi><mrow><mi>A</mi><mo>,</mo><mi>F</mi></mrow></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+<mi>o</mi><mo>(</mo><mfrac><mi>x</mi><mrow><mi>log</mi><mi>x</mi></mrow></mfrac><mo>)</mo>
+<mspace width="1em"/><mi>x</mi><mo>→</mo><mo>∞</mo></mrow></math>""",
+         note='The same finite extension works for every cutoff. Over this field the good ordinary places have natural and Dirichlet density one.',
+         links=[('Lean proof and replay','tree','formal'),('Finite calculations','tree','certificates')]),
     dict(folder='The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026',
          slug='sharp-effective-bogomolov', key='Zeng2026Bogomolov',
          summary='A proposed lower bound for the essential minimum with the optimal degree exponent and no logarithmic loss.',
@@ -62,6 +75,7 @@ PAPERS = [
 ]
 
 EXPR = {
+    'y^2=x^7-x-1':'<i>y</i>² = <i>x</i>⁷ − <i>x</i> − 1',
     'x\\mapsto x^2+c':'<i>x</i> ↦ <i>x</i>² + <i>c</i>', '\\mathbf Z[c]':'ℤ[<i>c</i>]',
     '(A,L)':'(<i>A</i>, <i>L</i>)', 'r>0':'<i>r</i> &gt; 0',
     r'\mu_L(V)\ge c_{g,n}(\deg_L A/\deg_L V)^{1/r}':
@@ -179,7 +193,7 @@ def index(papers):
 </article>""")
         items.append({'@type':'ListItem','position':i,'name':p['title'],'url':p['url']})
     statuses = ''.join(f"""<li><a href="./{p['slug']}/#verification">{name}</a>
-<span>{p['status']}</span></li>""" for p,name in zip(papers, ['Effective Bogomolov','Punctured del Pezzo surface','Period-nine quotient']))
+<span>{p['status']}</span></li>""" for p,name in zip(papers, ['Ordinary reduction','Effective Bogomolov','Punctured del Pezzo surface','Period-nine quotient']))
     body = f"""<section class="hero" aria-labelledby="heading">
 <h1 id="heading">Mathematical papers <em>and proofs</em></h1>
 <p>Preprints in arithmetic geometry and dynamics, with Lean formalizations and computational evidence.</p>

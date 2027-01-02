@@ -1,0 +1,177 @@
+\section{Concordance for the external estimates}\label{sec:sources}
+
+The external inputs in Sections~\ref{sec:averages} and \ref{sec:coeff}
+are used by reference to \cite{GLN}. The links below point to the fixed
+commit in that reference. Unqualified filenames in this appendix are
+under \texttt{GaussianModel/Foundations/SlidingFunctions}. Paths
+beginning with \texttt{../} start one level higher. Line numbers refer
+to this version. We give the construction and the specialized parameters
+to distinguish the results used here from other statements in the library.
+
+\subsection{Existence and common parameters}
+
+Use \texttt{exists\_ground} in
+\sfref{SlidingFunctions/Curves/Main}{Curves/Main}, lines 7--16.
+The supplied \texttt{Ground} includes the reading structure.
+In \sfref{SlidingFunctions/Curves/Defs}{Curves/Defs}, lines 103--143,
+apply its extension condition to the initial cover itself, using
+reflexivity of the inclusion of fields. Take the resulting extension
+and the tower of that ground, with \texttt{HasCurves}. The instances
+in \sfref{SlidingFunctions/Averages/Main}{Averages/Main}, line 105,
+\sfref{SlidingFunctions/Values/Main}{Values/Main}, lines 6--16, and
+\sfref{Motives/Ramps/Main}{../Motives/Ramps/Main}, line 147, give
+the averaging, comparison and response laws for these data. Obtain
+the digits and leading flag by \texttt{exists\_lead} in
+\sfref{SlidingFunctions/Digits/Main}{Digits/Main}, lines 8--9.
+All the bands and gates of the argument are used in this same
+construction. Its existence has no hypothesis about $A$.
+
+\paragraph{Frobenius and measure.}
+The metric and real section are given in
+\sfref{Flow/Defs}{../Flow/Defs}, lines 7--22. For Input~\ref{in:flow}
+the two files in \texttt{../Statement} are
+\sfref{Statement/GaloisSystems}{GaloisSystems}, lines 7--15,
+and \sfref{Statement/Coherence}{Coherence}, lines 59--75.
+The residue action is $x\mapsto x^p$. The tower law and
+\texttt{galois\_inertia} are in
+\sfref{SlidingFunctions/Defs}{Defs}, lines 104--119.
+See \sfref{SlidingFunctions/Averages/Weights}{Averages/Weights},
+lines 111--130, for the weights and finite windows,
+\sfref{SlidingFunctions/Averages/Defs}{Averages/Defs}, line 69,
+for \texttt{tendsto\_total}, and
+\sfref{Flow/HaarVolume}{../Flow/HaarVolume}, lines 68--70, for
+right invariance. The calculation of Galois coset masses can also be
+compared with \sfref{SlidingFunctions/Box/MainMarking}{Box/MainMarking},
+lines 21--47.
+
+\paragraph{Averages.}
+For the law, joint law and metric see
+\sfref{Flag/Defs}{../Flag/Defs}, lines 8--59, and
+\sfref{Flag/JointLaw}{../Flag/JointLaw}, lines 129--147.
+The notation $\Av_z M$ means \texttt{T.avg M 0 z}.
+For \texttt{Marked}, \texttt{Loaded}, \texttt{total} and
+\texttt{resp} see
+\sfref{SlidingFunctions/Averages/Notation}{Averages/Notation},
+lines 10--14 and 50--61. The underlying average is defined by choice
+in \sfref{Motives/Averages/Definition}{../Motives/Averages/Definition},
+lines 10--26. We need its properties only on bounded measurable marks
+with finite nonnegative prime weights and positive scale.
+\sfref{SlidingFunctions/Averages/Existence}{Averages/Existence},
+lines 104--116, gives the requisite existence and identification on
+this domain. For each fixed $z$ the position support leaves finitely
+many primes. The scale here is $e^{t(z)}$.
+
+Input~\ref{in:avg} uses
+\sfref{SlidingFunctions/Averages/Defs}{Averages/Defs}, lines 24--50
+and 67--68. The upper endpoint in \texttt{avg\_rise} gives
+\eqref{eq:rise}. For the disjoint-site identity see
+\sfref{Motives/FlagGeometry/TensorFactors}{TensorFactors} in
+\texttt{../Motives/FlagGeometry},
+lines 7--16, as used in
+\sfref{SlidingFunctions/Levels/Main}{Levels/Main}, lines 139--142.
+Measurability and the height bound follow from
+\sfref{SlidingFunctions/Averages/Bounded}{Averages/Bounded}, lines
+9--17 and 90--109, and
+\sfref{SlidingFunctions/Averages/Basic}{Averages/Basic}, lines 12--24.
+
+\paragraph{Orders and exchange.}
+In \texttt{../Motives/Ramps} the file
+\sfref{Motives/Ramps/DistancePairing}{DistancePairing}, lines 9--15,
+defines the local distance and response. For Input~\ref{in:ramp}
+use \sfref{Motives/Ramps/Defs}{Defs} in the same directory, lines
+9--21 and 41--64. Our $\Delta$ denotes \texttt{rampDist}. By the
+definition in \sfref{Motives/GaloisMarks/Defs}{../Motives/GaloisMarks/Defs},
+line 15, the two orders are
+\[
+ a_z(\omega)=D.\mathrm{thick}(1,t(z)-\log p,\omega),\qquad
+ B_z(\omega)=D.\mathrm{thick}(J^{-C_1},t(z),\omega),
+\]
+where $D$ here denotes the tower's prime divisors. Positivity on the
+window is the almost-everywhere assertion in
+\sfref{Motives/Averages/Marks}{../Motives/Averages/Marks}, lines 79--86.
+The two orders must be evaluated at the indicated different positions.
+
+\subsection{Digit estimates and uniformity}
+
+\paragraph{Readings and controls.}
+For Input~\ref{in:digits} use
+\sfref{Statement/Coherence}{../Statement/Coherence}, lines 13--54,
+and \sfref{Motives/Readings/Defs}{../Motives/Readings/Defs}, lines
+70--85. Apply \texttt{Lead.on} to the actual coordinate support.
+The flag action preserves size and commutes with scaling by
+\sfref{Motives/FlagGeometry/Symmetry}{Symmetry}, lines 12--26, in
+\texttt{../Motives/FlagGeometry}. The normalized residues and gates are given in
+\sfref{SlidingFunctions/Digits/Gates}{Digits/Gates}, lines 68--82,
+120 and 144, and
+\sfref{SlidingFunctions/Digits/Marks}{Digits/Marks}, lines 29--65
+and 72--110. The finite-list estimate is
+\texttt{d2\_flag\_le\_of\_list} in
+\sfref{SlidingFunctions/Digits/Carries}{Digits/Carries}, lines 52--57,
+with both precisions $N$ and exceptional probability zero.
+For \eqref{eq:hide}, apply
+\sfref{SlidingFunctions/Digits/Scrambling/Defs}{Digits/Scrambling/Defs},
+lines 20 and 29--43, then
+\sfref{SlidingFunctions/Digits/Scrambling/Criteria}{Digits/Scrambling/Criteria},
+lines 27--35, and
+\sfref{SlidingFunctions/Digits/Scrambling/Main}{Digits/Scrambling/Main},
+lines 58--66, with initial shift zero.
+
+\paragraph{Bessel inequalities.}
+Input~\ref{in:bessel} uses
+\sfref{SlidingFunctions/Digits/Staircase}{Digits/Staircase}, lines
+123--125, with empty auxiliary set. Independence over $\Q_\ell$
+implies the required independence over $\Z_\ell$. Use
+\sfref{SlidingFunctions/Averages/Defs}{Averages/Defs}, lines 53--56
+for \texttt{avg\_bessel}, and lines 13--17 for
+\texttt{AnyLoads.bessel}. In the latter application the finite
+loads have order $e^{t(z)}(\log p)/p$ times the prime divisor order.
+The height term is divided by $e^{t(z)}$.
+
+\paragraph{Comparison estimates.}
+For Input~\ref{in:values}, use
+\sfref{SlidingFunctions/Defs}{Defs}, lines 10--11 and 69--74, and
+\sfref{SlidingFunctions/Values/Defs}{Values/Defs}, lines 9--17 and
+27--29. The estimate \eqref{eq:thin} uses \texttt{Values.thin} at
+exponent one, with average parameter zero and translation exponent
+$k-1$ in the application. Its proof is in
+\sfref{SlidingFunctions/Values/Crossing/Main}{Values/Crossing/Main},
+lines 111--134. The threshold precedes the choice of subgroup, marking,
+band, prime and translation exponent. For the genus bound see
+\sfref{Motives/Arithmetic/Main}{../Motives/Arithmetic/Main}, lines 15--20.
+
+\paragraph{The untwisted estimate.}
+For Input~\ref{in:weak}, take the coefficient structure of
+\sfref{SlidingFunctions/Defs}{Defs}, lines 14--23, with type index
+set of size one. Lines 77--101 and 135 there specify the strength,
+the position threshold and \texttt{MostlyIntegral}. See also
+\sfref{Integers/PrimeIntervals}{../Integers/PrimeIntervals}, lines 77--88.
+Use \sfref{SlidingFunctions/Levels/Defs}{Levels/Defs}, lines 13--15,
+and \texttt{weakBound} in
+\sfref{SlidingFunctions/Levels/Main}{Levels/Main}, lines 278--288.
+No integrality of the twisted coefficient is assumed in this input.
+
+\paragraph{Normalizations and uniformity.}
+For Haar measure see
+\sfref{Flow/HaarVolume}{../Flow/HaarVolume}, lines 23--45.
+The probability measure above a prime is in
+\sfref{Integers/PrimeIntervals}{../Integers/PrimeIntervals}, lines 37--39.
+For the normal inertia subgroup and the Frobenius class modulo inertia,
+see \sfref{Motives/Arithmetic/GaloisFrobenius}{../Motives/Arithmetic/GaloisFrobenius},
+lines 118--162. The uniform control readings come from
+\sfref{Motives/Digit/Variables}{../Motives/Digit/Variables}, lines 92--110,
+and \sfref{SlidingFunctions/Digits/Variables}{Digits/Variables}, lines 125--128.
+The coefficient and gate identities are in
+\sfref{SlidingFunctions/Digits/Gates}{Digits/Gates}, lines 82--91 and 193--199.
+For the common comparison number in the norm estimate see
+\sfref{SlidingFunctions/Values/Models/Norm}{Values/Models/Norm}, lines 76--92.
+The decay condition \texttt{Tiny} is defined in
+\sfref{Motives/GaloisMarks/Asymptotics}{../Motives/GaloisMarks/Asymptotics},
+line 8.
+
+\subsection{Scope of the external checks}
+
+The public verification files of Sutherland \cite{Check} concern a
+specified collection of results in \cite{GLN}. The verification reported
+here is a separate check of the two declarations in Appendix~\ref{sec:formal}.
+It uses the imported theorems at the pinned revision and follows their
+axiom dependencies through the application.

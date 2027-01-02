@@ -1,0 +1,136 @@
+\section{Introduction}\label{sec:intro}
+
+Let $A$ be an abelian variety of dimension $g>0$ over a number field $K$.
+At a place $v$ of good reduction and residue characteristic $p$, its reduction
+$A_v$ is ordinary if $\#A_v[p](\overline{\F}_p)=p^g$. A single coefficient
+of the Frobenius polynomial detects this condition. At a place of norm $p$,
+ordinarity is equivalent to
+\[
+ p\nmid\tr\bigl(\textstyle\bigwedge^g\operatorname{Frob}_v\bigr).
+\]
+Here Frobenius acts on a covariant Tate module away from $p$. When $g\ge3$
+the Weil bound permits an increasing number of multiples of $p$ for this
+trace. Our argument uses what divisibility at one scale implies for the
+traces of powers at a second scale.
+
+Write $G_{A,\ell}$ for the Zariski closure of the image of
+$\Gal(\overline K/K)$ on $V_\ell A=T_\ell A\otimes_{\Z_\ell}\Q_\ell$.
+For this paper take $\ell=101$. The preimage of $G_{A,\ell}^{\circ}$
+fixes a finite extension $K^{\conn}/K$. A theorem of Serre
+\cite[Theorem 3.6]{Pink} identifies the same field for every auxiliary
+prime. The proof below needs only the definition at $101$. Over this extension the algebraic monodromy
+group is connected. For any finite extension $F/K$ write $\pi_F(x)$ for
+the number of finite places of $F$ of norm at most $x$, and $B_{A,F}(x)$
+for the number of these where $A_F$ fails to have good ordinary reduction.
+
+\begin{theorem}[Ordinary reduction]\label{thm:main}
+For every $K$ and $A$ as above, put $F=K^{\conn}$. Then
+\begin{equation}\label{eq:main}
+ B_{A,F}(x)=o(x/\log x)\qquad(x\longrightarrow\infty).
+\end{equation}
+In particular the good ordinary places of $A_F$ have natural density one
+and Dirichlet density one.
+\end{theorem}
+
+The field is fixed before the limit. The assertion includes all finite
+places of $F$ and applies to products without any simplicity or
+endomorphism hypothesis.
+
+\begin{corollary}\label{cor:septic}
+Let $C$ be the smooth projective curve over $\Q$ with affine equation
+$y^2=x^7-x-1$. The rational primes of good ordinary reduction of $\Jac(C)$
+have natural density one.
+\end{corollary}
+
+\subsection{Origins and consequences}
+
+The potential density-one conjecture is usually attributed to Serre.
+Cantoral Farf\'an, Li, Mantovan, Pries and Tang
+\cite[\S1.1 and footnote 1]{CLMPT} state the natural-density version
+and discuss its history, including the elliptic-curve case and the
+argument of Katz and Ogus for surfaces. Pink \cite[\S7]{Pink} formulates
+the Dirichlet-density conjecture and the refinement specifying $K^{\conn}$,
+and establishes cases subject to restrictions on algebraic monodromy.
+For instance, his Theorem 7.1 excludes simple factors of type $C_r$ for
+$r\ge3$. The Jacobian in Corollary~\ref{cor:septic} has full symplectic
+similitude monodromy in dimension six.
+
+The distinction between the two densities matters. For example, take all
+primes between $x_j$ and $2x_j$, with $x_j=\exp(2^j)$ and $j\ge1$.
+Their upper natural density among primes is positive, yet the sum of
+their reciprocals converges by the prime number theorem. Conversely,
+one cannot omit the extension in general. The curve $y^2=x^3-x$ has
+ordinary density $1/2$ over $\Q$. We return to these field issues in
+Section~\ref{sec:fields}.
+
+\subsection{The method and its antecedents}
+
+We use the averaging theory of the \emph{GaussianModel} library
+\cite{GLN}. The relevant results concern a flow carrying Frobenius
+labels, digit readings attached to $\ell$-adic rows, and a nonlinear
+average of flags. A related descent by divisibility of coefficients appears
+in the same repository, in the file
+\href{https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Motives/AbelianVarieties/Shtukas/Abelian/ReferenceVariety/Ordinary/Density.lean}{\texttt{Ordinary/Density.lean}},
+lines 78--136. Here we need a comparison starting from a single
+exceptional interval, without a density-one integrality hypothesis.
+
+Two features of the averaging theory are essential. The squared
+norm of a suitable average is approximately constant across distant
+intervals. A second estimate compares the average at two points related
+by a power of an individual prime label. The latter estimate applies
+uniformly in the prime, but uses the same marking at the two points.
+
+This restriction creates a difficulty. The set on which an exterior
+trace is divisible by the residue characteristic varies with the prime.
+We have no reason to suppose that its indicator obeys the required
+translation estimates. We instead choose a fixed family of small open
+sets on which the coefficient rows are independent. We show that its
+average has essentially maximal response to almost every label in a
+separate test interval. A positive-mass subset of that interval then
+determines the average well enough to detect all the translations we need.
+
+\subsection{Proof overview}
+
+\paragraph{1. Pass from traces to ranks.}
+Section~\ref{sec:traces} identifies a power trace with a nontrivial
+denominator at each of the ranks to be excluded. In
+Section~\ref{sec:descent} we state the comparison between two intervals
+and deduce the theorem from it. A finite set of divisors keeps track of
+the possible powers. This part of the proof can be read independently
+of the averaging theory.
+
+\paragraph{2. Find an average with sharp norm.}
+Section~\ref{sec:averages} records the analytic inputs.
+In Section~\ref{sec:coeff} we compare the first $N$ digits of a point
+on the circle and its multiple by $p$. At an auxiliary scale the
+information lost is $o(N)$. This lets us use an integral trace estimate
+before transferring the resulting norm bound to the required scale.
+
+\paragraph{3. Test an arbitrary positive proportion.}
+In Section~\ref{sec:concentration} we remove small pieces of the fixed
+marking to bound its height. Adding small pieces in the test interval
+bounds the mean response from below. A Bessel inequality and connected
+monodromy control the upper tail and give a uniform estimate for the
+movement of the average.
+
+\paragraph{4. Compare the two intervals.}
+In Section~\ref{sec:transfer} an integral first trace makes a translation
+nearly invisible at the larger primes. A denominator in a power trace
+makes that same translation separate a digit reading from the average
+at the smaller primes. The comparison estimate of \cite{GLN} shows
+that these two phenomena cannot occur on sets of positive mass.
+
+\subsection{Conventions and verification status}
+
+We embed the number fields in $\Qbar$ and put $G_E=\Gal(\Qbar/E)$.
+We fix $\ell=101$ throughout the proof. All logarithms are natural unless a
+base is shown. Constants may depend on the fixed variety, the ground
+field and fixed auxiliary choices. In particular no rate uniform in the
+dimension is asserted.
+
+Lean 4.34.1 checks Theorem~\ref{thm:main} and its consequence with the
+field left unspecified. Appendix~\ref{sec:sources} identifies the
+averaging results of \cite{GLN}. Appendix~\ref{sec:formal} describes the
+formal statement and the differences between the two proofs.
+The application to the septic in Corollary~\ref{cor:septic} uses
+a separate monodromy argument in Section~\ref{sec:fields}.

@@ -1,0 +1,63 @@
+\section{The formal theorem and its proof}\label{sec:formal}
+
+\paragraph{Statement.}
+The file \texttt{Statement.lean} formulates the theorem for a smooth
+proper commutative group scheme of relative dimension $g>0$ with
+geometrically connected fibres over a number field. Good reduction at
+$v$ requires an abelian model over the local ring and an isomorphism of
+its generic fibre with the given base change as a group scheme.
+Ordinarity is the assertion that the geometric special fibre has
+exactly $p^g$ points killed by $p$. The count runs over all nonzero
+prime ideals, including places of higher residue degree.
+
+\paragraph{One field.}
+The coordinates identify the $101^n$-torsion at every level, compatibly
+with addition and multiplication by $101$. Both a matrix and its inverse
+enter the coordinates for the Zariski closure over an algebraic closure
+of $\Q_{101}$. This realizes the general linear group as a closed
+subvariety of affine space. The pointwise stabilizer of the embedded
+field must equal the preimage of the identity component. The lemma
+\texttt{field\_independent} proves equality of the embedded fields
+for any two compatible bases. The extension precedes the limit over
+real cutoffs in the formal statement.
+
+\paragraph{Arithmetic and geometry.}
+The file
+\href{https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Clauses/AbelianVarieties/Assembly/GeometricTheorems.lean}{\texttt{GeometricTheorems.lean}}, lines 23--45, in \cite{GLN}
+assembles the geometric facts needed here. In \texttt{Proof.lean}
+we use them to derive the characteristic polynomial, Weil bound and
+specialization statements in the lemma \texttt{geometric\_direct}. The prime ideal theorem supplies the total count.
+The Dirichlet limit is taken from the right at one, with denominator
+the sum over all prime ideals. The lemma \texttt{logarithm\_iff}
+also proves equivalence with division by $\log(1/(s-1))$.
+
+\paragraph{Comparison.}
+The two derivations make different choices in Sections 5--7.
+Here we combine the exterior characters in one direct sum.
+In Lean we fix $h$ first and extend one exterior character by zero.
+Its translates give a frame across the cosets. The auxiliary tests
+supplement the selected labels in the identity block by labels in
+the other blocks, where the gate reading vanishes. The comparison
+uses the same marking in both intervals. In particular, the indicator
+of the varying set of primes never enters the marking in
+\texttt{Values.thin}.
+
+The formal proof uses
+$N=\lfloor T/(2\log 101)\rfloor$,
+$n=(3k(2g+h+1)+10)N$ and $J=n^2$.
+It bounds the integral on the full band before restricting the
+labels. It then selects a point in the band at which the sum of the
+errors is small. Section 7 instead keeps the band integral to the end.
+The band has fixed positive measure, which accounts for the factor
+$2\lambda/m$ in the last display of that section.
+
+\paragraph{Scope.}
+In the namespace \texttt{OrdinaryGeometry}, the theorem
+\texttt{connectedOrdinaryReduction} proves Theorem~\ref{thm:main}
+at $101$. The second theorem, \texttt{potentialOrdinaryReduction},
+asserts the existence of a suitable finite extension without imposing
+the connected-field condition. Both declarations
+use only propositional extensionality, classical choice and the quotient
+axiom. Serre's theorem on independence of the auxiliary prime and the
+separate calculation of monodromy in Corollary~\ref{cor:septic}
+lie outside these declarations.

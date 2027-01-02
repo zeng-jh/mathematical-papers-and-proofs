@@ -2,6 +2,10 @@
 
 [Manuscript map](CONTENTS.md) · [Preparing revisions](GUIDE.md)
 
+## January 1, 2027
+
+**Ordinary reduction.** Added the [December 31 manuscript](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/paper.pdf) with [Lean sources and verification records](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/formal/README.md). The revision simplifies the exchange in Section 7, gives a disconnected counterexample in Section 8 and compares the written and formal proofs in Appendix B. Lean verifies the general density theorem at 101. The application to the septic uses a separate monodromy calculation.
+
 ## December 31, 2026
 
 **Sharp effective Bogomolov bound.** Added the [Lean proof and replay instructions](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/formal/README.md) for the coordinate formulations of Theorem 1.1 and Corollaries 1.2, 7.1 and 7.2. The [verification record](preprints/The-sharp-effective-Bogomolov-conjecture-for-transverse-subvarieties-of-abelian-varieties-December-30-2026/REVIEW.md) describes the scope of the check. The acknowledgments now report the result. The mathematical text and original preprint date are unchanged.
