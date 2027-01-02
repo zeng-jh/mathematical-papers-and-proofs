@@ -1,4 +1,4 @@
-# The potential density-one ordinary reduction conjecture
+# Serre’s ordinary reduction conjecture
 
 Let $K$ be a number field and let $A/K$ be an abelian variety of dimension $g>0$. At a finite place $v$ of good reduction, let $p$ be its residue characteristic and $A_v$ the special fibre. The reduction is ordinary when
 

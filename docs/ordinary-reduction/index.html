@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Density one for ordinary reduction over the connected monodromy field | Jinhong Zeng</title>
 <meta name="author" content="Jinhong Zeng">
-<meta name="description" content="Over a fixed connected monodromy field, the ordinary places of any abelian variety have natural and Dirichlet density one.">
+<meta name="description" content="Serre’s ordinary reduction conjecture holds over the connected monodromy field, with both natural and Dirichlet density one.">
 <link rel="canonical" href="https://zeng-jh.github.io/mathematical-papers-and-proofs/ordinary-reduction/">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Density one for ordinary reduction over the connected monodromy field">
-<meta property="og:description" content="Over a fixed connected monodromy field, the ordinary places of any abelian variety have natural and Dirichlet density one.">
+<meta property="og:description" content="Serre’s ordinary reduction conjecture holds over the connected monodromy field, with both natural and Dirichlet density one.">
 <meta property="og:site_name" content="Mathematical Papers and Proofs">
 <meta property="og:url" content="https://zeng-jh.github.io/mathematical-papers-and-proofs/ordinary-reduction/">
 <meta name="citation_title" content="Density one for ordinary reduction over the connected monodromy field">
@@ -21,7 +21,7 @@
 <meta name="citation_abstract_html_url" content="https://zeng-jh.github.io/mathematical-papers-and-proofs/ordinary-reduction/">
 <meta name="citation_language" content="en">
 <script defer src="../assets/citation.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Density one for ordinary reduction over the connected monodromy field", "headline": "Density one for ordinary reduction over the connected monodromy field", "url": "https://zeng-jh.github.io/mathematical-papers-and-proofs/ordinary-reduction/", "author": {"@type": "Person", "name": "Jinhong Zeng"}, "datePublished": "2026-12-31", "inLanguage": "en", "isAccessibleForFree": true, "creativeWorkStatus": "Preprint", "description": "Over a fixed connected monodromy field, the ordinary places of any abelian variety have natural and Dirichlet density one.", "about": "Arithmetic geometry", "encoding": {"@type": "MediaObject", "contentUrl": "https://zeng-jh.github.io/mathematical-papers-and-proofs/ordinary-reduction/paper.pdf", "encodingFormat": "application/pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Density one for ordinary reduction over the connected monodromy field", "headline": "Density one for ordinary reduction over the connected monodromy field", "url": "https://zeng-jh.github.io/mathematical-papers-and-proofs/ordinary-reduction/", "author": {"@type": "Person", "name": "Jinhong Zeng"}, "datePublished": "2026-12-31", "inLanguage": "en", "isAccessibleForFree": true, "creativeWorkStatus": "Preprint", "description": "Serre’s ordinary reduction conjecture holds over the connected monodromy field, with both natural and Dirichlet density one.", "about": "Arithmetic geometry", "encoding": {"@type": "MediaObject", "contentUrl": "https://zeng-jh.github.io/mathematical-papers-and-proofs/ordinary-reduction/paper.pdf", "encodingFormat": "application/pdf"}}</script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -44,8 +44,8 @@ Jinhong Zeng</a>
 </div>
 <div class="readinggrid">
 <div class="maintext">
-<section><h2>Abstract</h2><p>We prove that every positive-dimensional abelian variety over a number field has good ordinary reduction at a set of finite places of natural density one over its connected monodromy field. The same places have Dirichlet density one. The key step compares two short intervals in the logarithm of the residue characteristic. Divisibility of an exterior trace at a positive proportion of the larger primes forces integrality of a power trace at almost all of the smaller primes. We derive the comparison from estimates for averages of flags in the GaussianModel library. Connected monodromy allows us to vary the set of primes used for testing while keeping the marking fixed. A descent on the <i>p</i>-rank excludes every positive upper density of exceptions. The general theorem is formalized in Lean. We also give a separate argument over the rational numbers for the Jacobian of <i>y</i>² = <i>x</i>⁷ − <i>x</i> − 1.</p></section>
-<section><h2>Ordinary reduction</h2><p>Let <i>A</i> be an abelian variety of positive dimension over a number field <i>K</i>. Let <i>F</i> be the field fixed by the preimage of the identity component of its 101-adic algebraic monodromy group. Count all finite places of <i>F</i> of norm at most <i>x</i> where <i>A</i> fails to have good ordinary reduction. Their number satisfies</p>
+<section><h2>Abstract</h2><p>We prove the natural-density form of Serre’s ordinary reduction conjecture. For every positive-dimensional abelian variety over a number field, the places of good ordinary reduction have natural and Dirichlet density one over its connected monodromy field. The key step compares two short intervals on a logarithmic scale. Divisibility of an exterior trace at a positive proportion of the larger primes forces integrality of a power trace at almost all the smaller primes. We derive this comparison from the GaussianModel estimates for averages of flags and use it to descend on the <i>p</i>-rank. For the Jacobian of <i>y</i>² = <i>x</i>⁷ − <i>x</i> − 1, we show separately that no extension of the rational numbers is needed.</p></section>
+<section><h2>Serre’s ordinary reduction conjecture</h2><p>Let <i>A</i> be an abelian variety of positive dimension over a number field <i>K</i>. Let <i>F</i> be the field fixed by the preimage of the identity component of its 101-adic algebraic monodromy group. Count all finite places of <i>F</i> of norm at most <i>x</i> where <i>A</i> fails to have good ordinary reduction. Their number satisfies</p>
 <div class="formula"><math display="block" aria-label="B sub A F of x is little o of x over log x as x tends to infinity"><mrow>
 <msub><mi>B</mi><mrow><mi>A</mi><mo>,</mo><mi>F</mi></mrow></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
 <mi>o</mi><mo>(</mo><mfrac><mi>x</mi><mrow><mi>log</mi><mi>x</mi></mrow></mfrac><mo>)</mo>

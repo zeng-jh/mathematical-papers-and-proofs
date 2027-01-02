@@ -2,6 +2,10 @@
 
 [Manuscript map](CONTENTS.md) · [Preparing revisions](GUIDE.md)
 
+## January 2, 2027
+
+**Serre’s ordinary reduction conjecture.** The [revised manuscript](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/paper.pdf) names the conjecture in the abstract and opens with the elliptic curve example. Verification details now appear in Section 1.4 and Appendix B instead of the title block. The [Lean sources](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/formal/) are unchanged.
+
 ## January 1, 2027
 
 **Ordinary reduction.** Added the [December 31 manuscript](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/paper.pdf) with [Lean sources and verification records](preprints/Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026/formal/README.md). The revision simplifies the exchange in Section 7, gives a disconnected counterexample in Section 8 and compares the written and formal proofs in Appendix B. Lean verifies the general density theorem at 101. The application to the septic uses a separate monodromy calculation.
