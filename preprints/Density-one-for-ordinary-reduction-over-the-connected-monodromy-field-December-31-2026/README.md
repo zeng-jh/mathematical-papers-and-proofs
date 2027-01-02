@@ -1,13 +1,15 @@
 # [Density one for ordinary reduction over the connected monodromy field](paper.pdf)
 
 **Author**  Jinhong Zeng<br>
-**Date**  December 31, 2026 · Revised January 1, 2027<br>
+**Date**  December 31, 2026 · Revised January 2, 2027<br>
 **Disclosure**  AI-generated preprint<br>
 **Status**  Theorem 1.1 verified in Lean 4.34.1. The septic application in Corollary 1.2 is outside the formal check. Human peer review remains open.
 
 [PDF](paper.pdf) · [Markdown](paper.md) · [LaTeX](build/main.tex) · [Question](Problem.md) · [Lean proof](formal/Proof.lean#L13145) · [Replay](formal/README.md) · [Review](REVIEW.md) · [Sources](SOURCES.md) · [Metadata](result.json) · [Checksums](SHA256SUMS.txt)
 
-## The theorem
+## Serre’s ordinary reduction conjecture
+
+Serre’s conjecture asks whether an abelian variety over a number field has good ordinary reduction at a density-one set of places after a single finite extension. Theorem 1.1 specifies such an extension.
 
 Let $A/K$ be a positive-dimensional abelian variety over a number field. Take the connected monodromy field $F$ defined by the 101-adic Tate representation. Among **all** finite places of $F$ of norm at most $x$, the number where $A_F$ fails to have good ordinary reduction is $o(x/\log x)$. The good ordinary places have both natural and Dirichlet density one over this single field.
 

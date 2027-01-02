@@ -8,8 +8,8 @@
 \usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue,breaklinks=true]{hyperref}
 \usepackage{bookmark}
 \hypersetup{pdftitle={Density one for ordinary reduction over the connected monodromy field},
-pdfsubject={Arithmetic geometry. Main theorem verified in Lean 4.34.1},
-pdfauthor={Jinhong Zeng},pdfkeywords={abelian varieties, ordinary reduction, p-rank, monodromy, natural density}}
+pdfsubject={Serre's ordinary reduction conjecture},
+pdfauthor={Jinhong Zeng},pdfkeywords={Serre's ordinary reduction conjecture, abelian varieties, p-rank, monodromy, natural density}}
 \setlength{\emergencystretch}{2em}
 \setlist[enumerate]{itemsep=3pt,topsep=5pt}
 \setlist[itemize]{itemsep=3pt,topsep=5pt}
@@ -57,13 +57,13 @@ pdfauthor={Jinhong Zeng},pdfkeywords={abelian varieties, ordinary reduction, p-r
 \newcommand{\calB}{\mathcal{B}}
 \newcommand{\calE}{\mathcal{E}}
 \title{Density one for ordinary reduction over the\protect\\ connected monodromy field}
-\author{Jinhong Zeng\\[3pt]\small AI-generated preprint\\[-1pt]\small Theorem 1.1 verified in Lean}
-\date{December 31, 2026\quad{\small Revised January 1, 2027}}
+\author{Jinhong Zeng\\[3pt]\small AI-generated preprint}
+\date{December 31, 2026\quad{\small Revised January 2, 2027}}
 \begin{document}
 \maketitle
 \vspace{-1em}
 \begin{abstract}
-We prove that every positive-dimensional abelian variety over a number field has good ordinary reduction at a set of finite places of natural density one over its connected monodromy field. The same places have Dirichlet density one. The key step compares two short intervals in the logarithm of the residue characteristic. Divisibility of an exterior trace at a positive proportion of the larger primes forces integrality of a power trace at almost all of the smaller primes. We derive the comparison from estimates for averages of flags in the GaussianModel library. Connected monodromy allows us to vary the set of primes used for testing while keeping the marking fixed. A descent on the $p$-rank excludes every positive upper density of exceptions. The general theorem is formalized in Lean. We also give a separate argument over the rational numbers for the Jacobian of $y^2=x^7-x-1$.
+We prove the natural-density form of Serre's ordinary reduction conjecture. For every positive-dimensional abelian variety over a number field, the places of good ordinary reduction have natural and Dirichlet density one over its connected monodromy field. The key step compares two short intervals on a logarithmic scale. Divisibility of an exterior trace at a positive proportion of the larger primes forces integrality of a power trace at almost all the smaller primes. We derive this comparison from the GaussianModel estimates for averages of flags and use it to descend on the $p$-rank. For the Jacobian of $y^2=x^7-x-1$, we show separately that no extension of the rational numbers is needed.
 \end{abstract}
 \input{sections/00_intro}
 \input{sections/01_traces}

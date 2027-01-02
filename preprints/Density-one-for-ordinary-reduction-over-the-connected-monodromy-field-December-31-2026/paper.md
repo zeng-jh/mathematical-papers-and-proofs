@@ -2,14 +2,15 @@
 
 Jinhong Zeng<br>
 AI-generated preprint<br>
-Theorem 1.1 verified in Lean<br>
-December 31, 2026 · Revised January 1, 2027
+December 31, 2026 · Revised January 2, 2027
 
 [PDF](paper.pdf) · [LaTeX source](build/main.tex) · [Verification scope](REVIEW.md) · [Lean sources and replay](formal/README.md)
 
-**Abstract.** We prove that every positive-dimensional abelian variety over a number field has good ordinary reduction at a set of finite places of natural density one over its connected monodromy field. The same places have Dirichlet density one. The key step compares two short intervals in the logarithm of the residue characteristic. Divisibility of an exterior trace at a positive proportion of the larger primes forces integrality of a power trace at almost all of the smaller primes. We derive the comparison from estimates for averages of flags in the GaussianModel library. Connected monodromy allows us to vary the set of primes used for testing while keeping the marking fixed. A descent on the $p$-rank excludes every positive upper density of exceptions. The general theorem is formalized in Lean. We also give a separate argument over the rational numbers for the Jacobian of $y^2=x^7-x-1$.
+**Abstract.** We prove the natural-density form of Serre's ordinary reduction conjecture. For every positive-dimensional abelian variety over a number field, the places of good ordinary reduction have natural and Dirichlet density one over its connected monodromy field. The key step compares two short intervals on a logarithmic scale. Divisibility of an exterior trace at a positive proportion of the larger primes forces integrality of a power trace at almost all the smaller primes. We derive this comparison from the GaussianModel estimates for averages of flags and use it to descend on the $p$-rank. For the Jacobian of $y^2=x^7-x-1$, we show separately that no extension of the rational numbers is needed.
 
 ## 1. Introduction
+
+For the elliptic curve $y^2=x^3-x$, the ordinary primes have density $1/2$ over $\mathbf{Q}$ and density one over $\mathbf{Q}(i)$. Serre's ordinary reduction conjecture asks whether, for every abelian variety over a number field, one can achieve density one by passing to a single finite extension. We show that the connected monodromy field suffices and bound the number of exceptional places.
 
 Let $A$ be an abelian variety of dimension $g>0$ over a number field $K$. At a place $v$ of good reduction and residue characteristic $p$, its reduction $A_v$ is ordinary if $\#A_v[p]\,(\overline{\mathbf{F}}_p)=p^g$. A single coefficient of the Frobenius polynomial detects this condition. At a place of norm $p$, ordinarity is equivalent to
 
@@ -27,7 +28,7 @@ $$
 B_{A,F}(x)=o(x/\log x)\qquad(x\longrightarrow\infty).\tag{1.1}
 $$
 
-In particular the good ordinary places of $A_F$ have natural density one and Dirichlet density one.
+The good ordinary places of $A_F$ have natural and Dirichlet density one.
 
 The field is fixed before the limit. The assertion includes all finite places of $F$ and applies to products without any simplicity or endomorphism hypothesis.
 
@@ -35,9 +36,9 @@ The field is fixed before the limit. The assertion includes all finite places of
 
 ### 1.1 Origins and consequences
 
-The potential density-one conjecture is usually attributed to Serre. Cantoral Farfán, Li, Mantovan, Pries and Tang [CLMPT, §1.1 and footnote 1] state the natural-density version and discuss its history, including the elliptic-curve case and the argument of Katz and Ogus for surfaces. Pink [Pin, §7] formulates the Dirichlet-density conjecture and the refinement specifying $K^{\mathrm{conn}}$, and establishes cases subject to restrictions on algebraic monodromy. For instance, his Theorem 7.1 excludes simple factors of type $C_r$ for $r\ge3$. The Jacobian in Corollary 1.2 has full symplectic similitude monodromy in dimension six.
+The conjecture in this form is usually attributed to Serre. Cantoral Farfán, Li, Mantovan, Pries and Tang [CLMPT, §1.1 and footnote 1] state the natural-density version and discuss its history, including the elliptic-curve case and the argument of Katz and Ogus for surfaces. Pink [Pin, §7] formulates the Dirichlet-density conjecture and the refinement specifying $K^{\mathrm{conn}}$, and establishes cases subject to restrictions on algebraic monodromy. For instance, his Theorem 7.1 excludes simple factors of type $C_r$ for $r\ge3$. The Jacobian in Corollary 1.2 has full symplectic similitude monodromy in dimension six.
 
-The distinction between the two densities matters. For example, take all primes between $x_j$ and $2x_j$, with $x_j=\exp(2^j)$ and $j\ge1$. Their upper natural density among primes is positive, yet the sum of their reciprocals converges by the prime number theorem. Conversely, one cannot omit the extension in general. The curve $y^2=x^3-x$ has ordinary density $1/2$ over $\mathbf{Q}$. We return to these field issues in Section 8.
+The distinction between the two densities matters. For example, take all primes between $x_j$ and $2x_j$, with $x_j=\exp(2^j)$ and $j\ge1$. Their upper natural density among primes is positive, yet the sum of their reciprocals converges by the prime number theorem. Section 8 proves the density calculations for the elliptic curve at the start of the paper.
 
 ### 1.2 The method and its antecedents
 

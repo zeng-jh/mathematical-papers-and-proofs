@@ -22,10 +22,10 @@ AUTHOR = 'Jinhong Zeng'
 PAPERS = [
     dict(folder='Density-one-for-ordinary-reduction-over-the-connected-monodromy-field-December-31-2026',
          slug='ordinary-reduction', key='Zeng2026OrdinaryReduction',
-         summary='Over a fixed connected monodromy field, the ordinary places of any abelian variety have natural and Dirichlet density one.',
+         summary='Serre’s ordinary reduction conjecture holds over the connected monodromy field, with both natural and Dirichlet density one.',
          status='Main theorem checked in Lean',
          verification='Lean 4.34.1 checks Theorem 1.1 for the field defined at 101, including the exceptional count and both density limits. Independence across auxiliary primes and the septic example in Corollary 1.2 are outside this check.',
-         theorem='Ordinary reduction', pages=24,
+         theorem='Serre’s ordinary reduction conjecture', pages=24,
          result="""Let <i>A</i> be an abelian variety of positive dimension over a number field <i>K</i>. Let <i>F</i> be the field fixed by the preimage of the identity component of its 101-adic algebraic monodromy group. Count all finite places of <i>F</i> of norm at most <i>x</i> where <i>A</i> fails to have good ordinary reduction. Their number satisfies""",
          formula="""<math display="block" aria-label="B sub A F of x is little o of x over log x as x tends to infinity"><mrow>
 <msub><mi>B</mi><mrow><mi>A</mi><mo>,</mo><mi>F</mi></mrow></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
